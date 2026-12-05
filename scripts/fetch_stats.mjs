@@ -32,7 +32,8 @@ for (let i = 0; i < ids.length; i += 50) {
   url.searchParams.set('key', key);
   const res = await fetch(url);
   if (!res.ok) {
-    console.error(`API エラー ${res.status}: ${await res.text()}`);
+    // 念のため、エラー本文にキーが含まれていても伏せる
+    console.error(`API エラー ${res.status}: ${(await res.text()).split(key).join('***').slice(0, 500)}`);
     process.exit(1);
   }
   const json = await res.json();
