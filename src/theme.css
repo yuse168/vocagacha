@@ -419,3 +419,25 @@ body {
   .pack-hint { margin-top: 20px; }
 }
 .skin-frames .new.new-inline, .new.new-inline { position: static; z-index: auto; top: auto; right: auto; }
+
+/* ---------- 重なりの修正 ---------- */
+/* 下のボタンの帯は不透明にし、中身の下の余白は帯の実際の高さ＋16px（--dock-h は main.js が測る） */
+.dock { background: linear-gradient(180deg, rgb(11 8 32 / 0) 0, #0b0820 10px); padding-top: 14px; }
+#v-gacha { padding-bottom: calc(var(--tab-h) + var(--dock-h) + var(--sab) + 16px); }
+
+/* 開封の結果：ボタンはカードの下に並べる（上に重ねない） */
+.stage-actions { position: static; margin: 16px 0 0; padding: 0 0 20px; background: none; }
+.result { padding-top: calc(10px + var(--sat)); }
+.result-label { margin-bottom: 8px; font-size: 18px; }
+/* 結果のカードは小さめにして、曲名・P・再生数までスクロールなしで見えるように */
+.skin-frames .result-one .card, .skin-frames .big-reveal .card { max-width: 320px; }
+.skin-frames .result-one .card .jacket, .skin-frames .big-reveal .card .jacket { width: 50%; margin-top: 8px; }
+.skin-frames .result-one .card .obi { padding: 4px 14px; }
+.skin-frames .result-one .rar-text { font-size: 24px; }
+.skin-frames .result-one .card .meta { padding: 6px 12px 8px; }
+.skin-frames .result-one .song { font-size: 19px; }
+.skin-frames .result-one .asof-s { margin-top: 2px; }
+.result-one .gain { margin-top: 10px; }
+@media (min-height: 760px) {
+  .skin-frames .result-one .card .jacket { width: 58%; }
+}

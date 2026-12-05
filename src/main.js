@@ -87,6 +87,13 @@ app.innerHTML = `
 
 let tab = 'gacha';
 
+// 下のボタン（解放ゲージ＋引くボタン）の実際の高さを、画面の下の余白に使う（文字が裏に隠れないように）
+try {
+  new ResizeObserver(([e]) => {
+    if (e.contentRect.height) document.documentElement.style.setProperty('--dock-h', `${Math.ceil(e.target.offsetHeight)}px`);
+  }).observe(document.getElementById('dock'));
+} catch {}
+
 /* ---------- 共通の表示更新（かけら・次の解放ゲージ・ボタン） ---------- */
 function refreshChrome() {
   $('#shard-n').textContent = S.shards.toLocaleString('ja-JP');
@@ -95,10 +102,10 @@ function refreshChrome() {
   nb.textContent = S.newIds.length > 99 ? '99+' : S.newIds.length;
 
   const pack = packOf(S.pack);
-  $('#btn-one').innerHTML = `1曲引く<small>${esc(pack.label)}・かけら +${BASE_SHARDS}〜</small>`;
+  $('#btn-one').innerHTML = `1曲引く<small>${esc(pack.label)}</small>`;
   const ten = isUnlocked('ten');
   const tenCost = UNLOCKS[0].cost;
-  $('#btn-ten').innerHTML = ten ? `10連<small>${esc(pack.label)}・SR以上1枚</small>` : `${ICON.lock}10連<small>かけら ${tenCost} で解放</small>`;
+  $('#btn-ten').innerHTML = ten ? `10連<small>${TEN_TIER}以上1枚</small>` : `${ICON.lock}10連<small>かけら ${tenCost} で解放</small>`;
   $('#btn-ten').classList.toggle('is-locked', !ten);
 
   const u = nextUnlock();
