@@ -1,0 +1,57 @@
+// YouTube Data API v3（videos.list part=snippet,statistics）で再生数を取り直し、src/data/songs.json を作る。
+// 使い方：YOUTUBE_API_KEY を環境変数に入れて  node scripts/fetch_stats.mjs
+// 入力：data/sample_songs.json（id・title・producer）。HTML のスクレイピングはしない。
+// 1 回の実行で消費するクォータは 50 曲あたり 1 単位。
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+
+const key = process.env.YOUTUBE_API_KEY;
+if (!key) {
+  console.error('YOUTUBE_API_KEY が環境変数にありません。');
+  process.exit(1);
+}
+
+const list = JSON.parse(readFileSync(new URL('../data/sample_songs.json', import.meta.url), 'utf8'));
+const byId = new Map(list.map((s) => [s.id, s]));
+const ids = [...byId.keys()];
+const out = [];
+const dropped = [];
+
+for (let i = 0; i < ids.length; i += 50) {
+  const chunk = ids.slice(i, i + 50);
+  const url = new URL('https://www.googleapis.com/youtube/v3/videos');
+  url.searchParams.set('part', 'snippet,statistics,status');
+  url.searchParams.set('id', chunk.join(','));
+  url.searchParams.set('key', key);
+  const res = await fetch(url);
+  if (!res.ok) {
+    console.error(`API エラー ${res.status}: ${await res.text()}`);
+    process.exit(1);
+  }
+  const json = await res.json();
+  const got = new Set();
+  for (const v of json.items || []) {
+    got.add(v.id);
+    const src = byId.get(v.id);
+    if (!v.status?.embeddable) {
+      dropped.push(`${v.id} 埋め込み不可`);
+      continue;
+    }
+    out.push({
+      id: v.id,
+      title: src.title,
+      producer: src.producer,
+      channel: v.snippet.channelTitle,
+      views: Number(v.statistics.viewCount || 0),
+    });
+  }
+  for (const id of chunk) if (!got.has(id)) dropped.push(`${id} 非公開・削除`);
+}
+
+mkdirSync(new URL('../src/data/', import.meta.url), { recursive: true });
+const fetchedAt = new Date().toISOString();
+writeFileSync(
+  new URL('../src/data/songs.json', import.meta.url),
+  JSON.stringify({ source: 'youtube-data-api', fetchedAt, songs: out }, null, 1) + '\n'
+);
+console.log(`songs.json: ${out.length} 曲（${fetchedAt} 取得）`);
+if (dropped.length) console.log('除外：\n' + dropped.join('\n'));

@@ -1,0 +1,427 @@
+{
+ "source": "sample",
+ "fetchedAt": "2026-12-05",
+ "note": "見本データ。再生数は公開情報をもとに手入力した概数で、YouTube Data API では未確認。",
+ "songs": [
+  {
+   "id": "HOz-9FzIDf0",
+   "title": "マトリョシカ",
+   "producer": "ハチ",
+   "channel": "Kenshi Yonezu  米津玄師",
+   "views": 45000000
+  },
+  {
+   "id": "AS4q9yaWJkI",
+   "title": "砂の惑星",
+   "producer": "ハチ",
+   "channel": "Kenshi Yonezu  米津玄師",
+   "views": 75000000
+  },
+  {
+   "id": "0RU_05zpETo",
+   "title": "パンダヒーロー",
+   "producer": "ハチ",
+   "channel": "Kenshi Yonezu  米津玄師",
+   "views": 30000000
+  },
+  {
+   "id": "e1xCOsgWG0M",
+   "title": "ヴァンパイア",
+   "producer": "DECO*27",
+   "channel": "DECO*27",
+   "views": 100000000
+  },
+  {
+   "id": "eSW2LVbPThw",
+   "title": "ラビットホール",
+   "producer": "DECO*27",
+   "channel": "DECO*27",
+   "views": 120000000
+  },
+  {
+   "id": "KushW6zvazM",
+   "title": "ゴーストルール",
+   "producer": "DECO*27",
+   "channel": "DECO*27",
+   "views": 60000000
+  },
+  {
+   "id": "EHBFKhLUVig",
+   "title": "神っぽいな",
+   "producer": "ピノキオピー",
+   "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
+   "views": 90000000
+  },
+  {
+   "id": "lw7pcm1W5tw",
+   "title": "ノンブレス・オブリージュ",
+   "producer": "ピノキオピー",
+   "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
+   "views": 55000000
+  },
+  {
+   "id": "cm-l2h6GB8Q",
+   "title": "KING",
+   "producer": "Kanaria",
+   "channel": "Kanaria",
+   "views": 110000000
+  },
+  {
+   "id": "dHXC_ahjtEE",
+   "title": "グッバイ宣言",
+   "producer": "Chinozo",
+   "channel": "Chinozo",
+   "views": 150000000
+  },
+  {
+   "id": "T9t7TzJF_WI",
+   "title": "あさが来る！",
+   "producer": "Chinozo",
+   "channel": "Chinozo",
+   "views": 2000000
+  },
+  {
+   "id": "IBtGcuvtD6s",
+   "title": "八月のデザイア",
+   "producer": "Chinozo",
+   "channel": "Chinozo",
+   "views": 5000000
+  },
+  {
+   "id": "3aQiuYBaV6o",
+   "title": "ハイシン創意",
+   "producer": "Chinozo",
+   "channel": "Chinozo",
+   "views": 3000000
+  },
+  {
+   "id": "vnw8zURAxkU",
+   "title": "ローリンガール",
+   "producer": "wowaka",
+   "channel": "ヒトリエ / wowaka",
+   "views": 40000000
+  },
+  {
+   "id": "P_CSdxSGfaA",
+   "title": "アンノウン・マザーグース",
+   "producer": "wowaka",
+   "channel": "ヒトリエ / wowaka",
+   "views": 30000000
+  },
+  {
+   "id": "shs0rAiwsGQ",
+   "title": "千本桜",
+   "producer": "黒うさP",
+   "channel": "WhiteFlame official",
+   "views": 60000000
+  },
+  {
+   "id": "LLjfal8jCYI",
+   "title": "オーバーライド",
+   "producer": "吉田夜世",
+   "channel": "吉田夜世",
+   "views": 60000000
+  },
+  {
+   "id": "9QLT1Aw_45s",
+   "title": "フォニイ",
+   "producer": "ツミキ",
+   "channel": "ツミキ / NOMELON NOLEMON",
+   "views": 110000000
+  },
+  {
+   "id": "XogSflwXgpw",
+   "title": "アスノヨゾラ哨戒班",
+   "producer": "Orangestar",
+   "channel": "Orangestar",
+   "views": 80000000
+  },
+  {
+   "id": "wvlUWjqGQSA",
+   "title": "霽れを待つ",
+   "producer": "Orangestar",
+   "channel": "Orangestar",
+   "views": 3000000
+  },
+  {
+   "id": "EUMn-kJbNc0",
+   "title": "Encounter",
+   "producer": "Orangestar",
+   "channel": "Orangestar",
+   "views": 2000000
+  },
+  {
+   "id": "UnIhRpIT7nc",
+   "title": "ラグトレイン",
+   "producer": "稲葉曇",
+   "channel": "稲葉曇",
+   "views": 100000000
+  },
+  {
+   "id": "DeKLpgzh-qQ",
+   "title": "ロストアンブレラ",
+   "producer": "稲葉曇",
+   "channel": "稲葉曇",
+   "views": 25000000
+  },
+  {
+   "id": "Rkrm5foi188",
+   "title": "ダーリンダンス",
+   "producer": "かいりきベア",
+   "channel": "かいりきベア／Kairiki bear",
+   "views": 70000000
+  },
+  {
+   "id": "2b1IexhKPz4",
+   "title": "きゅうくらりん",
+   "producer": "いよわ",
+   "channel": "いよわ/ iyowa",
+   "views": 90000000
+  },
+  {
+   "id": "OVwCr2MESfo",
+   "title": "IMAWANOKIWA",
+   "producer": "いよわ",
+   "channel": "いよわ/ iyowa",
+   "views": 8000000
+  },
+  {
+   "id": "HbS1T4d1P70",
+   "title": "たびのまえ、たびのあと",
+   "producer": "いよわ",
+   "channel": "いよわ/ iyowa",
+   "views": 5000000
+  },
+  {
+   "id": "i-DZukWFR64",
+   "title": "テレキャスタービーボーイ",
+   "producer": "すりぃ",
+   "channel": "すりぃ",
+   "views": 70000000
+  },
+  {
+   "id": "TA5OFS_xX0c",
+   "title": "シャルル",
+   "producer": "バルーン",
+   "channel": "須田景凪 バルーン",
+   "views": 100000000
+  },
+  {
+   "id": "Ja9qmYjXk6U",
+   "title": "太陽系デスコ",
+   "producer": "ナユタン星人",
+   "channel": "ナユタン星人Official / NayutalieN",
+   "views": 45000000
+  },
+  {
+   "id": "3x9_LpnRtAk",
+   "title": "ロケットサイダー",
+   "producer": "ナユタン星人",
+   "channel": "ナユタン星人Official / NayutalieN",
+   "views": 15000000
+  },
+  {
+   "id": "EMGyiiTC7sg",
+   "title": "カゲロウデイズ",
+   "producer": "じん",
+   "channel": "IA PROJECT",
+   "views": 25000000
+  },
+  {
+   "id": "Xg-qfsKN2_E",
+   "title": "ロキ",
+   "producer": "みきとP",
+   "channel": "みきとP mikitoP OFFICIAL",
+   "views": 50000000
+  },
+  {
+   "id": "0HYm60Mjm0k",
+   "title": "命に嫌われている。",
+   "producer": "カンザキイオリ",
+   "channel": "カンザキイオリ",
+   "views": 30000000
+  },
+  {
+   "id": "3sEptl-psU0",
+   "title": "ロウワー",
+   "producer": "ぬゆり",
+   "channel": "Lanndo / ぬゆり Official",
+   "views": 63000000
+  },
+  {
+   "id": "HTxwOxFt5d4",
+   "title": "人マニア",
+   "producer": "原口沙輔",
+   "channel": "原口沙輔",
+   "views": 40000000
+  },
+  {
+   "id": "F38EuG2dAyM",
+   "title": "イガク",
+   "producer": "原口沙輔",
+   "channel": "原口沙輔",
+   "views": 20000000
+  },
+  {
+   "id": "XCyKJD6uQyg",
+   "title": "ビターチョコデコレーション",
+   "producer": "syudou",
+   "channel": "syudou",
+   "views": 20000000
+  },
+  {
+   "id": "jMKPYg0uhCI",
+   "title": "マーシャル・マキシマイザー",
+   "producer": "柊マグネタイト",
+   "channel": "柊マグネタイト",
+   "views": 50000000
+  },
+  {
+   "id": "TXzfQ0cP1P0",
+   "title": "恋愛裁判",
+   "producer": "40mP",
+   "channel": "40meterP",
+   "views": 65000000
+  },
+  {
+   "id": "7hYxU6Y5Xfg",
+   "title": "シカバネーゼ",
+   "producer": "jon-YAKITORY",
+   "channel": "jon -YAKITORY",
+   "views": 30000000
+  },
+  {
+   "id": "19y8YTbvri8",
+   "title": "メズマライザー",
+   "producer": "サツキ",
+   "channel": "サツキ",
+   "views": 200000000
+  },
+  {
+   "id": "u5mHVUwDf_0",
+   "title": "脱法ロック",
+   "producer": "Neru",
+   "channel": "Neru OFFICIAL",
+   "views": 20000000
+  },
+  {
+   "id": "7JANm3jOb2k",
+   "title": "ウミユリ海底譚",
+   "producer": "n-buna",
+   "channel": "ヨルシカ / n-buna Official",
+   "views": 20000000
+  },
+  {
+   "id": "C7h6-jU1DCA",
+   "title": "抜錨",
+   "producer": "ナナホシ管弦楽団",
+   "channel": "ナナホシ管弦楽団/岩見陸official",
+   "views": 15000000
+  },
+  {
+   "id": "h4gC10fHLmU",
+   "title": "あぶく（VOCALOID ver.）",
+   "producer": "和田たけあき",
+   "channel": "和田たけあき",
+   "views": 300000
+  },
+  {
+   "id": "ykqSbTvyUiw",
+   "title": "グリングリン（VOCALOID ver.）",
+   "producer": "和田たけあき",
+   "channel": "和田たけあき",
+   "views": 500000
+  },
+  {
+   "id": "9t3BywPorLg",
+   "title": "バグってる（VOCALOID ver.）",
+   "producer": "和田たけあき",
+   "channel": "和田たけあき",
+   "views": 300000
+  },
+  {
+   "id": "SiiMSar5Lwo",
+   "title": "インヤンカンケイ（VOCALOID ver.）",
+   "producer": "和田たけあき",
+   "channel": "和田たけあき",
+   "views": 200000
+  },
+  {
+   "id": "ZEy36W1xX8c",
+   "title": "メルティランドナイトメア",
+   "producer": "はるまきごはん",
+   "channel": "はるまきごはん / Harumaki Gohan Official",
+   "views": 6000000
+  },
+  {
+   "id": "2INYgH-Gcjk",
+   "title": "ゼロトーキング",
+   "producer": "はるまきごはん",
+   "channel": "はるまきごはん / Harumaki Gohan Official",
+   "views": 3000000
+  },
+  {
+   "id": "WPXDz834NEo",
+   "title": "アタマモミ",
+   "producer": "はるまきごはん",
+   "channel": "はるまきごはん / Harumaki Gohan Official",
+   "views": 800000
+  },
+  {
+   "id": "BBCRBlHT_Go",
+   "title": "マイバッド",
+   "producer": "はるまきごはん",
+   "channel": "はるまきごはん / Harumaki Gohan Official",
+   "views": 200000
+  },
+  {
+   "id": "sjGK_jWADRE",
+   "title": "僕が夢を捨てて大人になるまで",
+   "producer": "傘村トータ",
+   "channel": "傘村トータ",
+   "views": 5000000
+  },
+  {
+   "id": "bMWg0-dSP9s",
+   "title": "人工呼吸",
+   "producer": "傘村トータ",
+   "channel": "傘村トータ",
+   "views": 600000
+  },
+  {
+   "id": "syD6riNwXcw",
+   "title": "LIFE",
+   "producer": "傘村トータ",
+   "channel": "傘村トータ",
+   "views": 400000
+  },
+  {
+   "id": "p9FJXfGHtDA",
+   "title": "ヴィラン",
+   "producer": "てにをは",
+   "channel": "てにをは",
+   "views": 30000000
+  },
+  {
+   "id": "q90SFMi8aUg",
+   "title": "ザムザ",
+   "producer": "てにをは",
+   "channel": "てにをは",
+   "views": 12000000
+  },
+  {
+   "id": "_-Vd0ZGB-lo",
+   "title": "パノプティコン",
+   "producer": "r-906",
+   "channel": "r-906",
+   "views": 5000000
+  },
+  {
+   "id": "mGN-tANhCdQ",
+   "title": "ピプパペット",
+   "producer": "r-906",
+   "channel": "r-906",
+   "views": 1500000
+  }
+ ]
+}

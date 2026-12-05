@@ -1,0 +1,602 @@
+[
+  {
+    "id": "HOz-9FzIDf0",
+    "title": "マトリョシカ",
+    "producer": "ハチ",
+    "channel": "Kenshi Yonezu  米津玄師",
+    "oembedTitle": "ハチ  MV「マトリョシカ」HACHI / MATORYOSHKA",
+    "views": 45000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定。Otapediaに旧時点で2800万回超の記載あり、その後の伸びを加味"
+  },
+  {
+    "id": "AS4q9yaWJkI",
+    "title": "砂の惑星",
+    "producer": "ハチ",
+    "channel": "Kenshi Yonezu  米津玄師",
+    "oembedTitle": "ハチ - 砂の惑星 feat.初音ミク , HACHI - DUNE ft.Miku Hatsune",
+    "views": 75000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定。検索で見つかった記事（日付不明）に6696万回の記載あり"
+  },
+  {
+    "id": "0RU_05zpETo",
+    "title": "パンダヒーロー",
+    "producer": "ハチ",
+    "channel": "Kenshi Yonezu  米津玄師",
+    "oembedTitle": "ハチ  MV「パンダヒーロー」HACHI / Panda Hero",
+    "views": 30000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "e1xCOsgWG0M",
+    "title": "ヴァンパイア",
+    "producer": "DECO*27",
+    "channel": "DECO*27",
+    "oembedTitle": "DECO*27 - ヴァンパイア feat. 初音ミク",
+    "views": 100000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定。Billboard JAPANで2021-06に1000万回突破、2026-06のファンコメントで1億目前とされる"
+  },
+  {
+    "id": "eSW2LVbPThw",
+    "title": "ラビットホール",
+    "producer": "DECO*27",
+    "channel": "DECO*27",
+    "oembedTitle": "DECO*27 - ラビットホール feat. 初音ミク",
+    "views": 120000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "KushW6zvazM",
+    "title": "ゴーストルール",
+    "producer": "DECO*27",
+    "channel": "DECO*27",
+    "oembedTitle": "DECO*27 - ゴーストルール feat. 初音ミク",
+    "views": 60000000,
+    "viewsSource": "https://keytube.net/song/detail/1515",
+    "viewsNote": "keytube掲載のYouTube再生数 約5670万（掲載日不明）を丸め"
+  },
+  {
+    "id": "EHBFKhLUVig",
+    "title": "神っぽいな",
+    "producer": "ピノキオピー",
+    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
+    "oembedTitle": "ピノキオピー - 神っぽいな feat. 初音ミク / God-ish",
+    "views": 90000000,
+    "viewsSource": "https://realsound.jp/2023/05/post-1333325.html/amp",
+    "viewsNote": "2023-05のReal Sound記事で5000万回超。現在値はその後の伸びを加味した概数"
+  },
+  {
+    "id": "lw7pcm1W5tw",
+    "title": "ノンブレス・オブリージュ",
+    "producer": "ピノキオピー",
+    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
+    "oembedTitle": "ピノキオピー - ノンブレス・オブリージュ feat. 初音ミク / Non-breath oblige",
+    "views": 55000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "cm-l2h6GB8Q",
+    "title": "KING",
+    "producer": "Kanaria",
+    "channel": "Kanaria",
+    "oembedTitle": "【GUMI】KING【Kanaria】",
+    "views": 110000000,
+    "viewsSource": "https://www.weblio.jp/content/Kanaria",
+    "viewsNote": "Weblio（2026-04時点の記述）でYouTube 1億再生超と記載"
+  },
+  {
+    "id": "dHXC_ahjtEE",
+    "title": "グッバイ宣言",
+    "producer": "Chinozo",
+    "channel": "Chinozo",
+    "oembedTitle": "Chinozo 'グッバイ宣言' feat.FloweR",
+    "views": 150000000,
+    "viewsSource": "https://zh.moegirl.org.cn/%E5%86%8D%E8%A7%81%E5%AE%A3%E8%A8%80",
+    "viewsNote": "2022-07-27にYouTube 1億回達成（萌娘百科）。現在値はその後の伸びを加味した概数"
+  },
+  {
+    "id": "T9t7TzJF_WI",
+    "title": "あさが来る！",
+    "producer": "Chinozo",
+    "channel": "Chinozo",
+    "oembedTitle": "Chinozo 'あさが来る！' feat.FloweR",
+    "views": 2000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "IBtGcuvtD6s",
+    "title": "八月のデザイア",
+    "producer": "Chinozo",
+    "channel": "Chinozo",
+    "oembedTitle": "Chinozo 「八月のデザイア」 feat.flower",
+    "views": 5000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "3aQiuYBaV6o",
+    "title": "ハイシン創意",
+    "producer": "Chinozo",
+    "channel": "Chinozo",
+    "oembedTitle": "Chinozo 'ハイシン創意' feat.FloweR&Tet0",
+    "views": 3000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "vnw8zURAxkU",
+    "title": "ローリンガール",
+    "producer": "wowaka",
+    "channel": "ヒトリエ / wowaka",
+    "oembedTitle": "wowaka 『ローリンガール』feat. 初音ミク / wowaka - Rollin Girl (Official Video) ft. Hatsune Miku",
+    "views": 40000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "P_CSdxSGfaA",
+    "title": "アンノウン・マザーグース",
+    "producer": "wowaka",
+    "channel": "ヒトリエ / wowaka",
+    "oembedTitle": "wowaka 『アンノウン・マザーグース』feat. 初音ミク / wowaka - Unknown Mother-Goose (Official Video) ft. Hatsune Miku",
+    "views": 30000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "shs0rAiwsGQ",
+    "title": "千本桜",
+    "producer": "黒うさP",
+    "channel": "WhiteFlame official",
+    "oembedTitle": "「ＭＶ」　千本桜　WhiteFlame feat 初音ミク",
+    "views": 60000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定。ticketjam記事（日付不明・古い）では300万回超とあり、現在値は不確か"
+  },
+  {
+    "id": "LLjfal8jCYI",
+    "title": "オーバーライド",
+    "producer": "吉田夜世",
+    "channel": "吉田夜世",
+    "oembedTitle": "オーバーライド - 重音テトSV[吉田夜世]",
+    "views": 60000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "9QLT1Aw_45s",
+    "title": "フォニイ",
+    "producer": "ツミキ",
+    "channel": "ツミキ / NOMELON NOLEMON",
+    "oembedTitle": "フォニイ / phony - kafu [オリジナル]",
+    "views": 110000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（1億突破の記事は見つからず）"
+  },
+  {
+    "id": "XogSflwXgpw",
+    "title": "アスノヨゾラ哨戒班",
+    "producer": "Orangestar",
+    "channel": "Orangestar",
+    "oembedTitle": "Orangestar - アスノヨゾラ哨戒班 (feat. IA) Official Video",
+    "views": 80000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "wvlUWjqGQSA",
+    "title": "霽れを待つ",
+    "producer": "Orangestar",
+    "channel": "Orangestar",
+    "oembedTitle": "Orangestar - 霽れを待つ (feat. 初音ミク) Official Video",
+    "views": 3000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "EUMn-kJbNc0",
+    "title": "Encounter",
+    "producer": "Orangestar",
+    "channel": "Orangestar",
+    "oembedTitle": "Orangestar - Encounter (Official Video) feat. 初音ミク",
+    "views": 2000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "UnIhRpIT7nc",
+    "title": "ラグトレイン",
+    "producer": "稲葉曇",
+    "channel": "稲葉曇",
+    "oembedTitle": "稲葉曇『ラグトレイン』Vo. 歌愛ユキ",
+    "views": 100000000,
+    "viewsSource": "https://zh.moegirl.org.cn/Lagtrain",
+    "viewsNote": "2026-07-04にYouTube 1億再生達成と記載（2021-07に1000万突破）"
+  },
+  {
+    "id": "DeKLpgzh-qQ",
+    "title": "ロストアンブレラ",
+    "producer": "稲葉曇",
+    "channel": "稲葉曇",
+    "oembedTitle": "稲葉曇『ロストアンブレラ』Vo. 歌愛ユキ",
+    "views": 25000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定。稲葉曇の公式投稿で1000万回突破の報告あり（日付未確認）"
+  },
+  {
+    "id": "Rkrm5foi188",
+    "title": "ダーリンダンス",
+    "producer": "かいりきベア",
+    "channel": "かいりきベア／Kairiki bear",
+    "oembedTitle": "【公式】 ダーリンダンス／かいりきベア feat.初音ミク",
+    "views": 70000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "2b1IexhKPz4",
+    "title": "きゅうくらりん",
+    "producer": "いよわ",
+    "channel": "いよわ/ iyowa",
+    "oembedTitle": "きゅうくらりん / いよわ feat.可不（Kyu-kurarin / Iyowa feat.Kafu）",
+    "views": 90000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "OVwCr2MESfo",
+    "title": "IMAWANOKIWA",
+    "producer": "いよわ",
+    "channel": "いよわ/ iyowa",
+    "oembedTitle": "IMAWANOKIWA / いよわ feat.初音ミク",
+    "views": 8000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "HbS1T4d1P70",
+    "title": "たびのまえ、たびのあと",
+    "producer": "いよわ",
+    "channel": "いよわ/ iyowa",
+    "oembedTitle": "たびのまえ、たびのあと / いよわ feat.初音ミク（Journey's Prequels, Journey's Traces / Iyowa feat. Hatsune Miku）",
+    "views": 5000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "i-DZukWFR64",
+    "title": "テレキャスタービーボーイ",
+    "producer": "すりぃ",
+    "channel": "すりぃ",
+    "oembedTitle": "テレキャスタービーボーイ(long ver.) / すりぃ feat.鏡音レン",
+    "views": 70000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）。動画は long ver."
+  },
+  {
+    "id": "TA5OFS_xX0c",
+    "title": "シャルル",
+    "producer": "バルーン",
+    "channel": "須田景凪 バルーン",
+    "oembedTitle": "シャルル／flower",
+    "views": 100000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "Ja9qmYjXk6U",
+    "title": "太陽系デスコ",
+    "producer": "ナユタン星人",
+    "channel": "ナユタン星人Official / NayutalieN",
+    "oembedTitle": "ナユタン星人 - 太陽系デスコ (ft.初音ミク) OFFICIAL MUSIC VIDEO",
+    "views": 45000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "3x9_LpnRtAk",
+    "title": "ロケットサイダー",
+    "producer": "ナユタン星人",
+    "channel": "ナユタン星人Official / NayutalieN",
+    "oembedTitle": "ナユタン星人 - ロケットサイダー (ft.初音ミク) Official Music Video",
+    "views": 15000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "EMGyiiTC7sg",
+    "title": "カゲロウデイズ",
+    "producer": "じん",
+    "channel": "IA PROJECT",
+    "oembedTitle": "じん / カゲロウデイズ【OFFICIAL MUSIC VIDEO】",
+    "views": 25000000,
+    "viewsSource": "estimate",
+    "viewsNote": "検索結果に表示されたYouTube Music掲載値 約2500万（日付不明）を採用"
+  },
+  {
+    "id": "Xg-qfsKN2_E",
+    "title": "ロキ",
+    "producer": "みきとP",
+    "channel": "みきとP mikitoP OFFICIAL",
+    "oembedTitle": "みきとP 『 ロキ 』 MV",
+    "views": 50000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "0HYm60Mjm0k",
+    "title": "命に嫌われている。",
+    "producer": "カンザキイオリ",
+    "channel": "カンザキイオリ",
+    "oembedTitle": "命に嫌われている。/初音ミク",
+    "views": 30000000,
+    "viewsSource": "https://gendai.media/articles/-/89439",
+    "viewsNote": "現代ビジネス記事（2021年頃）時点で1777万回。現在値はその後の伸びを加味した概数"
+  },
+  {
+    "id": "3sEptl-psU0",
+    "title": "ロウワー",
+    "producer": "ぬゆり",
+    "channel": "Lanndo / ぬゆり Official",
+    "oembedTitle": "ぬゆり - ロウワー / Flower : Lower one's eyes",
+    "views": 63000000,
+    "viewsSource": "estimate",
+    "viewsNote": "検索結果に表示された約6300万回（日付不明）を採用"
+  },
+  {
+    "id": "HTxwOxFt5d4",
+    "title": "人マニア",
+    "producer": "原口沙輔",
+    "channel": "原口沙輔",
+    "oembedTitle": "人マニア - 重音テト",
+    "views": 40000000,
+    "viewsSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/116274",
+    "viewsNote": "ticketjam記事（日付不明）で2023年のデビュー曲が3300万回超。その後の伸びを加味"
+  },
+  {
+    "id": "F38EuG2dAyM",
+    "title": "イガク",
+    "producer": "原口沙輔",
+    "channel": "原口沙輔",
+    "oembedTitle": "イガク - 重音テト",
+    "views": 20000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "XCyKJD6uQyg",
+    "title": "ビターチョコデコレーション",
+    "producer": "syudou",
+    "channel": "syudou",
+    "oembedTitle": "【初音ミク】ビターチョコデコレーション【syudou】",
+    "views": 20000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "jMKPYg0uhCI",
+    "title": "マーシャル・マキシマイザー",
+    "producer": "柊マグネタイト",
+    "channel": "柊マグネタイト",
+    "oembedTitle": "柊マグネタイト - マーシャル・マキシマイザー / 可不",
+    "views": 50000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "TXzfQ0cP1P0",
+    "title": "恋愛裁判",
+    "producer": "40mP",
+    "channel": "40meterP",
+    "oembedTitle": "【初音ミク】 恋愛裁判 Love Trial 【オリジナルMV】",
+    "views": 65000000,
+    "viewsSource": "estimate",
+    "viewsNote": "検索結果に表示された40mPチャンネル掲載値 約6700万（日付不明）を丸め"
+  },
+  {
+    "id": "7hYxU6Y5Xfg",
+    "title": "シカバネーゼ",
+    "producer": "jon-YAKITORY",
+    "channel": "jon -YAKITORY",
+    "oembedTitle": "シカバネーゼ / jon-YAKITORY feat.flower (Official Video)",
+    "views": 30000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "19y8YTbvri8",
+    "title": "メズマライザー",
+    "producer": "サツキ",
+    "channel": "サツキ",
+    "oembedTitle": "メズマライザー / 初音ミク・重音テトSV - Mesmerizer",
+    "views": 200000000,
+    "viewsSource": "https://www.4gamers.com.tw/news/detail/68504/mesmerizer-achieved-100-million-views-at-youtube",
+    "viewsNote": "2024-11-17にYouTube 1億回突破（4Gamers）。現在値はその後の伸びを加味した概数"
+  },
+  {
+    "id": "u5mHVUwDf_0",
+    "title": "脱法ロック",
+    "producer": "Neru",
+    "channel": "Neru OFFICIAL",
+    "oembedTitle": "Neru - 脱法ロック(Law-evading Rock) feat. Kagamine Len",
+    "views": 20000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "7JANm3jOb2k",
+    "title": "ウミユリ海底譚",
+    "producer": "n-buna",
+    "channel": "ヨルシカ / n-buna Official",
+    "oembedTitle": "【初音ミク】 ウミユリ海底譚 【オリジナル曲】",
+    "views": 20000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "C7h6-jU1DCA",
+    "title": "抜錨",
+    "producer": "ナナホシ管弦楽団",
+    "channel": "ナナホシ管弦楽団/岩見陸official",
+    "oembedTitle": "抜錨 / 巡音ルカ - ナナホシ管弦楽団",
+    "views": 15000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "h4gC10fHLmU",
+    "title": "あぶく（VOCALOID ver.）",
+    "producer": "和田たけあき",
+    "channel": "和田たけあき",
+    "oembedTitle": "あぶく - 和田たけあき[VOCALOID ver.] MV",
+    "views": 300000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "ykqSbTvyUiw",
+    "title": "グリングリン（VOCALOID ver.）",
+    "producer": "和田たけあき",
+    "channel": "和田たけあき",
+    "oembedTitle": "【MV】グリングリン(VOCALOID ver.) - 和田たけあき / Green,Green (VOCALOID)",
+    "views": 500000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "9t3BywPorLg",
+    "title": "バグってる（VOCALOID ver.）",
+    "producer": "和田たけあき",
+    "channel": "和田たけあき",
+    "oembedTitle": "バグってる - 和田たけあき [VOCALOID ver.]",
+    "views": 300000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "SiiMSar5Lwo",
+    "title": "インヤンカンケイ（VOCALOID ver.）",
+    "producer": "和田たけあき",
+    "channel": "和田たけあき",
+    "oembedTitle": "インヤンカンケイ - 和田たけあき (VOCALOID ver.)",
+    "views": 200000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "ZEy36W1xX8c",
+    "title": "メルティランドナイトメア",
+    "producer": "はるまきごはん",
+    "channel": "はるまきごはん / Harumaki Gohan Official",
+    "oembedTitle": "メルティランドナイトメア / はるまきごはん feat.初音ミク - Melty Land Nightmare",
+    "views": 6000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "2INYgH-Gcjk",
+    "title": "ゼロトーキング",
+    "producer": "はるまきごはん",
+    "channel": "はるまきごはん / Harumaki Gohan Official",
+    "oembedTitle": "ゼロトーキング / はるまきごはん feat.初音ミク アニメMV",
+    "views": 3000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "WPXDz834NEo",
+    "title": "アタマモミ",
+    "producer": "はるまきごはん",
+    "channel": "はるまきごはん / Harumaki Gohan Official",
+    "oembedTitle": "アタマモミ / はるまきごはん feat.初音ミク & ナースロボ＿タイプT アニメMV",
+    "views": 800000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定。2025-08公開"
+  },
+  {
+    "id": "BBCRBlHT_Go",
+    "title": "マイバッド",
+    "producer": "はるまきごはん",
+    "channel": "はるまきごはん / Harumaki Gohan Official",
+    "oembedTitle": "マイバッド / はるまきごはん feat.初音ミク アニメMV",
+    "views": 200000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定。2026-10公開の新曲"
+  },
+  {
+    "id": "sjGK_jWADRE",
+    "title": "僕が夢を捨てて大人になるまで",
+    "producer": "傘村トータ",
+    "channel": "傘村トータ",
+    "oembedTitle": "僕が夢を捨てて大人になるまで　/  feat. 初音ミク",
+    "views": 5000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "bMWg0-dSP9s",
+    "title": "人工呼吸",
+    "producer": "傘村トータ",
+    "channel": "傘村トータ",
+    "oembedTitle": "人工呼吸　/  feat. 初音ミク",
+    "views": 600000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "syD6riNwXcw",
+    "title": "LIFE",
+    "producer": "傘村トータ",
+    "channel": "傘村トータ",
+    "oembedTitle": "LIFE　/  feat. 初音ミク",
+    "views": 400000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "p9FJXfGHtDA",
+    "title": "ヴィラン",
+    "producer": "てにをは",
+    "channel": "てにをは",
+    "oembedTitle": "ヴィラン / flower・てにをは (villain/ flower・teniwoha)",
+    "views": 30000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "q90SFMi8aUg",
+    "title": "ザムザ",
+    "producer": "てにをは",
+    "channel": "てにをは",
+    "oembedTitle": "ザムザ / てにをは feat.初音ミク",
+    "views": 12000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "_-Vd0ZGB-lo",
+    "title": "パノプティコン",
+    "producer": "r-906",
+    "channel": "r-906",
+    "oembedTitle": "パノプティコン / 初音ミク",
+    "views": 5000000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  },
+  {
+    "id": "mGN-tANhCdQ",
+    "title": "ピプパペット",
+    "producer": "r-906",
+    "channel": "r-906",
+    "oembedTitle": "ピプパペット / r-906 feat.初音ミク",
+    "views": 1500000,
+    "viewsSource": "estimate",
+    "viewsNote": "推定（根拠記事見つからず）"
+  }
+]

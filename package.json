@@ -1,0 +1,16 @@
+{
+  "name": "vocaloid-gacha",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "data:sample": "node scripts/build_sample.mjs",
+    "data:fetch": "node scripts/fetch_stats.mjs"
+  },
+  "devDependencies": {
+    "vite": "6.3.5"
+  }
+}

@@ -1,0 +1,97 @@
+// 効果音はすべて Web Audio で合成（音源ファイルは使わない）。
+let ctx = null;
+let enabled = true;
+
+export function setSound(on) {
+  enabled = on;
+}
+export function soundOn() {
+  return enabled;
+}
+
+function ac() {
+  if (!enabled) return null;
+  try {
+    if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
+    if (ctx.state === 'suspended') ctx.resume();
+    return ctx;
+  } catch {
+    return null;
+  }
+}
+
+function tone(c, { freq, start = 0, dur = 0.2, type = 'triangle', gain = 0.18, glideTo }) {
+  const t = c.currentTime + start;
+  const o = c.createOscillator();
+  const g = c.createGain();
+  o.type = type;
+  o.frequency.setValueAtTime(freq, t);
+  if (glideTo) o.frequency.exponentialRampToValueAtTime(glideTo, t + dur);
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(gain, t + 0.012);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  o.connect(g).connect(c.destination);
+  o.start(t);
+  o.stop(t + dur + 0.05);
+}
+
+function noise(c, { start = 0, dur = 0.25, gain = 0.25, from = 1800, to = 5200 }) {
+  const t = c.currentTime + start;
+  const len = Math.floor(c.sampleRate * dur);
+  const buf = c.createBuffer(1, len, c.sampleRate);
+  const d = buf.getChannelData(0);
+  for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / len);
+  const src = c.createBufferSource();
+  src.buffer = buf;
+  const f = c.createBiquadFilter();
+  f.type = 'bandpass';
+  f.Q.value = 0.9;
+  f.frequency.setValueAtTime(from, t);
+  f.frequency.exponentialRampToValueAtTime(to, t + dur);
+  const g = c.createGain();
+  g.gain.value = gain;
+  src.connect(f).connect(g).connect(c.destination);
+  src.start(t);
+}
+
+const N = (semi) => 440 * Math.pow(2, (semi - 9) / 12); // 0 = C4
+
+export const sfx = {
+  tap() {
+    const c = ac();
+    if (c) tone(c, { freq: 880, dur: 0.06, type: 'square', gain: 0.05 });
+  },
+  tension() {
+    const c = ac();
+    if (c) tone(c, { freq: 180, glideTo: 420, dur: 0.55, type: 'sawtooth', gain: 0.04 });
+  },
+  tear() {
+    const c = ac();
+    if (c) noise(c, { dur: 0.32 });
+  },
+  flip() {
+    const c = ac();
+    if (c) noise(c, { dur: 0.08, gain: 0.12, from: 3000, to: 6000 });
+  },
+  reveal(rarity) {
+    const c = ac();
+    if (!c) return;
+    const seq = {
+      N: [[12, 0]],
+      R: [[12, 0], [19, 0.09]],
+      SR: [[12, 0], [16, 0.08], [19, 0.16], [24, 0.24]],
+      SSR: [[7, 0], [12, 0.07], [16, 0.14], [19, 0.21], [24, 0.28], [28, 0.36]],
+      UR: [[0, 0], [7, 0.06], [12, 0.12], [16, 0.18], [19, 0.24], [24, 0.3], [28, 0.36], [31, 0.42], [36, 0.5]],
+    }[rarity];
+    for (const [s, at] of seq) tone(c, { freq: N(s + 12), start: at, dur: 0.28, gain: 0.12 });
+    if (rank(rarity) >= 3) {
+      // 和音で余韻
+      for (const s of [24, 28, 31]) tone(c, { freq: N(s), start: seq.at(-1)[1] + 0.12, dur: 1.2, type: 'sine', gain: 0.07 });
+    }
+    if (rarity === 'UR') noise(c, { start: 0.5, dur: 0.9, gain: 0.08, from: 6000, to: 9000 });
+  },
+};
+
+function rank(k) {
+  return ['N', 'R', 'SR', 'SSR', 'UR'].indexOf(k);
+}
