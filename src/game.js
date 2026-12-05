@@ -1,12 +1,12 @@
-// 1 日のパック・ログインボーナス・天井・かけら・ピックアップ。すべて端末の中だけで計算する。
+// 引く → かけらが貯まる → 機能を解放する、の流れ。回数の制限はない。すべて端末の中だけで計算する。
 import { S, save } from './store.js';
-import { makePools, pickTier, pickSong, rank, ORDER } from './rarity.js';
+import { makePools, pickTier, pickSong, rank } from './rarity.js';
 
-export const DAILY = { single: 5, ten: 1 };
 export const PITY = 50; // この回数 SSR 以上が出なければ、次は SSR 以上
-export const SHARD_GAIN = { N: 1, R: 3, SR: 8, SSR: 20, UR: 50 }; // ダブり 1 枚で増えるかけら
-export const SHARD_COST = { N: 15, R: 40, SR: 100, SSR: 250, UR: 600 }; // 交換に要るかけら
-export const LOGIN_SHARDS = 10;
+export const BASE_SHARDS = 2; // 1 枚引くたびに必ず増えるかけら
+export const DUP_SHARDS = { N: 2, R: 4, SR: 10, SSR: 25, UR: 60 }; // ダブったときの上乗せ
+export const SHARD_COST = { N: 15, R: 40, SR: 100, SSR: 250, UR: 600 }; // 未入手の曲との交換
+export const LOGIN_GIFT = [20, 20, 40, 20, 20, 40, 100]; // 連続ログイン 1〜7 日目のかけら（8 日目からはまた 1 日目）
 
 const pad = (n) => String(n).padStart(2, '0');
 export const dayKey = (d = new Date()) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
@@ -16,38 +16,52 @@ const yesterday = () => {
   return dayKey(d);
 };
 
-export function msToReset() {
-  const n = new Date();
-  const t = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1);
-  return t - n;
-}
-
-/** 日付が変わっていたら、パックを回復し、ログインボーナスを渡す。その日初めてなら内容を返す */
+/** その日初めて開いたときだけ、ログインボーナス（かけら）を渡して内容を返す */
 export function checkIn() {
   const today = dayKey();
-  if (S.daily.date === today) return null;
-  S.daily = { date: today, ...DAILY };
+  if (S.login.last === today) return null;
   S.login.streak = S.login.last === yesterday() ? S.login.streak + 1 : 1;
   S.login.last = today;
   S.login.days += 1;
-  const reward = { streak: S.login.streak, shards: LOGIN_SHARDS, single: 0, ten: 0 };
-  if (S.login.streak % 7 === 0) reward.ten = 1;
-  else if (S.login.streak % 3 === 0) reward.single = 2;
-  S.shards += reward.shards;
-  S.bonus.single += reward.single;
-  S.bonus.ten += reward.ten;
+  const day = ((S.login.streak - 1) % 7) + 1;
+  const shards = LOGIN_GIFT[day - 1];
+  S.shards += shards;
   save();
-  return reward;
+  return { streak: S.login.streak, day, shards };
 }
 
-export const left = (kind) => S.daily[kind] + S.bonus[kind];
-
-function consume(kind) {
-  if (S.daily[kind] > 0) S.daily[kind] -= 1;
-  else if (S.bonus[kind] > 0) S.bonus[kind] -= 1;
-  else return false;
-  return true;
+/** パック：全曲と、曲数の多いボーカル別。鏡音リン・レンはひとつにまとめる */
+export function makePacks(songs, minSongs = 8) {
+  const count = {};
+  for (const s of songs) for (const v of s.vocals || []) count[v] = (count[v] || 0) + 1;
+  const groups = [];
+  const used = new Set();
+  const rinlen = songs.filter((s) => s.vocals?.some((v) => v === '鏡音リン' || v === '鏡音レン'));
+  for (const [v] of Object.entries(count).sort((a, b) => b[1] - a[1])) {
+    if (used.has(v)) continue;
+    if (v === '鏡音リン' || v === '鏡音レン') {
+      used.add('鏡音リン').add('鏡音レン');
+      if (rinlen.length >= minSongs) groups.push({ key: 'v:鏡音リン・レン', label: '鏡音リン・レン', songs: rinlen });
+      continue;
+    }
+    used.add(v);
+    const list = songs.filter((s) => s.vocals?.includes(v));
+    if (list.length >= minSongs) groups.push({ key: `v:${v}`, label: v, songs: list });
+  }
+  return [{ key: 'all', label: '全曲', songs }, ...groups];
 }
+
+/** 解放の順番と必要なかけら。最初は 10 連、そのあとボーカル別パックを曲数の多い順に */
+export function makeUnlocks(packs) {
+  return [
+    { id: 'ten', name: '10連', cost: 100, note: '10 枚まとめて引ける。10 枚目は SR 以上' },
+    ...packs
+      .filter((p) => p.key !== 'all')
+      .map((p, i) => ({ id: p.key, name: `${p.label}パック`, cost: 150 + i * 60, note: `${p.label}の歌声の曲だけが出る（${p.songs.length} 曲）`, pack: p })),
+  ];
+}
+
+export const isUnlocked = (id) => id === 'all' || S.unlocked.includes(id);
 
 /** 日替わりのピックアップ P（2 曲以上ある P から、日付で決まる） */
 export function pickupOf(songs, date = dayKey()) {
@@ -62,11 +76,15 @@ export function pickupOf(songs, date = dayKey()) {
   return ps[(h >>> 0) % ps.length];
 }
 
-export function createGame(songs) {
-  const pools = makePools(songs);
+export function createGame(songs, packs) {
   const pickup = pickupOf(songs);
+  const poolCache = new Map();
+  const poolsOf = (pack) => {
+    if (!poolCache.has(pack.key)) poolCache.set(pack.key, makePools(pack.songs));
+    return poolCache.get(pack.key);
+  };
 
-  function one(minRank = 0) {
+  function one(pools, minRank = 0) {
     let min = minRank;
     const pityHit = S.pity >= PITY - 1;
     if (pityHit) min = Math.max(min, rank('SSR'));
@@ -80,31 +98,37 @@ export function createGame(songs) {
     const dup = Boolean(S.owned[song.id]);
     S.owned[song.id] = (S.owned[song.id] || 0) + 1;
     S.pulls += 1;
-    let shards = 0;
-    if (dup) {
-      shards = SHARD_GAIN[song.rarity];
-      S.shards += shards;
-    } else if (!S.newIds.includes(song.id)) S.newIds.push(song.id);
+    const shards = BASE_SHARDS + (dup ? DUP_SHARDS[song.rarity] : 0);
+    S.shards += shards;
+    if (!dup && !S.newIds.includes(song.id)) S.newIds.push(song.id);
     return { song, fresh: !dup, shards };
   }
 
   return {
-    pools,
     pickup,
-    /** kind: 'single' | 'ten'。残りが無ければ null */
-    draw(kind) {
-      if (!consume(kind)) return null;
+    poolsOf,
+    /** kind: 'single' | 'ten'。10 連が未解放なら null */
+    draw(kind, pack) {
+      if (kind === 'ten' && !isUnlocked('ten')) return null;
+      if (!isUnlocked(pack.key)) return null;
+      const pools = poolsOf(pack);
       const n = kind === 'ten' ? 10 : 1;
       const out = [];
       for (let i = 0; i < n; i++) {
         const last = kind === 'ten' && i === n - 1;
-        const { song, pityHit } = one(last ? rank('SR') : 0);
+        const { song, pityHit } = one(pools, last ? rank('SR') : 0);
         out.push({ ...record(song), pityHit });
       }
       save();
       return out;
     },
-    exchangeCost: (song) => SHARD_COST[song.rarity],
+    unlock(u) {
+      if (isUnlocked(u.id) || S.shards < u.cost) return false;
+      S.shards -= u.cost;
+      S.unlocked.push(u.id);
+      save();
+      return true;
+    },
     exchange(song) {
       const cost = SHARD_COST[song.rarity];
       if (S.owned[song.id] || S.shards < cost) return false;
@@ -116,5 +140,3 @@ export function createGame(songs) {
     },
   };
 }
-
-export { ORDER };

@@ -23,6 +23,8 @@ export function achievementList(songs) {
     { id: 'pulls300', name: '合計 300 枚', title: 'ガチャの住人', done: S.pulls >= 300 },
     { id: 'streak3', name: '3 日連続', title: '三日坊主じゃない', done: S.login.streak >= 3 },
     { id: 'streak7', name: '7 日連続', title: '毎日ボカロ', done: S.login.streak >= 7 },
+    { id: 'unlockTen', name: '10連を解放', title: 'まとめ引き', done: S.unlocked.includes('ten') },
+    { id: 'packs3', name: 'ボーカル別パックを 3 つ解放', title: '歌声めぐり', done: S.unlocked.filter((x) => x.startsWith('v:')).length >= 3 },
     { id: 'firstUR', name: 'UR を引く', title: '1 億回の重み', done: songs.some((s) => s.rarity === 'UR' && S.owned[s.id]) },
     { id: 'z25', name: '図鑑 25%', title: '収集家見習い', done: own / n >= 0.25 },
     { id: 'z50', name: '図鑑 50%', title: '収集家', done: own / n >= 0.5 },

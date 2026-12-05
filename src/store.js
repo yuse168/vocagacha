@@ -10,8 +10,8 @@ const fresh = () => ({
   haptics: true,
   shards: 0, // かけら
   pity: 0, // SSR 以上が出ていない連続回数
-  daily: { date: '', single: 0, ten: 0 }, // 今日の残り
-  bonus: { single: 0, ten: 0 }, // ログインボーナスでもらった分（日をまたいで残る）
+  unlocked: [], // かけらで解放したもの（'ten'、'v:初音ミク' など）
+  pack: 'all', // いま選んでいるパック
   login: { last: '', streak: 0, days: 0 },
   fav: null, // 推しカード
   title: null, // 表示する称号（実績 ID）
