@@ -7,7 +7,7 @@ export const FRAMES = [
   { key: 'red', name: '朱', need: 'streak7', hint: '7 日連続で遊ぶ' },
   { key: 'gold', name: '金', need: 'pcomp1', hint: 'P を 1 人コンプする' },
   { key: 'ink', name: '銀', need: 'pulls300', hint: '合計 300 枚引く' },
-  { key: 'holo', name: '虹', need: 'tier-UR', hint: 'UR をすべて集める' },
+  { key: 'holo', name: '虹', need: 'tier-LR', hint: 'LR をすべて集める' },
 ];
 
 export function achievementList(songs) {
@@ -25,7 +25,9 @@ export function achievementList(songs) {
     { id: 'streak7', name: '7 日連続', title: '毎日ボカロ', done: S.login.streak >= 7 },
     { id: 'unlockTen', name: '10連を解放', title: 'まとめ引き', done: S.unlocked.includes('ten') },
     { id: 'packs3', name: 'ボーカル別パックを 3 つ解放', title: '歌声めぐり', done: S.unlocked.filter((x) => x.startsWith('v:')).length >= 3 },
-    { id: 'firstUR', name: 'UR を引く', title: '1 億回の重み', done: songs.some((s) => s.rarity === 'UR' && S.owned[s.id]) },
+    { id: 'firstUR', name: 'UR 以上を引く', title: '3,000 万回の重み', done: songs.some((s) => ['UR', 'LR', 'GOD'].includes(s.rarity) && S.owned[s.id]) },
+    { id: 'firstLR', name: 'LR 以上を引く', title: '1 億回の重み', done: songs.some((s) => ['LR', 'GOD'].includes(s.rarity) && S.owned[s.id]) },
+    { id: 'firstGOD', name: 'GOD を引く', title: '神曲', done: songs.some((s) => s.rarity === 'GOD' && S.owned[s.id]) },
     { id: 'z25', name: '図鑑 25%', title: '収集家見習い', done: own / n >= 0.25 },
     { id: 'z50', name: '図鑑 50%', title: '収集家', done: own / n >= 0.5 },
     { id: 'z100', name: '図鑑コンプ', title: 'ボカロ全集', done: own === n },

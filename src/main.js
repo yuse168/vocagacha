@@ -1,8 +1,10 @@
 import './style.css';
 import data from './data/songs.json';
-import { ORDER, rank, best, rarityOf, formatViews, formatDate, activeRates } from './rarity.js';
+import { RARITIES, ORDER, rank, best, rarityOf, rarityLabel, formatViews, formatDate, activeRates } from './rarity.js';
 import { S, save, owns, ownedCount } from './store.js';
-import { createGame, checkIn, makePacks, makeUnlocks, isUnlocked, PITY, BASE_SHARDS, SHARD_COST, LOGIN_GIFT } from './game.js';
+import { createGame, checkIn, makePacks, makeUnlocks, isUnlocked, PITY, PITY_TIER, TEN_TIER, BASE_SHARDS, SHARD_COST, LOGIN_GIFT } from './game.js';
+// 演出の段の目安
+const [R_SR, R_SSR, R_UR, R_LR] = ['SR', 'SSR', 'UR', 'LR'].map(rank);
 import { achievementList, checkAchievements, FRAMES, frameUnlocked } from './achievements.js';
 import { sfx, setSound } from './sound.js';
 import { buzz, BUZZ, confetti, flyTo, holo, wait } from './fx.js';
@@ -175,7 +177,7 @@ function renderGacha() {
     }
 
     <section class="meters">
-      <div class="meter-row"><span>SSR 以上確定まで</span><b class="num">あと ${PITY - S.pity} 回</b></div>
+      <div class="meter-row"><span>${PITY_TIER} 以上確定まで</span><b class="num">あと ${PITY - S.pity} 回</b></div>
       <div class="bar" role="img" aria-label="天井まで ${S.pity} / ${PITY}"><span style="width:${(S.pity / PITY) * 100}%"></span></div>
       <div class="meter-row"><span>図鑑</span><b class="num">${ownedCount(songs)} / ${songs.length}（${pct()}%）</b></div>
     </section>
@@ -190,7 +192,7 @@ function renderGacha() {
           )
           .join('')}
       </tbody></table>
-      <p>1 枚引くたびにかけら +${BASE_SHARDS}。ダブりはさらに上乗せ。10連の 10 枚目は SR 以上。${PITY} 回続けて SSR 以上が出なければ、次は SSR 以上。ピックアップ P の曲は同じレア度の中で 3 倍。</p>
+      <p>1 枚引くたびにかけら +${BASE_SHARDS}。ダブりはさらに上乗せ。10連の 10 枚目は ${TEN_TIER} 以上。${PITY} 回続けて ${PITY_TIER} 以上が出なければ、次は ${PITY_TIER} 以上。ピックアップ P の曲は同じレア度の中で 3 倍。</p>
     </details>
     <p class="asof">YouTube 再生数・${asOf}時点${isSample ? '（見本データ：再生数は推定を含む）' : ''}</p>
     <p class="legal-short">非公式ファンサイトです。曲・MV・サムネイルの権利は各作者と権利者にあります。ボーカル名は文字だけで表示しています。<button type="button" class="link" id="about-link">このサイトについて</button></p>
@@ -250,11 +252,11 @@ async function doUnlock() {
       <button class="btn btn-quiet" id="unlock-close" type="button">あとで</button>
     </div>`;
   await wait(20);
-  stage.classList.add('in', 'burst', 'burst-UR');
+  stage.classList.add('in', 'burst', 'burst-LR');
   sfx.unlock();
-  sfx.reveal('UR');
-  buzz(BUZZ.UR);
-  confetti('UR');
+  sfx.reveal('LR');
+  buzz(BUZZ.LR);
+  confetti('LR');
   if (u.pack) S.pack = u.pack.key;
   save();
   const got = checkAchievements(songs);
@@ -271,7 +273,7 @@ async function doUnlock() {
 
 /* ---------- カード ---------- */
 function cardHTML(s, { big = false, fresh = false, frame = '' } = {}) {
-  const shiny = rank(s.rarity) >= 3 ? 'holo' : '';
+  const shiny = rank(s.rarity) >= R_UR ? 'holo' : '';
   return `
     <article class="card r-${s.rarity} ${big ? 'card-big' : ''} ${shiny} ${frame ? 'frame-' + frame : ''}" data-id="${s.id}">
       <div class="obi">
@@ -403,8 +405,9 @@ function tearInteraction(stage, onProgress) {
 async function opening(results, kind) {
   const top = best(results.map((r) => r.song)).rarity;
   // 昇格演出：SR 以上のとき 4 回に 1 回、ひとつ下の色から始めて上がる（出る確率は変わらない）
-  const promo = rank(top) >= 2 && Math.random() < 0.25;
+  const promo = rank(top) >= R_SR && Math.random() < 0.25;
   const shown = promo ? ORDER[rank(top) - 1] : top;
+  const stampText = (k) => (k === 'GOD' ? '神確定' : '虹確定');
 
   const stage = $('#stage');
   stage.className = `stage g-${shown}`;
@@ -414,7 +417,8 @@ async function opening(results, kind) {
     <div class="flash" aria-hidden="true"></div>
     <div class="rays" aria-hidden="true"></div>
     <div class="stage-pack">${packInner()}</div>
-    <p class="stamp" aria-hidden="true">虹確定</p>
+    <p class="stamp" aria-hidden="true">${stampText(shown)}</p>
+    <p class="god-slam" aria-hidden="true">GOD<small>1.5億回再生〜</small></p>
     <p class="stage-hint">帯を右へなぞって開ける<small>タップでも開きます</small></p>
   `;
   document.body.classList.add('lock');
@@ -423,8 +427,8 @@ async function opening(results, kind) {
 
   let stamped = false;
   await tearInteraction(stage, (p) => {
-    stage.classList.toggle('shaking', p > 0.05 && rank(shown) >= 2);
-    if (shown === 'UR' && p > 0.5 && !stamped) {
+    stage.classList.toggle('shaking', p > 0.05 && rank(shown) >= R_SR);
+    if (rank(shown) >= R_LR && p > 0.5 && !stamped) {
       stamped = true;
       stage.classList.add('stamped');
       buzz(BUZZ.SR);
@@ -446,17 +450,31 @@ async function opening(results, kind) {
     await wait(260);
     stage.classList.remove(...ORDER.map((k) => `g-${k}`));
     stage.classList.add(`g-${top}`);
-    if (top === 'UR') stage.classList.add('stamped');
+    if (rank(top) >= R_LR) {
+      $('.stamp', stage).textContent = stampText(top);
+      stage.classList.add('stamped');
+    }
     await wait(420);
+  }
+
+  if (top === 'GOD') {
+    // 最上位だけの演出：暗転 → 金の「GOD」が落ちてくる → 画面が揺れる
+    stage.classList.add('god-dark');
+    await wait(700);
+    stage.classList.add('god');
+    sfx.reveal('GOD');
+    buzz(BUZZ.GOD);
+    await wait(1300);
+    stage.classList.remove('god-dark');
   }
 
   stage.classList.add('burst', `burst-${top}`);
   if (results.length === 1) {
-    sfx.reveal(top);
-    buzz(BUZZ[top]);
+    if (top !== 'GOD') sfx.reveal(top);
+    if (top !== 'GOD') buzz(BUZZ[top]);
     confetti(top);
   }
-  await wait(rank(top) >= 3 ? 560 : 300);
+  await wait(rank(top) >= R_UR ? 560 : 300);
 
   if (results.length === 1) showSingle(stage, results[0], kind);
   else await showTen(stage, results, kind);
@@ -473,7 +491,7 @@ function closeStage() {
 }
 
 function rarityLine(r) {
-  return { N: 'N　10万回再生〜', R: 'R　100万回再生〜', SR: 'SR　1,000万回再生〜', SSR: 'SSR　5,000万回再生〜', UR: 'UR　1億回再生〜' }[r];
+  return `${r}　${rarityLabel(r).replace('回〜', '回再生〜')}`;
 }
 
 /** 開封のあと：NEW を図鑑へ飛ばし、かけらとゲージを更新し、解放できるなら知らせる */
@@ -595,23 +613,23 @@ async function showTen(stage, results, kind) {
       slots[i].classList.add('flipped');
       continue;
     }
-    if (isLast && rr >= 2) {
-      // 最後の 1 枚：溜めてから大きく見せる
+    if (isLast && rr >= R_SR) {
+      // 最後の 1 枚：溜めてから大きく見せる（上の段ほど長く）
       slots[i].classList.add('charging', `c-${r.song.rarity}`);
       sfx.tension();
       buzz(BUZZ.tear);
-      await wait(rr >= 3 ? 900 : 500);
+      await wait(rr >= R_LR ? 1300 : rr >= R_UR ? 900 : 500);
       slots[i].classList.remove('charging');
       slots[i].classList.add('flipped');
       sfx.reveal(r.song.rarity);
       buzz(BUZZ[r.song.rarity]);
       confetti(r.song.rarity);
       flashStage(stage, r.song.rarity);
-      if (rr >= 3) await bigReveal(stage, r);
+      if (rr >= R_SSR) await bigReveal(stage, r);
       else await wait(420);
     } else {
       slots[i].classList.add('flipped');
-      if (rr >= 2) {
+      if (rr >= R_SR) {
         sfx.reveal(r.song.rarity);
         buzz(BUZZ[r.song.rarity]);
         flashStage(stage, r.song.rarity);
@@ -975,7 +993,7 @@ function shareProfile() {
 function openTutorial(then) {
   const pages = [
     ['パックを開ける', '「1曲引く」で何回でも引けます。開いたら<b>帯を指で右へなぞる</b>と破れます（タップでも開きます）。中からもれる光の色が、レア度の予感。虹色なら UR 確定。'],
-    ['再生数がレア度', 'YouTube の再生数が多い曲ほどレア。N 10万回〜、R 100万回〜、SR 1,000万回〜、SSR 5,000万回〜、UR 1億回〜。開けた曲は、その場で公式の埋め込みプレイヤーで聴けます。'],
+    ['再生数がレア度', `YouTube の再生数が多い曲ほどレア。${[...RARITIES].reverse().map((r) => `${r.key} ${r.label}`).join('、')}。開けた曲は、その場で公式の埋め込みプレイヤーで聴けます。`],
     ['かけらで解放', `引くたびに<b>かけら</b>が貯まります（ダブりはさらに多め）。かけら ${UNLOCKS[0].cost} で<b>10連</b>、その先は<b>ボーカル別パック</b>（${packs
       .filter((p) => p.key !== 'all')
       .map((p) => p.label)

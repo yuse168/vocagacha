@@ -2,10 +2,12 @@
 import { S, save } from './store.js';
 import { makePools, pickTier, pickSong, rank } from './rarity.js';
 
-export const PITY = 50; // この回数 SSR 以上が出なければ、次は SSR 以上
+export const PITY = 60; // この回数 UR 以上が出なければ、次は UR 以上
+export const PITY_TIER = 'UR';
+export const TEN_TIER = 'SR'; // 10 連の 10 枚目はこの段以上
 export const BASE_SHARDS = 2; // 1 枚引くたびに必ず増えるかけら
-export const DUP_SHARDS = { N: 2, R: 4, SR: 10, SSR: 25, UR: 60 }; // ダブったときの上乗せ
-export const SHARD_COST = { N: 15, R: 40, SR: 100, SSR: 250, UR: 600 }; // 未入手の曲との交換
+export const DUP_SHARDS = { N: 1, R: 2, HR: 3, SR: 5, SSR: 10, UR: 25, LR: 60, GOD: 150 }; // ダブったときの上乗せ
+export const SHARD_COST = { N: 10, R: 20, HR: 40, SR: 70, SSR: 120, UR: 250, LR: 500, GOD: 1000 }; // 未入手の曲との交換
 export const LOGIN_GIFT = [20, 20, 40, 20, 20, 40, 100]; // 連続ログイン 1〜7 日目のかけら（8 日目からはまた 1 日目）
 
 const pad = (n) => String(n).padStart(2, '0');
@@ -87,10 +89,10 @@ export function createGame(songs, packs) {
   function one(pools, minRank = 0) {
     let min = minRank;
     const pityHit = S.pity >= PITY - 1;
-    if (pityHit) min = Math.max(min, rank('SSR'));
+    if (pityHit) min = Math.max(min, rank(PITY_TIER));
     const tier = pickTier(pools, min);
     const song = pickSong(pools[tier], pickup);
-    S.pity = rank(tier) >= rank('SSR') ? 0 : S.pity + 1;
+    S.pity = rank(tier) >= rank(PITY_TIER) ? 0 : S.pity + 1;
     return { song, pityHit };
   }
 
@@ -116,7 +118,7 @@ export function createGame(songs, packs) {
       const out = [];
       for (let i = 0; i < n; i++) {
         const last = kind === 'ten' && i === n - 1;
-        const { song, pityHit } = one(pools, last ? rank('SR') : 0);
+        const { song, pityHit } = one(pools, last ? rank(TEN_TIER) : 0);
         out.push({ ...record(song), pityHit });
       }
       save();

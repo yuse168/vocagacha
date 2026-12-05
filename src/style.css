@@ -13,8 +13,12 @@
   --N: #7d7a73;
   --R: #2f6fb5;
   --SR: #2b8452;
+  --HR: #6f4fb0;
   --SSR: #b8860b;
-  --UR: #b23a8c;
+  --UR: #c22d4f;
+  --LR: #b23a8c;
+  --GOD: #1e1f24;
+  --gold: #f2c230;
   --holo: linear-gradient(100deg, #d9467a 0%, #e48a2c 22%, #3c9a5f 46%, #2f78c4 70%, #8b4bc7 100%);
 
   --r-s: 8px;
@@ -181,8 +185,8 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
   border-radius: 6px; color: var(--on-color); background: var(--c);
   font-family: var(--f-head); font-weight: 400; font-size: 14px; line-height: 24px; text-align: center;
 }
-.r-N { --c: var(--N); } .r-R { --c: var(--R); } .r-SR { --c: var(--SR); } .r-SSR { --c: var(--SSR); } .r-UR { --c: var(--UR); }
-.rar.r-UR { background: var(--holo); }
+.r-N { --c: var(--N); } .r-R { --c: var(--R); } .r-SR { --c: var(--SR); } .r-HR { --c: var(--HR); } .r-SSR { --c: var(--SSR); } .r-UR { --c: var(--UR); } .r-GOD { --c: var(--GOD); } .r-LR { --c: var(--LR); }
+.rar.r-LR { background: var(--holo); }
 .asof { margin: 16px 0 0; color: var(--ink-3); font-size: 13px; }
 .legal-short { margin: 8px 0 0; color: var(--ink-3); font-size: 12px; line-height: 1.6; }
 .link { padding: 0 4px; border: 0; background: none; text-decoration: underline; font-size: 12px; color: var(--ink-2); min-height: 32px; }
@@ -307,12 +311,12 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
 .g-R { --g: var(--R); }
 .g-SR { --g: var(--SR); }
 .g-SSR { --g: #f2c230; }
-.g-UR .glow { background: radial-gradient(ellipse at 50% 0%, rgb(255 255 255 / 0.9) 0%, transparent 60%), conic-gradient(from 180deg at 50% 0%, #d9467a, #e48a2c, #3c9a5f, #2f78c4, #8b4bc7, #d9467a); -webkit-mask: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 72%); mask: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 72%); }
-.stage.g-SSR .stage-pack, .stage.g-UR .stage-pack { box-shadow: 6px 6px 0 var(--ink), 0 0 calc(var(--tear) * 40px) calc(var(--tear) * 6px) var(--g, #f2c230); }
-.stage.g-UR .stage-pack { --g: #d9467a; }
+.g-LR .glow { background: radial-gradient(ellipse at 50% 0%, rgb(255 255 255 / 0.9) 0%, transparent 60%), conic-gradient(from 180deg at 50% 0%, #d9467a, #e48a2c, #3c9a5f, #2f78c4, #8b4bc7, #d9467a); -webkit-mask: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 72%); mask: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 72%); }
+.stage.g-SSR .stage-pack, .stage.g-LR .stage-pack { box-shadow: 6px 6px 0 var(--ink), 0 0 calc(var(--tear) * 40px) calc(var(--tear) * 6px) var(--g, #f2c230); }
+.stage.g-LR .stage-pack { --g: #d9467a; }
 
 .stage.shaking .stage-pack { animation: shake 0.08s linear infinite; }
-.stage.g-SSR.shaking .stage-pack, .stage.g-UR.shaking .stage-pack { animation-duration: 0.06s; }
+.stage.g-SSR.shaking .stage-pack, .stage.g-LR.shaking .stage-pack { animation-duration: 0.06s; }
 @keyframes shake {
   0% { transform: translate(-50%, -50%) rotate(-1.2deg); }
   50% { transform: translate(calc(-50% + 3px), calc(-50% - 1px)) rotate(1.2deg); }
@@ -323,7 +327,7 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
   position: absolute; left: 50%; top: calc(42% - 210px); margin: 0;
   transform: translateX(-50%) rotate(-8deg) scale(2); opacity: 0;
   padding: 4px 16px; border: 4px solid currentColor; border-radius: 8px;
-  font-family: var(--f-head); font-size: 28px; color: var(--UR); background: var(--face);
+  font-family: var(--f-head); font-size: 28px; color: var(--LR); background: var(--face);
   pointer-events: none;
 }
 .stage.stamped .stamp { animation: stamp 0.28s cubic-bezier(.2,.8,.3,1.3) forwards; }
@@ -350,7 +354,7 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
 .burst-R .flash { --fc: var(--R); --fo: 0.45; }
 .burst-SR .flash { --fc: var(--SR); --fo: 0.7; }
 .burst-SSR .flash { --fc: #f2c230; --fo: 0.9; }
-.burst-UR .flash { background: var(--holo); --fo: 1; }
+.burst-LR .flash { background: var(--holo); --fo: 1; }
 .stage.burst .flash { animation: flash 0.9s ease-out forwards; }
 @keyframes flash { 0% { opacity: var(--fo); } 100% { opacity: 0; } }
 .rays {
@@ -360,13 +364,13 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
 }
 .burst-SR .rays { --rc: color-mix(in srgb, var(--SR) 25%, transparent); }
 .burst-SSR .rays { --rc: color-mix(in srgb, #f2c230 45%, transparent); }
-.burst-UR .rays { --rc: color-mix(in srgb, var(--UR) 35%, transparent); }
-.stage.burst-SR .rays, .stage.burst-SSR .rays, .stage.burst-UR .rays { animation: rays 2s ease-out forwards; }
+.burst-LR .rays { --rc: color-mix(in srgb, var(--LR) 35%, transparent); }
+.stage.burst-SR .rays, .stage.burst-SSR .rays, .stage.burst-LR .rays { animation: rays 2s ease-out forwards; }
 @keyframes rays { 0% { opacity: 1; transform: rotate(0); } 100% { opacity: 0; transform: rotate(50deg); } }
 .stage.pop .flash { animation: pop 0.45s ease-out; }
 .pop-SR .flash { --fc: var(--SR); --fo: 0.4; }
 .pop-SSR .flash { --fc: #f2c230; --fo: 0.7; }
-.pop-UR .flash { background: var(--holo); --fo: 0.8; }
+.pop-LR .flash { background: var(--holo); --fo: 0.8; }
 @keyframes pop { 0% { opacity: var(--fo); } 100% { opacity: 0; } }
 
 .confetti { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 40; }
@@ -378,7 +382,7 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
 
 .result { position: relative; max-width: 440px; margin: 0 auto; padding: calc(16px + var(--sat)) 16px 0; }
 .result-label { margin: 0 0 12px; text-align: center; font-family: var(--f-head); font-size: 20px; font-feature-settings: 'palt'; }
-.r-text-R { color: var(--R); } .r-text-SR { color: var(--SR); } .r-text-SSR { color: var(--SSR); } .r-text-UR { color: var(--UR); }
+.r-text-R { color: var(--R); } .r-text-SR { color: var(--SR); } .r-text-SSR { color: var(--SSR); } .r-text-LR { color: var(--LR); }
 .dup { margin: 12px 0 0; text-align: center; font-size: 14px; color: var(--ink-2); }
 .stage-actions {
   position: sticky; bottom: 0; z-index: 3;
@@ -401,7 +405,7 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
   background: radial-gradient(circle at var(--mx) var(--my), rgb(255 255 255 / 0.55), transparent 42%);
   mix-blend-mode: soft-light;
 }
-.card.holo.r-UR::before {
+.card.holo.r-LR::before {
   content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 2;
   background: linear-gradient(115deg, transparent 15%, rgb(255 60 160 / 0.28) 30%, rgb(60 200 255 / 0.28) 45%, rgb(255 230 60 / 0.28) 60%, rgb(120 255 160 / 0.22) 72%, transparent 85%);
   background-size: 220% 220%;
@@ -409,8 +413,8 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
   mix-blend-mode: color-dodge;
 }
 .card.r-SSR { outline: 3px solid var(--SSR); outline-offset: -9px; }
-.card.r-UR { outline: 3px solid var(--UR); outline-offset: -9px; }
-.spin-SSR .card, .spin-UR .card { animation: spin-in 1.1s cubic-bezier(.2,.8,.25,1) both; }
+.card.r-LR { outline: 3px solid var(--LR); outline-offset: -9px; }
+.spin-SSR .card, .spin-LR .card { animation: spin-in 1.1s cubic-bezier(.2,.8,.25,1) both; }
 .spin-N .card, .spin-R .card, .spin-SR .card { animation: card-in 0.5s cubic-bezier(.2,.9,.3,1.2) both; }
 @keyframes card-in { from { transform: translateY(80px) rotateX(35deg); opacity: 0; } }
 @keyframes spin-in { from { transform: perspective(900px) rotateY(-540deg) scale(0.6); opacity: 0; } 30% { opacity: 1; } }
@@ -418,7 +422,7 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
   display: flex; align-items: center; justify-content: space-between; gap: 8px;
   padding: 8px 16px; background: var(--c); color: var(--on-color);
 }
-.card.r-UR .obi { background: var(--holo); }
+.card.r-LR .obi { background: var(--holo); }
 .rar-text { font-family: var(--f-head); font-size: 28px; line-height: 1.2; }
 .obi-views { font-size: 20px; text-shadow: 0 1px 0 rgb(0 0 0 / 0.25); }
 .jacket { position: relative; aspect-ratio: 16 / 9; background: #000; border-bottom: 3px solid var(--ink); }
@@ -460,7 +464,7 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
 .slot.flipped { transform: rotateY(180deg); }
 .slot.charging { animation: slot-charge 0.12s linear infinite; }
 .slot.charging .slot-back { box-shadow: 0 0 0 3px var(--cc, #fff), 0 0 18px 6px var(--cc, #fff); }
-.c-SR { --cc: var(--SR); } .c-SSR { --cc: #f2c230; } .c-UR { --cc: #d9467a; }
+.c-SR { --cc: var(--SR); } .c-SSR { --cc: #f2c230; } .c-LR { --cc: #d9467a; }
 @keyframes slot-charge { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg) scale(1.05); } }
 .slot-back, .slot-front { position: absolute; inset: 0; border: 2px solid var(--ink); border-radius: var(--r-s); backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; }
 .slot-back {
@@ -472,7 +476,7 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
 .slot-front { transform: rotateY(180deg); background: var(--c); display: flex; flex-direction: column; }
 .slot-front img { width: 100%; flex: 1; min-height: 0; object-fit: cover; }
 .slot-rar { color: var(--on-color); font-family: var(--f-head); font-size: 13px; line-height: 22px; text-align: center; }
-.slot-front.r-UR { background: var(--holo); }
+.slot-front.r-LR { background: var(--holo); }
 .slot-new { position: absolute; top: 2px; right: 2px; padding: 0 4px; background: var(--accent); color: #fff; font-style: normal; font-family: var(--f-num); font-weight: 800; font-size: 10px; line-height: 16px; border-radius: 3px; }
 .ten-bottom { display: flex; justify-content: center; margin-top: 24px; }
 .ten-bottom .btn { min-width: 160px; }
@@ -585,7 +589,7 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
 .badge-item[aria-pressed='true'] { outline: 3px solid var(--accent); outline-offset: -1px; }
 .b-mark { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 2px solid currentColor; font-family: var(--f-head); font-size: 13px; }
 .badge-item.ok .b-mark { background: var(--c, var(--accent)); color: #fff; border-color: var(--ink); }
-.badge-item.ok .b-mark.r-UR { background: var(--holo); }
+.badge-item.ok .b-mark.r-LR { background: var(--holo); }
 .b-text { display: flex; flex-direction: column; line-height: 1.35; }
 .b-text b { font-size: 14px; }
 .b-text small { font-size: 12px; }
@@ -617,3 +621,52 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
   .stage-pack { width: 210px; height: 294px; }
   .stage-hint { top: calc(42% + 166px); }
 }
+
+/* ---------- 8 段にしたときに足した段（HR・UR・GOD） ---------- */
+.rar.r-GOD, .slot-front.r-GOD, .card.r-GOD .obi { background: #1e1f24; color: var(--gold); box-shadow: inset 0 0 0 2px var(--gold); }
+.badge-item.ok .b-mark.r-GOD { background: #1e1f24; color: var(--gold); }
+.r-text-HR { color: var(--HR); } .r-text-UR { color: var(--UR); } .r-text-GOD { color: var(--ink); }
+.g-HR { --g: var(--HR); }
+.g-UR { --g: #ff5d7d; }
+.stage.g-UR .stage-pack { box-shadow: 6px 6px 0 var(--ink), 0 0 calc(var(--tear) * 36px) calc(var(--tear) * 5px) var(--g); }
+.g-GOD .glow { background: radial-gradient(ellipse at 50% 0%, #fff 0%, var(--gold) 25%, transparent 70%); }
+.stage.g-GOD .stage-pack { box-shadow: 6px 6px 0 var(--ink), 0 0 calc(var(--tear) * 60px) calc(var(--tear) * 10px) var(--gold); }
+.stage.g-UR.shaking .stage-pack, .stage.g-GOD.shaking .stage-pack { animation-duration: 0.05s; }
+.burst-HR .flash { --fc: var(--HR); --fo: 0.5; }
+.burst-UR .flash { --fc: #ff5d7d; --fo: 0.9; }
+.burst-UR .rays { --rc: color-mix(in srgb, var(--UR) 35%, transparent); }
+.burst-GOD .flash { background: radial-gradient(circle, #fff 0%, var(--gold) 45%, #1e1f24 100%); --fo: 1; }
+.burst-GOD .rays { --rc: color-mix(in srgb, var(--gold) 60%, transparent); }
+.stage.burst-UR .rays, .stage.burst-GOD .rays { animation: rays 2s ease-out forwards; }
+.stage.burst-GOD .rays { animation-duration: 3.2s; }
+.pop-UR .flash { --fc: #ff5d7d; --fo: 0.6; }
+.pop-GOD .flash { background: var(--gold); --fo: 0.9; }
+.c-HR { --cc: var(--HR); } .c-UR { --cc: #ff5d7d; } .c-GOD { --cc: var(--gold); }
+.card.r-UR { outline: 3px solid var(--UR); outline-offset: -9px; }
+.card.r-GOD { border-color: var(--gold); outline: 3px solid #1e1f24; outline-offset: -10px; box-shadow: 6px 6px 0 #1e1f24, 0 0 0 3px var(--gold); }
+.card.holo.r-GOD::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 2;
+  background: linear-gradient(115deg, transparent 15%, rgb(242 194 48 / 0.35) 35%, rgb(255 255 255 / 0.35) 50%, rgb(242 194 48 / 0.35) 65%, transparent 85%);
+  background-size: 220% 220%; background-position: var(--mx) var(--my); mix-blend-mode: color-dodge;
+}
+.spin-UR .card, .spin-GOD .card { animation: spin-in 1.1s cubic-bezier(.2,.8,.25,1) both; }
+.spin-GOD .card { animation-duration: 1.6s; }
+.spin-HR .card { animation: card-in 0.5s cubic-bezier(.2,.9,.3,1.2) both; }
+
+/* GOD だけの演出：暗転 → 金の文字が落ちてくる → 揺れ */
+.god-slam {
+  position: fixed; left: 0; right: 0; top: 34%; z-index: 4; margin: 0; pointer-events: none;
+  display: flex; flex-direction: column; align-items: center;
+  font-family: var(--f-head); font-size: 96px; line-height: 1; color: var(--gold);
+  -webkit-text-stroke: 3px #1e1f24; text-shadow: 6px 6px 0 #1e1f24;
+  opacity: 0; transform: scale(3);
+}
+.god-slam small { margin-top: 12px; font-family: var(--f-body); font-weight: 700; font-size: 16px; color: #fff4cc; -webkit-text-stroke: 0; text-shadow: none; }
+.stage.god-dark { background: #0d0d10; }
+.stage.god-dark .stage-pack { opacity: 0.25; transition: opacity 0.5s; }
+.stage.god .god-slam { animation: god-slam 0.5s cubic-bezier(.3,1.4,.4,1) forwards; }
+.stage.god { animation: god-quake 0.5s linear 0.45s; }
+.stage.burst-GOD .god-slam { animation: god-out 0.5s ease-in forwards; }
+@keyframes god-slam { to { opacity: 1; transform: scale(1); } }
+@keyframes god-out { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(1.4); } }
+@keyframes god-quake { 0%, 100% { transform: none; } 20% { transform: translate(-6px, 4px); } 40% { transform: translate(6px, -4px); } 60% { transform: translate(-4px, -3px); } 80% { transform: translate(3px, 3px); } }

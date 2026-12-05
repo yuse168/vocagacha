@@ -1,13 +1,18 @@
 // レア度は YouTube の再生数だけで決める。境目と確率は README の表と同じ。
+// 8 段。2026-12-06 の 324 曲で、どの段にも曲が入るように境目を決めた（3 億回超の曲はまだ無いので、最上位は 1.5 億回〜）。
 export const RARITIES = [
-  { key: 'UR', min: 100_000_000, weight: 1.5, label: '1億回〜' },
-  { key: 'SSR', min: 50_000_000, weight: 5.5, label: '5,000万回〜' },
-  { key: 'SR', min: 10_000_000, weight: 15, label: '1,000万回〜' },
-  { key: 'R', min: 1_000_000, weight: 32, label: '100万回〜' },
-  { key: 'N', min: 100_000, weight: 46, label: '10万回〜' },
+  { key: 'GOD', min: 150_000_000, weight: 0.4, label: '1.5億回〜' },
+  { key: 'LR', min: 100_000_000, weight: 1.0, label: '1億回〜' },
+  { key: 'UR', min: 30_000_000, weight: 3.6, label: '3,000万回〜' },
+  { key: 'SSR', min: 10_000_000, weight: 8, label: '1,000万回〜' },
+  { key: 'SR', min: 3_000_000, weight: 13, label: '300万回〜' },
+  { key: 'HR', min: 1_000_000, weight: 18, label: '100万回〜' },
+  { key: 'R', min: 300_000, weight: 26, label: '30万回〜' },
+  { key: 'N', min: 100_000, weight: 30, label: '10万回〜' },
 ];
 
-export const ORDER = ['N', 'R', 'SR', 'SSR', 'UR'];
+export const ORDER = ['N', 'R', 'HR', 'SR', 'SSR', 'UR', 'LR', 'GOD'];
+export const rarityLabel = (k) => RARITIES.find((r) => r.key === k)?.label || '';
 export const rank = (key) => ORDER.indexOf(key);
 export const best = (list) => list.reduce((a, s) => (rank(s.rarity) > rank(a.rarity) ? s : a));
 

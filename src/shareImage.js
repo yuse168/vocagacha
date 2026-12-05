@@ -5,7 +5,7 @@ const INK = '#1E1F24';
 const PAPER = '#F2EEE4';
 const RED = '#D03A27';
 const SUB = '#5C5A55';
-const COLORS = { N: '#7D7A73', R: '#2F6FB5', SR: '#2B8452', SSR: '#B8860B', UR: '#B23A8C' };
+const COLORS = { N: '#7D7A73', R: '#2F6FB5', HR: '#6F4FB0', SR: '#2B8452', SSR: '#B8860B', UR: '#C22D4F', LR: '#B23A8C', GOD: '#1E1F24' };
 const HEAD = '"Dela Gothic One", "Zen Kaku Gothic New", sans-serif';
 const BODY = '"Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic UI", sans-serif';
 const NUM = 'Manrope, "Zen Kaku Gothic New", sans-serif';
@@ -40,7 +40,7 @@ function holoFill(ctx, x, y, w) {
   ['#d9467a', '#e48a2c', '#3c9a5f', '#2f78c4', '#8b4bc7'].forEach((c, i) => g.addColorStop(i / 4, c));
   return g;
 }
-const tierFill = (ctx, k, x, y, w) => (k === 'UR' ? holoFill(ctx, x, y, w) : COLORS[k]);
+const tierFill = (ctx, k, x, y, w) => (k === 'LR' ? holoFill(ctx, x, y, w) : COLORS[k]);
 
 async function base(siteName) {
   try {

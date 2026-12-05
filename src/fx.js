@@ -17,21 +17,26 @@ export const BUZZ = {
   N: 15,
   R: 30,
   SR: [40, 40, 60],
-  SSR: [60, 40, 60, 40, 120],
-  UR: [80, 50, 80, 50, 80, 50, 220],
+  HR: 30,
+  SSR: [50, 40, 70],
+  UR: [60, 40, 60, 40, 120],
+  LR: [80, 50, 80, 50, 80, 50, 220],
+  GOD: [300, 80, 60, 40, 60, 40, 60, 40, 400],
   promote: [30, 30, 30, 30, 90],
 };
 
 const COLORS = {
   SR: ['#2b8452', '#f2eee4', '#9fd4b4'],
-  SSR: ['#b8860b', '#f6d36b', '#fff4cc', '#d03a27'],
-  UR: ['#d9467a', '#e48a2c', '#3c9a5f', '#2f78c4', '#8b4bc7', '#ffffff'],
+  SSR: ['#b8860b', '#f6d36b', '#fff4cc'],
+  UR: ['#c22d4f', '#f6d36b', '#ffffff', '#ff8fa8'],
+  LR: ['#d9467a', '#e48a2c', '#3c9a5f', '#2f78c4', '#8b4bc7', '#ffffff'],
+  GOD: ['#f2c230', '#fff4cc', '#1e1f24', '#d9467a', '#2f78c4', '#ffffff'],
 };
 
 /** 紙吹雪（長方形の紙片。重力と空気抵抗だけ） */
 export function confetti(rarity, { x = 0.5, y = 0.42, count } = {}) {
   if (reduceMotion || !COLORS[rarity]) return;
-  const n = count ?? { SR: 50, SSR: 110, UR: 180 }[rarity];
+  const n = count ?? { SR: 40, SSR: 80, UR: 130, LR: 190, GOD: 280 }[rarity];
   const cv = document.createElement('canvas');
   cv.className = 'confetti';
   const dpr = Math.min(2, window.devicePixelRatio || 1);
