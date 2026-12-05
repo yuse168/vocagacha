@@ -3,6 +3,7 @@
 // 入力：data/sample_songs.json（id・title・producer）。HTML のスクレイピングはしない。
 // 1 回の実行で消費するクォータは 50 曲あたり 1 単位。
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readVocals } from './vocals.mjs';
 
 const key = process.env.YOUTUBE_API_KEY;
 if (!key) {
@@ -19,6 +20,13 @@ const read = (f) => {
   }
 };
 const list = [...read('sample_songs.json'), ...read('candidates.json')];
+const manual = (() => {
+  try {
+    return JSON.parse(readFileSync(new URL('../data/vocals_manual.json', import.meta.url), 'utf8'));
+  } catch {
+    return {};
+  }
+})();
 const byId = new Map(list.map((s) => [s.id, s]));
 const ids = [...byId.keys()];
 const out = [];
@@ -45,12 +53,18 @@ for (let i = 0; i < ids.length; i += 50) {
       dropped.push(`${v.id} 埋め込み不可`);
       continue;
     }
+    let voc = readVocals(v.snippet.title, v.snippet.description);
+    if (!voc.vocals.length && manual[v.id]) voc = { vocals: manual[v.id].vocals, source: 'manual', hint: '' };
     out.push({
       id: v.id,
       title: src.title,
       producer: src.producer,
       channel: v.snippet.channelTitle,
       views: Number(v.statistics.viewCount || 0),
+      vocals: voc.vocals, // 空なら画面では「その他」
+      // 取得元：youtube-title／youtube-description（API の snippet）、manual（data/vocals_manual.json）、none
+      vocalSource: !voc.source ? 'none' : voc.source === 'manual' ? 'manual' : `youtube-${voc.source}`,
+      vocalHint: voc.hint.slice(0, 40),
     });
   }
   for (const id of chunk) if (!got.has(id)) dropped.push(`${id} 非公開・削除`);
