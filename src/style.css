@@ -373,7 +373,7 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
   font-family: var(--f-num); font-weight: 800; font-size: 13px; line-height: 24px;
   border-radius: 4px; transform: rotate(4deg);
 }
-.new-inline { position: static; transform: none; flex: none; }
+.new-inline { position: static; transform: none; flex: none; z-index: auto; } /* flex の子は static でも z-index が効くので戻す */
 
 /* 枠（プロフィールの推しカード） */
 .frame-red { border-color: var(--accent); box-shadow: 6px 6px 0 var(--accent); }
