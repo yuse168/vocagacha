@@ -1,4 +1,6 @@
-// 効果音はすべて Web Audio で合成（音源ファイルは使わない）。
+// 効果音。いまは Web Audio で合成している。
+// 音源ファイルに差し替えるときは、下の SOUND_FILES（このファイルのこの 1 か所）に足すだけ。
+// 足す前に、その素材サイトのライセンス（商用・Web 利用・クレジット表記）を確かめ、README とサイトの「このサイトについて」にクレジットを書く。
 let ctx = null;
 let enabled = true;
 
@@ -56,7 +58,7 @@ function noise(c, { start = 0, dur = 0.25, gain = 0.25, from = 1800, to = 5200 }
 
 const N = (semi) => 440 * Math.pow(2, (semi - 9) / 12); // 0 = C4
 
-export const sfx = {
+const synth = {
   tap() {
     const c = ac();
     if (c) tone(c, { freq: 880, dur: 0.06, type: 'square', gain: 0.05 });
@@ -128,3 +130,51 @@ export const sfx = {
 function rank(k) {
   return ['N', 'R', 'HR', 'SR', 'SSR', 'UR', 'LR', 'GOD'].indexOf(k);
 }
+
+/* ---------- 音源ファイルの差し替え口 ----------
+ * キー：tap / tearTick / tear / flip / tension / promote / coin / unlock / reveal_N 〜 reveal_GOD
+ * 値：{ src: 'sfx/xxx.mp3'（public/ からの相対）, credit: 'サイト名「素材名」', volume: 0〜1 }
+ * ここが空のあいだは、すべて合成音。ファイルがあるキーだけファイルで鳴らす。
+ */
+export const SOUND_FILES = {};
+
+export const soundCredits = () => [...new Set(Object.values(SOUND_FILES).map((f) => f.credit).filter(Boolean))];
+
+const buffers = new Map();
+let preloaded = false;
+function preload(c) {
+  if (preloaded) return;
+  preloaded = true;
+  for (const [key, f] of Object.entries(SOUND_FILES)) {
+    fetch(`${import.meta.env.BASE_URL}${f.src}`)
+      .then((r) => r.arrayBuffer())
+      .then((b) => c.decodeAudioData(b))
+      .then((buf) => buffers.set(key, buf))
+      .catch(() => {});
+  }
+}
+function playFile(key) {
+  const c = ac();
+  if (!c) return true; // 音を切っているときは何も鳴らさない
+  preload(c);
+  const buf = buffers.get(key);
+  if (!buf) return false; // まだ読めていなければ合成音で代わりに鳴らす
+  const src = c.createBufferSource();
+  const g = c.createGain();
+  g.gain.value = SOUND_FILES[key].volume ?? 0.8;
+  src.buffer = buf;
+  src.connect(g).connect(c.destination);
+  src.start();
+  return true;
+}
+
+export const sfx = Object.fromEntries(
+  Object.entries(synth).map(([name, fn]) => [
+    name,
+    (...args) => {
+      const key = name === 'reveal' ? `reveal_${args[0]}` : name;
+      if (SOUND_FILES[key] && playFile(key)) return;
+      fn(...args);
+    },
+  ])
+);

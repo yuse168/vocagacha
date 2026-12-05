@@ -86,6 +86,18 @@ npm run deploy:cf        # --mode cloudflare でビルドし、vocagacha に出�
 - 天井（50 回で SSR 以上）・ピックアップ P（3 倍）はどのパックでも同じ。実績に「10連を解放」「ボーカル別パックを 3 つ解放」を足した。
 - 課金・広告・個人情報の入力はない。ブラウザーのデータを消すと記録も消える。前の版で 30 枚以上引いていた人は、10 連を解放済みにする。
 
+## 見た目の素材（`src/skin.js`・`src/theme.css`）
+
+- 画像素材は Codex が `art_src/socage/` に作った元素材（背景 2・パック 8・カード枠 8・ボタン土台 2・かけら 3・光 1）。`art_src/` は Codex 専用で、git には入れない（重いので .gitignore）。
+- 取り込みは Python（Pillow）で：縁のノイズは「いちばん大きい連結成分だけ残す」で除去、カード枠はシートから成分ごとに切り直して中央を透明に、WebP に縮小して `public/skin/` へ（合計約 1.3MB）。
+- 使う画像は `src/skin.js` の `SKIN` に書く。null にした部分は CSS のグラデーションで代わりに描く。キャラクターの絵・文字・ロゴは入っていない。
+
+## 効果音（`src/sound.js`）
+
+- いまは全部ブラウザーで合成した音（音源ファイルなし）。
+- 音源ファイルに替えるときは `SOUND_FILES` に `{ src, credit, volume }` を足すだけ（キー：tap・tearTick・tear・flip・tension・promote・coin・unlock・reveal_N〜reveal_GOD）。読めないときは合成音で鳴る。
+- 足す前に素材サイトの規約（商用・Web 利用・クレジット）を確かめ、ここと `credit` に書く。`credit` はサイトの「このサイトについて」に自動で出る。
+
 ## ボーカル（`scripts/vocals.mjs`）
 
 - `data:fetch` のとき、YouTube Data API の snippet（動画タイトル・説明文）のクレジットから読む。タイトルにあればタイトルだけを使う。説明文は「Vocal / feat. / 歌」の行と冒頭 6 行だけを読み、プロセカなどのキャラクター一覧の行は読まない。

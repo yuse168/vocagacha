@@ -1,4 +1,6 @@
 import './style.css';
+import './theme.css';
+import { applySkin, packStyle } from './skin.js';
 import data from './data/songs.json';
 import { RARITIES, ORDER, rank, best, rarityOf, rarityLabel, formatViews, formatDate, activeRates } from './rarity.js';
 import { S, save, owns, ownedCount } from './store.js';
@@ -6,7 +8,7 @@ import { createGame, checkIn, makePacks, makeUnlocks, isUnlocked, PITY, PITY_TIE
 // 演出の段の目安
 const [R_SR, R_SSR, R_UR, R_LR] = ['SR', 'SSR', 'UR', 'LR'].map(rank);
 import { achievementList, checkAchievements, FRAMES, frameUnlocked } from './achievements.js';
-import { sfx, setSound } from './sound.js';
+import { sfx, setSound, soundCredits } from './sound.js';
 import { buzz, BUZZ, confetti, flyTo, holo, wait } from './fx.js';
 import { saveResultImage, saveProfileImage } from './shareImage.js';
 
@@ -25,6 +27,7 @@ const packOf = (key) => packs.find((p) => p.key === key) || packs[0];
 const UNLOCKS = makeUnlocks(packs);
 const game = createGame(songs, packs);
 setSound(S.sound);
+applySkin();
 // 前の版（1 日の回数があった版）で遊んでいた人は、10 連を解放済みにする
 if (S.pulls >= 30 && !S.unlocked.includes('ten')) {
   S.unlocked.push('ten');
@@ -155,19 +158,23 @@ function renderGacha() {
   const puN = pu ? pack.songs.filter((s) => s.producer === pu).length : 0;
   const next = nextUnlock();
   $('#v-gacha').innerHTML = `
-    <div class="packs" role="tablist" aria-label="パックを選ぶ">
+    <div class="banners" role="tablist" aria-label="ガチャを選ぶ">
       ${packs
-        .map((p) => {
+        .map((p, i) => {
           const u = UNLOCKS.find((x) => x.id === p.key);
           const open = isUnlocked(p.key);
           const isNext = next && u && next.id === u.id;
-          return `<button type="button" role="tab" class="pchip ${open ? '' : 'locked'} ${isNext ? 'next' : ''}" data-pack="${esc(p.key)}" aria-selected="${S.pack === p.key}" ${open ? '' : 'aria-disabled="true"'}>
-            ${open ? '' : ICON.lock}<b>${esc(p.label)}</b><small class="num">${open ? `${p.songs.length}曲` : `かけら${u.cost}`}</small>
+          const topTier = [...ORDER].reverse().find((k) => p.songs.some((s) => s.rarity === k));
+          return `<button type="button" role="tab" class="banner ${open ? '' : 'locked'} ${isNext ? 'next' : ''}" style="--h:${(265 + i * 47) % 360};${packStyle(p.key)}" data-pack="${esc(p.key)}" aria-selected="${S.pack === p.key}" ${open ? '' : 'aria-disabled="true"'}>
+            <span class="banner-tags"><span class="banner-tag">${p.key === 'all' ? '全曲ガチャ' : 'ボーカル別ガチャ'}</span>${S.pack === p.key ? '<span class="banner-sel">選択中</span>' : ''}</span>
+            <b class="banner-title">${esc(p.label)}</b>
+            <span class="banner-sub num">${p.songs.length} 曲収録・最高 ${topTier}</span>
+            ${open ? '' : `<span class="banner-lock">${ICON.lock}<span>かけら <b class="num">${u.cost}</b> で解放${isNext ? '（次の目標）' : ''}</span></span>`}
           </button>`;
         })
         .join('')}
     </div>
-    <button class="pack" id="pack" type="button" aria-label="1曲引く">${packInner(pack)}</button>
+    <button class="pack" id="pack" type="button" aria-label="1曲引く" style="${packStyle(pack.key)}">${packInner(pack)}</button>
     <p class="pack-hint">引いたら、<b>帯を指で右へなぞって</b>開ける</p>
 
     ${
@@ -199,6 +206,8 @@ function renderGacha() {
   `;
   $('#pack').addEventListener('click', () => startDraw('single'));
   $('#about-link').addEventListener('click', openAbout);
+  const sel = $('.banner[aria-selected="true"]');
+  if (sel) sel.parentElement.scrollLeft = sel.offsetLeft - (sel.parentElement.clientWidth - sel.clientWidth) / 2;
 }
 
 $('#v-gacha').addEventListener('click', (e) => {
@@ -244,7 +253,9 @@ async function doUnlock() {
   stage.innerHTML = `
     <div class="flash" aria-hidden="true"></div>
     <div class="rays" aria-hidden="true"></div>
+    <div class="fx-light" aria-hidden="true"></div>
     <div class="unlock-box">
+      ${u.pack ? `<span class="unlock-pack" style="${packStyle(u.pack.key)}"></span>` : '<span class="unlock-gem"></span>'}
       <p class="unlock-k">解放</p>
       <h2 class="unlock-name">${esc(u.name)}</h2>
       <p class="unlock-note">${esc(u.note)}</p>
@@ -281,7 +292,8 @@ function cardHTML(s, { big = false, fresh = false, frame = '' } = {}) {
         <span class="obi-views num">${formatViews(s.views)}</span>
       </div>
       <div class="jacket">
-        <img src="${thumb(s.id)}" alt="${esc(s.title)} のサムネイル（YouTube）" decoding="async" />
+        <span class="art"><img src="${thumb(s.id)}" alt="${esc(s.title)} のサムネイル（YouTube）" decoding="async" /></span>
+        <i class="frame-img" aria-hidden="true"></i>
         ${fresh ? '<span class="new">NEW</span>' : ''}
       </div>
       <div class="meta">
@@ -416,7 +428,8 @@ async function opening(results, kind) {
   stage.innerHTML = `
     <div class="flash" aria-hidden="true"></div>
     <div class="rays" aria-hidden="true"></div>
-    <div class="stage-pack">${packInner()}</div>
+    <div class="fx-light" aria-hidden="true"></div>
+    <div class="stage-pack" style="${packStyle(S.pack)}">${packInner()}</div>
     <p class="stamp" aria-hidden="true">${stampText(shown)}</p>
     <p class="god-slam" aria-hidden="true">GOD<small>1.5億回再生〜</small></p>
     <p class="stage-hint">帯を右へなぞって開ける<small>タップでも開きます</small></p>
@@ -1056,6 +1069,7 @@ function openAbout() {
       <p>収録は、ボカロ P 本人・P のプロジェクトや公式レーベル・合成音声の権利者の公式チャンネルにある公式 MV だけです（転載・歌ってみたは含めません）。再生は YouTube 公式の埋め込みプレイヤーで行い、音源や映像を保存・配布していません。</p>
       <p>YouTube 再生数・${asOf}時点${isSample ? '。いまは見本データで、再生数には推定を含みます' : '（YouTube Data API で取得）'}。ボーカルは動画のタイトル・説明文のクレジットから読み取り、分からない曲は「その他」にしています。キャラクターの画像は使っていません。</p>
       <p>無料・登録不要・広告なし・課金なし。図鑑やかけらは、この端末のブラウザーにだけ保存されます（ブラウザーのデータを消すと消えます）。</p>
+      <p>効果音：${soundCredits().length ? soundCredits().map(esc).join('、') : 'すべてブラウザーの中で合成した音です（音源ファイルは使っていません）'}。</p>
       <p><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube 利用規約</a> ・ <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a></p>
     </div>
     <div class="sheet-actions"><button class="btn btn-quiet" data-close type="button">とじる</button></div>`);

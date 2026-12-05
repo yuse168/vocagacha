@@ -1,0 +1,421 @@
+/* ソシャゲのガチャ画面の見た目。style.css の上に重ねる。
+ * 画像素材は skin.js が --img-* に入れる。入っていなければ none になり、下のグラデーションが見える。 */
+:root:root:root {
+  --paper: #0b0820;
+  --face: #1a1440;
+  --face-2: #261d5a;
+  --ink: #ffffff;
+  --ink-2: #d9d3f7;
+  --ink-3: #a59ed0;
+  --line: rgb(255 255 255 / 0.16);
+  --accent: #ff3f8e;
+  --gold: #ffcc33;
+  --cyan: #46e3ff;
+  --scrim: rgb(5 3 18 / 0.75);
+  --on-color: #ffffff;
+
+  --N: #8d8aa3;
+  --R: #3d8bff;
+  --HR: #9d6bff;
+  --SR: #22c77a;
+  --SSR: #ffb400;
+  --UR: #ff3d6e;
+  --LR: #d14bff;
+  --GOD: #14101f;
+  --holo: linear-gradient(100deg, #ff4f9a 0%, #ffb340 22%, #4fe08a 46%, #46b7ff 70%, #a56bff 100%);
+
+  --fr-N: linear-gradient(160deg, #c9c6d8, #6f6c85);
+  --fr-R: linear-gradient(160deg, #8cc4ff, #2d63d6);
+  --fr-HR: linear-gradient(160deg, #d6b8ff, #6b3fd9);
+  --fr-SR: linear-gradient(160deg, #9effc9, #13995a);
+  --fr-SSR: linear-gradient(160deg, #fff1a6, #ffbf1f 45%, #b77400);
+  --fr-UR: linear-gradient(160deg, #ffc0d0, #ff3d6e 45%, #a3002f);
+  --fr-LR: linear-gradient(120deg, #ff4f9a, #ffb340, #4fe08a, #46b7ff, #a56bff, #ff4f9a);
+  --fr-GOD: linear-gradient(160deg, #fff6c8, #ffcc33 30%, #6b4a00 55%, #ffcc33 80%, #fff6c8);
+
+  --f-head: 'Dela Gothic One', 'M PLUS Rounded 1c', 'Hiragino Sans', sans-serif;
+  --f-body: 'M PLUS Rounded 1c', 'Hiragino Sans', 'Yu Gothic UI', sans-serif;
+  --shadow: 0 4px 0 rgb(0 0 0 / 0.45);
+  color-scheme: dark;
+}
+
+body {
+  background:
+    linear-gradient(180deg, rgb(11 8 32 / 0.25), rgb(11 8 32 / 0.55) 45%, rgb(11 8 32 / 0.8)) fixed,
+    var(--img-bg, none) center top / cover no-repeat fixed,
+    radial-gradient(120% 60% at 50% -10%, rgb(124 60 255 / 0.55), transparent 60%),
+    radial-gradient(80% 50% at 100% 100%, rgb(255 63 142 / 0.28), transparent 60%),
+    radial-gradient(60% 40% at 0% 70%, rgb(70 227 255 / 0.16), transparent 60%),
+    #0b0820;
+  font-weight: 700;
+}
+
+/* ---------- 上：ロゴと通貨 ---------- */
+.top {
+  background: linear-gradient(180deg, rgb(11 8 32 / 0.95), rgb(11 8 32 / 0.75));
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.35);
+}
+.logo {
+  font-size: 19px;
+  background: linear-gradient(180deg, #fff, #ffd76a 60%, #ff9d2e);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 2px 0 rgb(0 0 0 / 0.6));
+}
+.shards {
+  min-height: 34px; padding: 0 14px 0 6px; gap: 6px;
+  border: 2px solid rgb(255 204 51 / 0.7); background: linear-gradient(180deg, #2a2160, #140f33);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.2), 0 0 12px rgb(255 204 51 / 0.25);
+  color: #fff; font-size: 16px;
+}
+.shards svg { width: 22px; height: 22px; color: var(--cyan); filter: drop-shadow(0 0 4px var(--cyan)); }
+.skin-shard .shards svg { display: none; }
+.skin-shard .shards::before { content: ''; width: 24px; height: 24px; background: var(--img-shard) center / contain no-repeat; }
+
+/* ---------- ガチャのバナー ---------- */
+.banners {
+  display: grid; grid-auto-flow: column; grid-auto-columns: 86%; gap: 12px;
+  overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+  margin: -4px -16px 16px; padding: 4px 16px 12px;
+}
+.banners::-webkit-scrollbar { display: none; }
+.banner {
+  position: relative; scroll-snap-align: center; overflow: hidden;
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 2px;
+  min-height: 132px; padding: 14px 16px; text-align: left; color: #fff;
+  border: 2px solid rgb(255 255 255 / 0.28); border-radius: 16px;
+  background:
+    var(--img-banner, none) center / cover no-repeat,
+    radial-gradient(90% 120% at 100% 0%, hsl(var(--h) 100% 70% / 0.7), transparent 60%),
+    linear-gradient(135deg, hsl(var(--h) 80% 30%), hsl(calc(var(--h) + 40) 85% 18%));
+  box-shadow: 0 8px 20px rgb(0 0 0 / 0.4), inset 0 1px 0 rgb(255 255 255 / 0.25);
+}
+.banner::after { /* 斜めの光の筋 */
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(115deg, transparent 0 22px, rgb(255 255 255 / 0.06) 22px 30px);
+}
+.banner[aria-selected='true'] { border-color: var(--gold); box-shadow: 0 0 0 2px rgb(255 204 51 / 0.5), 0 0 24px rgb(255 204 51 / 0.45), 0 8px 20px rgb(0 0 0 / 0.4); }
+.banner-tag { position: absolute; top: 10px; left: 12px; z-index: 1; padding: 0 10px; border-radius: 999px; background: rgb(0 0 0 / 0.45); font-size: 11px; line-height: 22px; letter-spacing: 0.04em; }
+.banner-sel { position: absolute; top: 10px; right: 12px; z-index: 1; padding: 0 10px; border-radius: 999px; background: var(--gold); color: #3a2400; font-size: 11px; line-height: 22px; }
+.banner-title {
+  position: relative; z-index: 1; font-family: var(--f-head); font-weight: 400; font-size: 26px; line-height: 1.15;
+  text-shadow: 0 3px 0 rgb(0 0 0 / 0.55), 0 0 18px hsl(var(--h) 100% 70% / 0.8);
+  font-feature-settings: 'palt';
+}
+.banner-sub { position: relative; z-index: 1; font-size: 12px; color: rgb(255 255 255 / 0.85); }
+.banner.locked { filter: saturate(0.35) brightness(0.65); }
+.banner-lock {
+  position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  background: rgb(5 3 18 / 0.45); font-size: 14px;
+}
+.banner-lock svg { width: 28px; height: 28px; }
+.banner.locked.next { filter: none; }
+.banner.locked.next .banner-lock { background: rgb(5 3 18 / 0.55); color: var(--gold); }
+
+/* ---------- パック ---------- */
+.pack, .stage-pack {
+  border: 2px solid rgb(255 255 255 / 0.6); border-radius: 18px;
+  background:
+    var(--img-pack, none) center / cover no-repeat,
+    linear-gradient(150deg, #3a2bb0 0%, #7a3cff 35%, #ff3f8e 70%, #ffb400 100%);
+  box-shadow: 0 0 0 4px rgb(255 255 255 / 0.08), 0 16px 40px rgb(122 60 255 / 0.55), 0 0 60px rgb(255 63 142 / 0.35);
+  color: #fff;
+}
+.pack::after, .stage-pack::after { /* 箔の光がゆっくり流れる（ここ 1 か所だけ常に動く） */
+  content: ''; position: absolute; inset: -40%; z-index: 3; pointer-events: none;
+  background: linear-gradient(105deg, transparent 40%, rgb(255 255 255 / 0.45) 50%, transparent 60%);
+  animation: foil 3.2s ease-in-out infinite;
+}
+@keyframes foil { 0% { transform: translateX(-60%); } 55%, 100% { transform: translateX(60%); } }
+.pack:active { transform: scale(0.97); box-shadow: 0 0 0 4px rgb(255 255 255 / 0.08), 0 10px 26px rgb(122 60 255 / 0.55); }
+.pack-strip { background: linear-gradient(180deg, #ffe27a, #ffb400); }
+.perf { border-bottom-color: rgb(80 40 0 / 0.55); }
+.pack-kind { color: rgb(255 255 255 / 0.85); }
+.pack-name { color: #fff; font-size: 22px; text-shadow: 0 3px 0 rgb(0 0 0 / 0.45), 0 0 16px rgb(255 255 255 / 0.6); }
+.disc { border-color: rgb(255 255 255 / 0.85); background: radial-gradient(circle, rgb(255 255 255 / 0.25), transparent 70%), repeating-radial-gradient(circle, transparent 0 5px, rgb(255 255 255 / 0.12) 5px 6px); box-shadow: 0 0 20px rgb(255 255 255 / 0.35); }
+.disc span { border-color: #fff; background: #ffcc33; }
+.pack-count { color: #fff; }
+.pack-hint { color: var(--ink-3); }
+
+/* ---------- 下のボタン（立体） ---------- */
+.dock { background: linear-gradient(transparent, rgb(11 8 32 / 0.92) 18%); }
+.btn {
+  border: 0; border-radius: 16px; color: #fff;
+  background: linear-gradient(180deg, #4a3d93, #2a2160 55%, #1d1648);
+  box-shadow: 0 5px 0 #0c0826, 0 8px 18px rgb(0 0 0 / 0.4), inset 0 1px 0 rgb(255 255 255 / 0.25);
+  text-shadow: 0 2px 0 rgb(0 0 0 / 0.35);
+}
+.btn:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 #0c0826, inset 0 1px 0 rgb(255 255 255 / 0.25); }
+.btn-primary, #btn-one {
+  background:
+    var(--img-btn-primary, none) center / 100% 100% no-repeat,
+    linear-gradient(180deg, #ff8cc0 0%, #ff3f8e 45%, #d6145f 100%);
+  box-shadow: 0 6px 0 #870a3a, 0 10px 24px rgb(255 63 142 / 0.45), inset 0 2px 0 rgb(255 255 255 / 0.45);
+}
+#btn-one:active, .btn-primary:active:not(:disabled) { box-shadow: 0 2px 0 #870a3a, inset 0 2px 0 rgb(255 255 255 / 0.45); }
+#btn-ten:not(.is-locked) {
+  color: #3a2200; text-shadow: 0 1px 0 rgb(255 255 255 / 0.5);
+  background:
+    var(--img-btn-gold, none) center / 100% 100% no-repeat,
+    linear-gradient(180deg, #fff1a6 0%, #ffc61a 45%, #e08a00 100%);
+  box-shadow: 0 6px 0 #8a5200, 0 10px 24px rgb(255 180 0 / 0.45), inset 0 2px 0 rgb(255 255 255 / 0.6);
+}
+.btn small { opacity: 0.9; }
+.btn-quiet { background: rgb(255 255 255 / 0.08); box-shadow: inset 0 0 0 1px var(--line); }
+.btn-quiet:active { transform: none; }
+.btn:disabled, .btn.is-locked {
+  background: linear-gradient(180deg, #2b2650, #1b1738); color: var(--ink-3); text-shadow: none;
+  box-shadow: 0 4px 0 #0c0826, inset 0 0 0 1px var(--line);
+}
+
+/* 次の解放ゲージ */
+.goal { border: 1px solid var(--line); background: linear-gradient(180deg, rgb(38 29 90 / 0.95), rgb(20 15 51 / 0.95)); border-radius: 14px; }
+.goal-text span:first-child { color: var(--gold); }
+.gauge { border: 0; height: 12px; background: rgb(0 0 0 / 0.45); box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.6); }
+.gauge span { background: linear-gradient(90deg, #ff3f8e, #ffcc33); box-shadow: 0 0 10px rgb(255 204 51 / 0.6); border-radius: 6px; }
+.gauge.full span { background: var(--holo); }
+.btn.btn-unlock { box-shadow: 0 3px 0 #0c0826; }
+.btn.btn-unlock:not(:disabled) { background: linear-gradient(180deg, #fff1a6, #ffc61a 50%, #e08a00); color: #3a2200; text-shadow: none; box-shadow: 0 3px 0 #8a5200, 0 0 16px rgb(255 204 51 / 0.6); }
+.btn.btn-unlock:disabled { background: rgb(255 255 255 / 0.06); border: 0; }
+
+/* 下のタブ */
+.tabbar { background: linear-gradient(180deg, #1a1440, #0b0820); border-top: 1px solid var(--line); }
+.tabbar button { color: var(--ink-3); }
+.tabbar button[aria-current] { color: #fff; text-shadow: 0 0 10px rgb(255 63 142 / 0.8); }
+.tabbar button[aria-current] svg { filter: drop-shadow(0 0 6px var(--accent)); }
+.tabbar button[aria-current]::before { background: linear-gradient(90deg, var(--accent), var(--gold)); box-shadow: 0 0 10px var(--accent); }
+
+/* パネル類 */
+.meters, .rates, .gain, .row, .ex-card, .stats div, .set, .unlocks li, .badge-item, .frame-chip, .seg, .showcase-empty, .goal {
+  border-color: var(--line);
+}
+.meters, .gain, .row, .ex-card, .stats div, .set, .unlocks li.ok, .badge-item.ok, .frame-chip { background: linear-gradient(180deg, rgb(38 29 90 / 0.9), rgb(20 15 51 / 0.9)); }
+.meters { border-width: 1px; }
+.bar { border: 0; background: rgb(0 0 0 / 0.45); }
+.bar span { background: linear-gradient(90deg, #46e3ff, #9d6bff); box-shadow: 0 0 8px rgb(70 227 255 / 0.6); }
+.seg button { background: rgb(255 255 255 / 0.06); color: var(--ink-2); }
+.seg button[aria-selected='true'] { background: linear-gradient(180deg, #ff8cc0, #ff3f8e 50%, #d6145f); color: #fff; }
+.pickup-tag, .toast-k, .pu { background: linear-gradient(180deg, #ff8cc0, #ff3f8e); }
+.comp { background: var(--gold); color: #3a2400; }
+.legal-short, .asof { color: var(--ink-3); }
+
+/* ---------- レア度のしるし ---------- */
+.rar { border-radius: 6px; box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.35), 0 0 10px color-mix(in srgb, var(--c) 60%, transparent); text-shadow: 0 1px 0 rgb(0 0 0 / 0.4); }
+.rar.r-N { background: var(--fr-N); } .rar.r-R { background: var(--fr-R); } .rar.r-HR { background: var(--fr-HR); }
+.rar.r-SR { background: var(--fr-SR); } .rar.r-SSR { background: var(--fr-SSR); color: #3a2400; text-shadow: none; }
+.rar.r-UR { background: var(--fr-UR); } .rar.r-LR { background: var(--fr-LR); }
+.rar.r-GOD { background: #14101f; color: var(--gold); box-shadow: inset 0 0 0 2px var(--gold), 0 0 14px rgb(255 204 51 / 0.7); }
+
+/* ---------- カード：段ごとの枠 ---------- */
+.card {
+  border: 5px solid transparent; border-radius: 18px;
+  background: linear-gradient(#18123b, #18123b) padding-box, var(--frame, var(--fr-N)) border-box;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.5), 0 0 24px color-mix(in srgb, var(--c) 45%, transparent);
+  outline: 0;
+}
+.card.r-N { --frame: var(--fr-N); } .card.r-R { --frame: var(--fr-R); } .card.r-HR { --frame: var(--fr-HR); }
+.card.r-SR { --frame: var(--fr-SR); } .card.r-SSR { --frame: var(--fr-SSR); } .card.r-UR { --frame: var(--fr-UR); }
+.card.r-LR { --frame: var(--fr-LR); } .card.r-GOD { --frame: var(--fr-GOD); border-width: 6px; box-shadow: 0 10px 30px rgb(0 0 0 / 0.5), 0 0 40px rgb(255 204 51 / 0.7); }
+.frame-img { display: none; }
+.card.r-N { --frame-img: var(--img-frame-N, none); } .card.r-R { --frame-img: var(--img-frame-R, none); } .card.r-HR { --frame-img: var(--img-frame-HR, none); }
+.card.r-SR { --frame-img: var(--img-frame-SR, none); } .card.r-SSR { --frame-img: var(--img-frame-SSR, none); } .card.r-UR { --frame-img: var(--img-frame-UR, none); }
+.card.r-LR { --frame-img: var(--img-frame-LR, none); } .card.r-GOD { --frame-img: var(--img-frame-GOD, none); }
+.obi { background: var(--frame, var(--c)); text-shadow: 0 2px 0 rgb(0 0 0 / 0.35); }
+.card.r-SSR .obi, .card.r-GOD .obi { color: #3a2400; text-shadow: 0 1px 0 rgb(255 255 255 / 0.5); }
+.card.r-GOD .obi { background: linear-gradient(90deg, #14101f, #3a2b00 40%, #14101f); color: var(--gold); text-shadow: 0 0 10px rgb(255 204 51 / 0.8); box-shadow: none; }
+.rar-text { font-size: 30px; }
+.jacket { border-bottom: 0; }
+.song { color: #fff; }
+.producer, .vocal { color: var(--ink-2); }
+.new { background: linear-gradient(180deg, #ff8cc0, #ff3f8e); box-shadow: 0 0 10px rgb(255 63 142 / 0.8); }
+
+/* 10 連のカード裏と表 */
+.slot-back, .slot-front { border: 2px solid rgb(255 255 255 / 0.35); }
+.slot-back {
+  background:
+    radial-gradient(circle at 50% 58%, #ffcc33 0 4px, #fff 5px 7px, transparent 8px),
+    linear-gradient(150deg, #3a2bb0, #7a3cff 45%, #ff3f8e);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.4);
+}
+.slot-front { background: var(--frame, var(--c)); }
+.slot-front.r-N { --frame: var(--fr-N); } .slot-front.r-R { --frame: var(--fr-R); } .slot-front.r-HR { --frame: var(--fr-HR); }
+.slot-front.r-SR { --frame: var(--fr-SR); } .slot-front.r-SSR { --frame: var(--fr-SSR); } .slot-front.r-UR { --frame: var(--fr-UR); }
+.slot-front.r-LR { --frame: var(--fr-LR); }
+.slot.flipped .slot-front { box-shadow: 0 0 14px color-mix(in srgb, var(--c) 70%, transparent); }
+
+/* ---------- 開封のステージ ---------- */
+.stage {
+  background:
+    radial-gradient(70% 50% at 50% 42%, rgb(124 60 255 / 0.35), rgb(7 5 26 / 0.55) 75%),
+    var(--img-stage, none) center / cover no-repeat,
+    #07051a;
+}
+.stage-hint { color: #fff; }
+.stage-hint small { color: var(--ink-3); }
+.result-label { text-shadow: 0 0 16px currentColor; }
+.stage-actions { background: linear-gradient(transparent, #07051a 22%); }
+.big-reveal { background: rgb(7 5 26 / 0.85); }
+.stamp { background: #14101f; box-shadow: 0 0 20px currentColor; }
+.unlock-box { border: 2px solid var(--gold); background: linear-gradient(180deg, #2a2160, #140f33); box-shadow: 0 0 40px rgb(255 204 51 / 0.5); }
+.unlock-name { background: linear-gradient(180deg, #fff, #ffd76a 60%, #ff9d2e); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* ---------- 図鑑・シート・お知らせ ---------- */
+.zcell { background: linear-gradient(180deg, #261d5a, #140f33); border-color: var(--line); border-top-color: var(--c); }
+.zcell.r-LR { border-top-color: #ff4f9a; }
+.zcell.r-GOD { border-top-color: var(--gold); }
+.zlock { background: rgb(255 255 255 / 0.03); }
+.zx, .zfav { background: rgb(0 0 0 / 0.6); color: #fff; border-color: var(--line); }
+.sheet-body { background: linear-gradient(180deg, #221a52, #0f0b29); border: 1px solid var(--line); border-bottom: 0; }
+.grabber { background: var(--ink-3); }
+.toast { background: linear-gradient(180deg, #2a2160, #140f33); border: 1px solid rgb(255 204 51 / 0.6); box-shadow: 0 8px 24px rgb(0 0 0 / 0.5), 0 0 16px rgb(255 204 51 / 0.3); color: #fff; }
+.stamps li { border-color: var(--line); }
+.stamps .got { background: rgb(255 255 255 / 0.12); color: #fff; border-color: var(--line); }
+.stamps .today { background: linear-gradient(180deg, #ff8cc0, #ff3f8e); }
+.login-streak b { color: var(--gold); }
+.showcase-empty { border: 2px dashed var(--line); }
+.b-mark { border-color: var(--line); }
+.frame-chip[aria-pressed='true'] { outline-color: var(--gold); }
+.badge-item[aria-pressed='true'] { outline-color: var(--gold); }
+.set b { color: var(--gold); }
+.link { color: var(--ink-2); }
+.play { border: 0; background: linear-gradient(180deg, #46e3ff, #1f8fd6); color: #04122b; box-shadow: 0 5px 0 #0b4a7a, 0 0 18px rgb(70 227 255 / 0.4); }
+.yt { border: 2px solid var(--line); }
+
+@media (prefers-reduced-motion: reduce) {
+  .pack::after, .stage-pack::after { animation: none; display: none; }
+}
+
+/* =========================================================
+ * 画像素材（skin.js）が入っているときの見た目
+ * ========================================================= */
+
+/* カード：段ごとの画像の枠は、サムネイルのまわり（肖像の額縁）にだけかける。文字は枠の外 */
+.skin-frames .card {
+  overflow: visible; border: 1px solid rgb(255 255 255 / 0.18); border-radius: 16px; padding: 0 0 4px;
+  background: radial-gradient(120% 70% at 50% 25%, color-mix(in srgb, var(--c) 40%, #18123b), #120d2e 75%);
+  box-shadow: 0 14px 34px rgb(0 0 0 / 0.55), 0 0 30px color-mix(in srgb, var(--c) 45%, transparent);
+}
+.skin-frames .card .obi { border-radius: 15px 15px 0 0; }
+.skin-frames .card .jacket {
+  position: relative; width: 64%; margin: 10px auto 0; aspect-ratio: 400 / 520; overflow: visible; background: none; border: 0;
+  --fin: 11%;
+}
+.art { display: contents; }
+.skin-frames .card .art {
+  display: block; position: absolute; inset: var(--fin) calc(var(--fin) + 1%); overflow: hidden; border-radius: 4px; background: #000;
+}
+/* YouTube の hqdefault は上下に黒帯があるので、拡大して帯を外に出す */
+.skin-frames .card .art img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.34); }
+.skin-frames .card .frame-img {
+  display: block; position: absolute; inset: 0; z-index: 6; pointer-events: none;
+  background: var(--frame-img, none) center / 100% 100% no-repeat;
+  filter: drop-shadow(0 4px 8px rgb(0 0 0 / 0.55));
+}
+.skin-frames .card.r-N .jacket, .skin-frames .card.r-R .jacket { --fin: 9%; }
+.skin-frames .card.r-SSR .jacket, .skin-frames .card.r-UR .jacket { --fin: 14%; }
+.skin-frames .card.r-LR .jacket { --fin: 15%; }
+.skin-frames .card.r-GOD .jacket { --fin: 20%; }
+.skin-frames .card .meta { padding: 8px 16px 10px; text-align: center; }
+.skin-frames .card .producer { justify-content: center; }
+.skin-frames .card.holo::after, .skin-frames .card.holo::before { inset: 0; border-radius: 16px; }
+.skin-frames .new { top: calc(var(--fin) + 4px); right: calc(var(--fin) + 4px); z-index: 7; }
+.skin-frames .big-reveal .card, .skin-frames .showcase .card { width: min(100%, 340px); margin: 0 auto; }
+.skin-frames .result-one .card { max-width: 340px; margin: 0 auto; }
+/* 10 連のカード表にも枠 */
+.skin-frames .slot-front::after {
+  content: ''; position: absolute; inset: -6%; z-index: 2; pointer-events: none;
+  background: var(--frame-img, none) center / 100% 100% no-repeat;
+}
+.slot-front.r-N { --frame-img: var(--img-frame-N, none); } .slot-front.r-R { --frame-img: var(--img-frame-R, none); }
+.slot-front.r-HR { --frame-img: var(--img-frame-HR, none); } .slot-front.r-SR { --frame-img: var(--img-frame-SR, none); }
+.slot-front.r-SSR { --frame-img: var(--img-frame-SSR, none); } .slot-front.r-UR { --frame-img: var(--img-frame-UR, none); }
+.slot-front.r-LR { --frame-img: var(--img-frame-LR, none); } .slot-front.r-GOD { --frame-img: var(--img-frame-GOD, none); }
+.skin-frames .slot-front { overflow: visible; border: 0; padding: 9%; background: #120d2e; }
+.skin-frames .slot-front img { border-radius: 2px; }
+.skin-frames .slot-rar { position: relative; z-index: 3; margin-top: 2px; border-radius: 3px; background: var(--frame, var(--c)); font-size: 11px; line-height: 16px; }
+.skin-frames .grid10 { gap: 12px 10px; padding: 4px; }
+
+/* パック：封筒の絵。名前は下の札に */
+.skin-pack .pack, .skin-pack .stage-pack {
+  width: 280px; height: 214px; overflow: visible;
+  border: 0; border-radius: 0; box-shadow: none;
+  background: var(--pack-img, none) center / contain no-repeat;
+  filter: drop-shadow(0 16px 26px rgb(0 0 0 / 0.55)) drop-shadow(0 0 22px rgb(170 120 255 / 0.55));
+}
+.skin-pack .stage-pack { width: 320px; height: 245px; }
+.skin-pack .pack::after, .skin-pack .stage-pack::after {
+  inset: 0; -webkit-mask: var(--pack-img) center / contain no-repeat; mask: var(--pack-img) center / contain no-repeat;
+  background: linear-gradient(105deg, transparent 38%, rgb(255 255 255 / 0.55) 50%, transparent 62%) 0 0 / 300% 100%;
+  animation: foil-mask 3.2s ease-in-out infinite;
+}
+@keyframes foil-mask { 0% { background-position: 100% 0; } 55%, 100% { background-position: 0% 0; } }
+.skin-pack .pack-body { justify-content: flex-end; padding: 0; }
+.skin-pack .pack-kind, .skin-pack .disc, .skin-pack .pack-count { display: none; }
+.skin-pack .pack-name {
+  position: relative; z-index: 4; margin-bottom: -18px; padding: 2px 18px; border-radius: 999px;
+  border: 2px solid var(--gold); background: linear-gradient(180deg, #2a2160, #120d2e);
+  font-size: 16px; box-shadow: 0 4px 10px rgb(0 0 0 / 0.5), 0 0 12px rgb(255 204 51 / 0.4);
+}
+.skin-pack .pack-strip {
+  position: absolute; left: 10%; right: 10%; top: 3%; height: 20px; z-index: 4; border-radius: 6px;
+  background: linear-gradient(180deg, #fff1a6, #ffc61a 50%, #c47d00);
+  box-shadow: 0 3px 8px rgb(0 0 0 / 0.45);
+}
+.skin-pack .perf { bottom: 3px; border-bottom: 2px dashed rgb(90 50 0 / 0.6); }
+.skin-pack .stage .glow { top: 0; height: 80%; }
+.skin-pack .pack:active { transform: scale(0.96); box-shadow: none; }
+
+/* バナーの右にパックの絵 */
+.skin-pack .banner {
+  background:
+    var(--pack-img, none) right -18px center / 52% auto no-repeat,
+    radial-gradient(90% 120% at 100% 0%, hsl(var(--h) 100% 70% / 0.7), transparent 60%),
+    linear-gradient(135deg, hsl(var(--h) 80% 30%), hsl(calc(var(--h) + 40) 85% 18%));
+}
+.skin-pack .banner-title, .skin-pack .banner-sub { max-width: 62%; }
+
+/* ボタン：宝石の土台の絵 */
+.skin-btn #btn-one, .skin-btn .btn-primary, .skin-btn #btn-ten:not(.is-locked) {
+  background-color: transparent; background-size: 100% 100%; background-repeat: no-repeat; background-position: center;
+  box-shadow: none; border-radius: 0; filter: drop-shadow(0 6px 10px rgb(0 0 0 / 0.45));
+  min-height: 64px; padding: 8px 28px; color: #fff;
+  text-shadow: 0 2px 0 rgb(0 0 0 / 0.6), 0 0 8px rgb(0 0 0 / 0.5);
+}
+.skin-btn #btn-one, .skin-btn .btn-primary { background-image: var(--img-btn-primary); }
+.skin-btn #btn-ten:not(.is-locked) { background-image: var(--img-btn-gold); color: #fff; }
+.skin-btn #btn-one:active, .skin-btn .btn-primary:active:not(:disabled), .skin-btn #btn-ten:active:not(.is-locked) { transform: scale(0.96); box-shadow: none; }
+.skin-btn .btn-primary:disabled { background-image: none; }
+.skin-btn .dock-btns { gap: 6px; }
+
+/* 開封の光（画像） */
+.fx-light {
+  position: fixed; left: 50%; top: 42%; z-index: 1; width: 150vmin; height: 150vmin; margin: -75vmin 0 0 -75vmin;
+  pointer-events: none; opacity: 0;
+  background: var(--img-light, none) center / contain no-repeat; mix-blend-mode: screen;
+}
+.stage.burst-SR .fx-light, .stage.burst-SSR .fx-light, .stage.burst-UR .fx-light,
+.stage.burst-LR .fx-light, .stage.burst-GOD .fx-light { animation: fx-light 1.8s ease-out forwards; }
+.stage.burst-UR .fx-light, .stage.burst-LR .fx-light { animation-duration: 2.4s; }
+.stage.burst-GOD .fx-light { animation-duration: 3.4s; filter: sepia(0.6) saturate(2.2) hue-rotate(-12deg); }
+.stage.pop-SSR .fx-light, .stage.pop-UR .fx-light, .stage.pop-LR .fx-light, .stage.pop-GOD .fx-light { animation: fx-light 1.2s ease-out; }
+@keyframes fx-light { 0% { opacity: 0; transform: scale(0.2) rotate(0); } 20% { opacity: 1; } 100% { opacity: 0; transform: scale(1.3) rotate(60deg); } }
+.unlock-stage .fx-light { animation: fx-light 2.6s ease-out forwards; }
+
+/* 上の通貨と解放の飾り */
+.skin-shard .shards::before { width: 16px; height: 30px; }
+.unlock-pack, .unlock-gem { display: block; margin: -70px auto 0; height: 120px; background: var(--pack-img, var(--img-gem)) center / contain no-repeat; filter: drop-shadow(0 8px 16px rgb(0 0 0 / 0.5)); }
+.unlock-gem { background-image: var(--img-gem); height: 96px; margin-top: -60px; }
+.unlock-box { margin-top: 48px; }
+
+/* 細かい調整：バナーのタグを左上にまとめる、小さい画面ではパックとバナーを縮める */
+.banner-tags { position: absolute; top: 10px; left: 12px; z-index: 2; display: flex; gap: 6px; }
+.banner-tags .banner-tag, .banner-tags .banner-sel { position: static; }
+.banner { min-height: 116px; }
+.skin-pack .pack { width: 250px; height: 191px; margin-top: 4px; }
+@media (max-height: 760px) {
+  .banner { min-height: 96px; padding-bottom: 10px; }
+  .banner-title { font-size: 22px; }
+  .skin-pack .pack { width: 210px; height: 160px; }
+  .pack-hint { margin-top: 20px; }
+}
+.skin-frames .new.new-inline, .new.new-inline { position: static; z-index: auto; top: auto; right: auto; }
