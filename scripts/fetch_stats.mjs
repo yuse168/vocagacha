@@ -48,7 +48,8 @@ for (let i = 0; i < ids.length; i += 50) {
 }
 
 mkdirSync(new URL('../src/data/', import.meta.url), { recursive: true });
-const fetchedAt = new Date().toISOString();
+// 日本時間の日付で記録する（画面は「○年○月○日時点」と出す）
+const fetchedAt = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 writeFileSync(
   new URL('../src/data/songs.json', import.meta.url),
   JSON.stringify({ source: 'youtube-data-api', fetchedAt, songs: out }, null, 1) + '\n'

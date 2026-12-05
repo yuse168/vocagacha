@@ -61,7 +61,7 @@ app.innerHTML = `
         }).join('')}
       </tbody>
     </table>
-    <p class="asof">再生数は ${asOf} 時点${isSample ? '（見本データ・手入力の概数）' : '（YouTube Data API で取得）'}</p>
+    <p class="asof">YouTube 再生数・${asOf}時点${isSample ? '（見本データ：再生数は推定を含む）' : ''}</p>
   </main>
 
   <footer class="foot">
@@ -120,7 +120,7 @@ function cardHTML(s, { big = false, fresh = false } = {}) {
       <div class="meta">
         <h3 class="song">${esc(s.title)}</h3>
         <p class="producer">${esc(s.producer)}</p>
-        ${big ? `<p class="asof-s">YouTube 再生数・${asOf} 時点</p>` : ''}
+        ${big ? `<p class="asof-s">YouTube 再生数・${asOf}時点${isSample ? '（推定を含む見本）' : ''}</p>` : ''}
       </div>
     </article>`;
 }
@@ -214,7 +214,7 @@ function showSingle(stage, s, fresh) {
       closeStage();
       open([drawer.one()]);
     } else if (act === 'share') shareToX([s]);
-    else if (act === 'image') saveResultImage([s], { asOf, siteName: SITE_NAME });
+    else if (act === 'image') saveResultImage([s], { asOf, siteName: SITE_NAME, sample: isSample });
     else if (act === 'close') closeStage();
   });
 }
@@ -301,7 +301,7 @@ async function showTen(stage, pulled, fresh, skip) {
       closeStage();
       open(drawer.ten());
     } else if (act === 'share') shareToX(pulled);
-    else if (act === 'image') saveResultImage(pulled, { asOf, siteName: SITE_NAME });
+    else if (act === 'image') saveResultImage(pulled, { asOf, siteName: SITE_NAME, sample: isSample });
     else if (act === 'close') closeStage();
   });
 }
@@ -400,7 +400,7 @@ function openZukan() {
         </section>`;
       })
       .join('')}
-    <p class="asof">再生数は ${asOf} 時点${isSample ? '（見本データ・手入力の概数）' : ''}</p>`;
+    <p class="asof">YouTube 再生数・${asOf}時点${isSample ? '（見本データ：再生数は推定を含む）' : ''}</p>`;
   openSheet(html, (e) => {
     const c = e.target.closest('.zcell[data-id]');
     if (c) openDetail(songs.find((s) => s.id === c.dataset.id));
@@ -413,7 +413,7 @@ function shareToX(list) {
   const best = list.reduce((a, s) => (rank(s.rarity) > rank(a.rarity) ? s : a));
   let text;
   if (list.length === 1) {
-    text = `【${best.rarity}】${best.title} / ${best.producer} を引いた\nYouTube ${formatViews(best.views)}（${asOf} 時点）`;
+    text = `【${best.rarity}】${best.title} / ${best.producer} を引いた\nYouTube ${formatViews(best.views)}（${asOf}時点${isSample ? '・推定' : ''}）`;
   } else {
     const counts = [...ORDER]
       .reverse()

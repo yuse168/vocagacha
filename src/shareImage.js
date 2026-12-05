@@ -35,7 +35,7 @@ const HEAD = '"Dela Gothic One", "Zen Kaku Gothic New", sans-serif';
 const BODY = '"Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic UI", sans-serif';
 const NUM = 'Manrope, "Zen Kaku Gothic New", sans-serif';
 
-export async function drawResult(list, { asOf, siteName }) {
+export async function drawResult(list, { asOf, siteName, sample = false }) {
   try {
     await document.fonts.ready;
   } catch {}
@@ -87,7 +87,7 @@ export async function drawResult(list, { asOf, siteName }) {
     ctx.fillText(fitText(ctx, s.producer, W - 296, 56, 500, BODY), 148, 760);
     ctx.fillStyle = '#5C5A55';
     ctx.font = `500 36px ${BODY}`;
-    ctx.fillText(`YouTube 再生数・${asOf} 時点`, 148, 1040);
+    ctx.fillText(`YouTube 再生数・${asOf}時点${sample ? '（推定を含む見本）' : ''}`, 148, 1040);
     // 円盤
     ctx.strokeStyle = INK;
     ctx.lineWidth = 6;
@@ -125,7 +125,7 @@ export async function drawResult(list, { asOf, siteName }) {
       });
     ctx.fillStyle = '#5C5A55';
     ctx.font = `500 32px ${BODY}`;
-    ctx.fillText(`YouTube 再生数・${asOf} 時点`, 64, 1250);
+    ctx.fillText(`YouTube 再生数・${asOf}時点${sample ? '（推定を含む見本）' : ''}`, 64, 1250);
   }
 
   ctx.fillStyle = '#5C5A55';

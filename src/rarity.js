@@ -25,8 +25,8 @@ export function formatViews(n) {
 }
 
 export function formatDate(iso) {
-  const [y, m, d] = iso.slice(0, 10).split('-');
-  return `${y}.${m}.${d}`;
+  const [y, m, d] = iso.slice(0, 10).split('-').map(Number);
+  return `${y}年${m}月${d}日`;
 }
 
 /** 曲を引く。重みでレア度を決め、その中から均等に 1 曲。空のレア度は下へずらす。 */

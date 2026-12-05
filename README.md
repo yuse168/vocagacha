@@ -12,6 +12,15 @@ npm run build
 
 開発時だけ、ブラウザーのコンソールで `__force('UR')` と打つと、そのレア度の演出を確認できる。
 
+## 公開（Cloudflare Pages）
+
+```
+npx wrangler@4 login          # 初回・期限切れのときだけ。ブラウザーで本人が承認する
+npm run deploy                # ビルドして vocagacha.pages.dev に出す（初回はプロジェクト作成を聞かれる）
+```
+
+プロジェクト名を変えたら、`package.json` の deploy と `index.html` の og:url・og:image を直す。API キーはサイトに入れない（データは取得済みの JSON を静的に置くだけ）。
+
 ## データ
 
 - `data/sample_songs.json`：収録する曲（動画 ID・曲名・P 名・チャンネル名・再生数・根拠）。動画 ID は YouTube 公式 oEmbed でチャンネル名を確かめたもの。
