@@ -1,10 +1,16 @@
-// 結果カードを PNG にする。サムネイルは入れない（YouTube の画像を加工・再配布しないため）。
+// 結果・プロフィールを PNG にする。サムネイルは入れない（YouTube の画像を加工・再配布しないため）。
 import { formatViews, rank } from './rarity.js';
 
 const INK = '#1E1F24';
 const PAPER = '#F2EEE4';
-const RED = '#E0412F';
-const COLORS = { N: '#8A8780', R: '#2F6FB5', SR: '#2E8B57', SSR: '#C9971A', UR: '#B23A8C' };
+const RED = '#D03A27';
+const SUB = '#5C5A55';
+const COLORS = { N: '#7D7A73', R: '#2F6FB5', SR: '#2B8452', SSR: '#B8860B', UR: '#B23A8C' };
+const HEAD = '"Dela Gothic One", "Zen Kaku Gothic New", sans-serif';
+const BODY = '"Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic UI", sans-serif';
+const NUM = 'Manrope, "Zen Kaku Gothic New", sans-serif';
+const W = 1080;
+const H = 1350;
 
 function rr(ctx, x, y, w, h, r) {
   ctx.beginPath();
@@ -16,39 +22,36 @@ function rr(ctx, x, y, w, h, r) {
   ctx.closePath();
 }
 
-function fitText(ctx, text, max, size, weight, family) {
+function fit(ctx, text, max, size, weight, family) {
   let s = size;
+  const min = Math.round(size * 0.8);
   do {
     ctx.font = `${weight} ${s}px ${family}`;
-    if (ctx.measureText(text).width <= max) break;
+    if (ctx.measureText(text).width <= max) return text;
     s -= 2;
-  } while (s > Math.round(size * 0.8));
-  if (ctx.measureText(text).width > max) {
-    let t = text;
-    while (t.length > 1 && ctx.measureText(t + '…').width > max) t = t.slice(0, -1);
-    return t + '…';
-  }
-  return text;
+  } while (s > min);
+  let t = text;
+  while (t.length > 1 && ctx.measureText(t + '…').width > max) t = t.slice(0, -1);
+  return t + '…';
 }
 
-const HEAD = '"Dela Gothic One", "Zen Kaku Gothic New", sans-serif';
-const BODY = '"Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic UI", sans-serif';
-const NUM = 'Manrope, "Zen Kaku Gothic New", sans-serif';
+function holoFill(ctx, x, y, w) {
+  const g = ctx.createLinearGradient(x, y, x + w, y);
+  ['#d9467a', '#e48a2c', '#3c9a5f', '#2f78c4', '#8b4bc7'].forEach((c, i) => g.addColorStop(i / 4, c));
+  return g;
+}
+const tierFill = (ctx, k, x, y, w) => (k === 'UR' ? holoFill(ctx, x, y, w) : COLORS[k]);
 
-export async function drawResult(list, { asOf, siteName, sample = false }) {
+async function base(siteName) {
   try {
     await document.fonts.ready;
   } catch {}
-  const W = 1080;
-  const H = 1350;
   const c = document.createElement('canvas');
   c.width = W;
   c.height = H;
   const ctx = c.getContext('2d');
   ctx.fillStyle = PAPER;
   ctx.fillRect(0, 0, W, H);
-
-  // 上の帯
   ctx.fillStyle = INK;
   ctx.fillRect(0, 0, W, 140);
   ctx.fillStyle = RED;
@@ -57,85 +60,119 @@ export async function drawResult(list, { asOf, siteName, sample = false }) {
   ctx.font = `400 64px ${HEAD}`;
   ctx.textBaseline = 'middle';
   ctx.fillText(siteName, 64, 72);
+  return { c, ctx };
+}
 
+function footer(ctx, { asOf, sample, owned, total, title }) {
+  // 図鑑のコンプ率
+  const y = 1150;
+  ctx.fillStyle = INK;
+  ctx.font = `700 34px ${BODY}`;
+  ctx.fillText(`図鑑 ${owned} / ${total}`, 64, y);
+  ctx.textAlign = 'right';
+  ctx.font = `800 40px ${NUM}`;
+  ctx.fillText(`${Math.floor((owned / total) * 100)}%`, W - 64, y);
+  ctx.textAlign = 'left';
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = 4;
+  rr(ctx, 64, y + 32, W - 128, 26, 13);
+  ctx.stroke();
+  ctx.fillStyle = RED;
+  rr(ctx, 68, y + 36, Math.max(18, (W - 136) * (owned / total)), 18, 9);
+  ctx.fill();
+  if (title) {
+    ctx.fillStyle = SUB;
+    ctx.font = `700 28px ${BODY}`;
+    ctx.fillText(`称号「${title}」`, 64, y - 52);
+  }
+  ctx.fillStyle = SUB;
+  ctx.font = `500 26px ${BODY}`;
+  ctx.fillText(`YouTube 再生数・${asOf}時点${sample ? '（推定を含む見本）' : ''}`, 64, 1268);
+  ctx.fillText('非公式ファンサイト。曲・MV の権利は各作者・権利者にあります。', 64, 1310);
+}
+
+function bigCard(ctx, s, top = 236, height = 760) {
+  ctx.lineWidth = 8;
+  ctx.strokeStyle = INK;
+  rr(ctx, 96, top, W - 192, height, 28);
+  ctx.fillStyle = '#FFFFFF';
+  ctx.fill();
+  ctx.stroke();
+  ctx.fillStyle = tierFill(ctx, s.rarity, 100, 0, W - 200);
+  ctx.fillRect(100, top + 64, W - 200, 170);
+  ctx.fillStyle = '#FFFFFF';
+  ctx.font = `400 116px ${HEAD}`;
+  ctx.fillText(s.rarity, 148, top + 152);
+  ctx.textAlign = 'right';
+  ctx.font = `800 70px ${NUM}`;
+  ctx.fillText(formatViews(s.views), W - 148, top + 152);
+  ctx.textAlign = 'left';
+  ctx.fillStyle = INK;
+  ctx.fillText(fit(ctx, s.title, W - 296, 92, 400, HEAD), 148, top + 380);
+  ctx.fillText(fit(ctx, s.producer, W - 296, 54, 500, BODY), 148, top + 490);
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = 6;
+  ctx.beginPath();
+  ctx.arc(W - 240, top + height - 150, 90, 0, Math.PI * 2);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.arc(W - 240, top + height - 150, 18, 0, Math.PI * 2);
+  ctx.fillStyle = tierFill(ctx, s.rarity, W - 260, 0, 40);
+  ctx.fill();
+}
+
+export async function drawResult(list, opts) {
+  const { c, ctx } = await base(opts.siteName);
   const best = list.reduce((a, s) => (rank(s.rarity) > rank(a.rarity) ? s : a));
-
   if (list.length === 1) {
-    const s = best;
-    const col = COLORS[s.rarity];
-    // ジャケット枠
-    ctx.lineWidth = 8;
-    ctx.strokeStyle = INK;
-    rr(ctx, 96, 236, W - 192, 900, 28);
-    ctx.fillStyle = '#FFFFFF';
-    ctx.fill();
-    ctx.stroke();
-    // 帯
-    ctx.fillStyle = col;
-    ctx.fillRect(100, 300, W - 200, 180);
-    ctx.fillStyle = '#FFFFFF';
-    ctx.font = `400 120px ${HEAD}`;
-    ctx.fillText(s.rarity, 148, 392);
-    ctx.textAlign = 'right';
-    ctx.font = `800 72px ${NUM}`;
-    ctx.fillText(formatViews(s.views), W - 148, 392);
-    ctx.textAlign = 'left';
-    // 曲名・P
-    ctx.fillStyle = INK;
-    ctx.fillText(fitText(ctx, s.title, W - 296, 96, 400, HEAD), 148, 640);
-    ctx.font = `500 56px ${BODY}`;
-    ctx.fillText(fitText(ctx, s.producer, W - 296, 56, 500, BODY), 148, 760);
-    ctx.fillStyle = '#5C5A55';
-    ctx.font = `500 36px ${BODY}`;
-    ctx.fillText(`YouTube 再生数・${asOf}時点${sample ? '（推定を含む見本）' : ''}`, 148, 1040);
-    // 円盤
-    ctx.strokeStyle = INK;
-    ctx.lineWidth = 6;
-    ctx.beginPath();
-    ctx.arc(W - 240, 920, 96, 0, Math.PI * 2);
-    ctx.stroke();
-    ctx.beginPath();
-    ctx.arc(W - 240, 920, 18, 0, Math.PI * 2);
-    ctx.fillStyle = col;
-    ctx.fill();
+    bigCard(ctx, best);
   } else {
     ctx.fillStyle = INK;
-    ctx.font = `400 64px ${HEAD}`;
-    ctx.fillText('10連の結果', 64, 236);
-    const rowH = 92;
+    ctx.font = `400 60px ${HEAD}`;
+    ctx.fillText('10連の結果', 64, 226);
     list
-      .map((s, i) => ({ s, i }))
-      .sort((a, b) => rank(b.s.rarity) - rank(a.s.rarity) || b.s.views - a.s.views)
-      .forEach(({ s }, n) => {
-        const y = 300 + n * rowH;
-        ctx.fillStyle = COLORS[s.rarity];
-        rr(ctx, 64, y, 150, 68, 12);
+      .slice()
+      .sort((a, b) => rank(b.rarity) - rank(a.rarity) || b.views - a.views)
+      .forEach((s, n) => {
+        const y = 280 + n * 78;
+        ctx.fillStyle = tierFill(ctx, s.rarity, 64, 0, 150);
+        rr(ctx, 64, y, 150, 60, 12);
         ctx.fill();
         ctx.fillStyle = '#FFFFFF';
         ctx.textAlign = 'center';
-        ctx.font = `400 40px ${HEAD}`;
-        ctx.fillText(s.rarity, 139, y + 36);
+        ctx.font = `400 36px ${HEAD}`;
+        ctx.fillText(s.rarity, 139, y + 32);
         ctx.textAlign = 'left';
         ctx.fillStyle = INK;
-        ctx.fillText(fitText(ctx, `${s.title} / ${s.producer}`, 580, 38, 700, BODY), 240, y + 36);
+        ctx.fillText(fit(ctx, `${s.title} / ${s.producer}`, 590, 36, 700, BODY), 236, y + 32);
         ctx.textAlign = 'right';
-        ctx.font = `800 36px ${NUM}`;
-        ctx.fillText(formatViews(s.views), W - 64, y + 36);
+        ctx.font = `800 34px ${NUM}`;
+        ctx.fillText(formatViews(s.views), W - 64, y + 32);
         ctx.textAlign = 'left';
       });
-    ctx.fillStyle = '#5C5A55';
-    ctx.font = `500 32px ${BODY}`;
-    ctx.fillText(`YouTube 再生数・${asOf}時点${sample ? '（推定を含む見本）' : ''}`, 64, 1250);
   }
-
-  ctx.fillStyle = '#5C5A55';
-  ctx.font = `500 26px ${BODY}`;
-  ctx.fillText('非公式ファンサイト。曲・MV の権利は各作者・権利者にあります。', 64, 1306);
+  footer(ctx, opts);
   return c;
 }
 
-export async function saveResultImage(list, opts) {
-  const canvas = await drawResult(list, opts);
+export async function drawProfile(p, opts) {
+  const { c, ctx } = await base(opts.siteName);
+  ctx.fillStyle = INK;
+  ctx.font = `400 52px ${HEAD}`;
+  ctx.fillText(p.fav ? '推しカード' : 'プロフィール', 64, 222);
+  if (p.fav) bigCard(ctx, p.fav, 268, 700);
+  else {
+    ctx.font = `700 40px ${BODY}`;
+    ctx.fillText(`引いた枚数 ${p.pulls}`, 64, 420);
+  }
+  ctx.fillStyle = SUB;
+  ctx.font = `700 30px ${BODY}`;
+  ctx.fillText(`引いた枚数 ${p.pulls}・連続 ${p.streak} 日`, 64, 1040);
+  footer(ctx, opts);
+  return c;
+}
+
+async function saveCanvas(canvas) {
   const blob = await new Promise((r) => canvas.toBlob(r, 'image/png'));
   if (!blob) return;
   const file = new File([blob], 'vocaloid-gacha.png', { type: 'image/png' });
@@ -155,3 +192,6 @@ export async function saveResultImage(list, opts) {
   a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 4000);
 }
+
+export const saveResultImage = async (list, opts) => saveCanvas(await drawResult(list, opts));
+export const saveProfileImage = async (p, opts) => saveCanvas(await drawProfile(p, opts));

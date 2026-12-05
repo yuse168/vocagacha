@@ -61,6 +61,30 @@ export const sfx = {
     const c = ac();
     if (c) tone(c, { freq: 880, dur: 0.06, type: 'square', gain: 0.05 });
   },
+  /** 帯を破っている途中：進み具合 p（0〜1）で音が上がる */
+  tearTick(p) {
+    const c = ac();
+    if (c) tone(c, { freq: 300 + p * 900, dur: 0.05, type: 'square', gain: 0.035 });
+  },
+  /** 昇格：ひびが入って割れる */
+  promote() {
+    const c = ac();
+    if (!c) return;
+    noise(c, { dur: 0.12, gain: 0.3, from: 800, to: 3000 });
+    tone(c, { freq: 220, glideTo: 880, start: 0.1, dur: 0.35, type: 'sawtooth', gain: 0.06 });
+    noise(c, { start: 0.42, dur: 0.25, gain: 0.35, from: 2000, to: 8000 });
+  },
+  coin() {
+    const c = ac();
+    if (!c) return;
+    tone(c, { freq: N(31), dur: 0.08, type: 'square', gain: 0.05 });
+    tone(c, { freq: N(36), start: 0.07, dur: 0.2, type: 'square', gain: 0.05 });
+  },
+  unlock() {
+    const c = ac();
+    if (!c) return;
+    for (const [s, at] of [[24, 0], [28, 0.08], [31, 0.16], [36, 0.24]]) tone(c, { freq: N(s), start: at, dur: 0.3, type: 'sine', gain: 0.1 });
+  },
   tension() {
     const c = ac();
     if (c) tone(c, { freq: 180, glideTo: 420, dur: 0.55, type: 'sawtooth', gain: 0.04 });

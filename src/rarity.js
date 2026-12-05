@@ -1,4 +1,4 @@
-// レア度は YouTube の再生数だけで決める。境目は公開前にゆせさんと確定する（README 参照）。
+// レア度は YouTube の再生数だけで決める。境目と確率は README の表と同じ。
 export const RARITIES = [
   { key: 'UR', min: 100_000_000, weight: 1.5, label: '1億回〜' },
   { key: 'SSR', min: 50_000_000, weight: 5.5, label: '5,000万回〜' },
@@ -9,6 +9,7 @@ export const RARITIES = [
 
 export const ORDER = ['N', 'R', 'SR', 'SSR', 'UR'];
 export const rank = (key) => ORDER.indexOf(key);
+export const best = (list) => list.reduce((a, s) => (rank(s.rarity) > rank(a.rarity) ? s : a));
 
 export function rarityOf(views) {
   for (const r of RARITIES) if (views >= r.min) return r.key;
@@ -29,40 +30,41 @@ export function formatDate(iso) {
   return `${y}年${m}月${d}日`;
 }
 
-/** 曲を引く。重みでレア度を決め、その中から均等に 1 曲。空のレア度は下へずらす。 */
-export function makeDrawer(songs, rand = Math.random) {
+/** レア度ごとの曲の山 */
+export function makePools(songs) {
   const pools = Object.fromEntries(ORDER.map((k) => [k, []]));
   for (const s of songs) if (s.rarity) pools[s.rarity].push(s);
-  const active = RARITIES.filter((r) => pools[r.key].length);
+  return pools;
+}
 
-  const pickTier = (minRank = 0) => {
-    const cands = active.filter((r) => rank(r.key) >= minRank);
-    const list = cands.length ? cands : active;
-    const total = list.reduce((a, r) => a + r.weight, 0);
-    let x = rand() * total;
-    for (const r of list) {
-      x -= r.weight;
-      if (x < 0) return r.key;
-    }
-    return list[list.length - 1].key;
-  };
-  const pickSong = (tier) => {
-    const p = pools[tier];
-    return p[Math.floor(rand() * p.length)];
-  };
+/** 曲のあるレア度だけで確率を按分する */
+export function activeRates(pools) {
+  const act = RARITIES.filter((r) => pools[r.key].length);
+  const total = act.reduce((a, r) => a + r.weight, 0);
+  return act.map((r) => ({ ...r, pct: (r.weight / total) * 100 }));
+}
 
-  return {
-    pools,
-    one: () => pickSong(pickTier()),
-    ten: () => {
-      const out = [];
-      for (let i = 0; i < 9; i++) out.push(pickSong(pickTier()));
-      out.push(pickSong(pickTier(rank('SR')))); // 10 枚目は SR 以上
-      return out;
-    },
-    rates: () => {
-      const total = active.reduce((a, r) => a + r.weight, 0);
-      return active.map((r) => ({ key: r.key, pct: (r.weight / total) * 100 }));
-    },
-  };
+export function pickTier(pools, minRank = 0, rand = Math.random) {
+  const act = RARITIES.filter((r) => pools[r.key].length);
+  const cands = act.filter((r) => rank(r.key) >= minRank);
+  const list = cands.length ? cands : act;
+  const total = list.reduce((a, r) => a + r.weight, 0);
+  let x = rand() * total;
+  for (const r of list) {
+    x -= r.weight;
+    if (x < 0) return r.key;
+  }
+  return list[list.length - 1].key;
+}
+
+/** 同じレア度の中から 1 曲。ピックアップ P の曲は 3 倍出やすい */
+export const PICKUP_BOOST = 3;
+export function pickSong(pool, pickupP, rand = Math.random) {
+  const w = pool.map((s) => (s.producer === pickupP ? PICKUP_BOOST : 1));
+  let x = rand() * w.reduce((a, b) => a + b, 0);
+  for (let i = 0; i < pool.length; i++) {
+    x -= w[i];
+    if (x < 0) return pool[i];
+  }
+  return pool[pool.length - 1];
 }
