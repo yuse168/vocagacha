@@ -10,7 +10,15 @@ if (!key) {
   process.exit(1);
 }
 
-const list = JSON.parse(readFileSync(new URL('../data/sample_songs.json', import.meta.url), 'utf8'));
+// 見本の 60 曲と、oEmbed で確かめた候補（data/candidates.json）をまとめて取る
+const read = (f) => {
+  try {
+    return JSON.parse(readFileSync(new URL(`../data/${f}`, import.meta.url), 'utf8'));
+  } catch {
+    return [];
+  }
+};
+const list = [...read('sample_songs.json'), ...read('candidates.json')];
 const byId = new Map(list.map((s) => [s.id, s]));
 const ids = [...byId.keys()];
 const out = [];
