@@ -35,7 +35,21 @@ npm run deploy:cf        # --mode cloudflare でビルドし、vocagacha に出�
 - `src/data/songs.json`：画面が読むデータ。次のどちらかで作る。
   - `npm run data:sample -- 2026-12-05`：見本（手入力の概数）から作る。画面に「見本データ・手入力の概数」と出る。
   - `YOUTUBE_API_KEY=... npm run data:fetch`：YouTube Data API v3 の `videos.list`（statistics）で再生数を取り直す。埋め込み不可・削除済みは外す。取得日時が画面に出る。
-- 収録の基準：ボカロ P 本人か公式レーベルのチャンネルにある公式 MV だけ。転載・歌ってみたは入れない。
+- `data/candidates.json`：oEmbed で確かめた追加候補（再生数なし）。`npm run data:fetch` で見本と合わせて再生数を取る。
+
+## 収録の基準
+
+入れるのは、次のチャンネルにある**合成音声版の公式 MV** だけ。動画 ID はすべて YouTube 公式 oEmbed で、チャンネル名（author_name）を確かめる。
+
+1. ボカロ P 本人の公式チャンネル。
+2. ボカロ P のプロジェクトや公式レーベルが運営するチャンネル（例：IA PROJECT、KEMU VOXX、TOY'S FACTORY）。
+3. 合成音声の権利者の公式チャンネル（例：クリプトン・フューチャー・メディアの「Hatsune Miku」）。
+
+入れないもの：転載、歌ってみた・カバー、ファン MV、切り抜き、耐久動画、自動生成の Topic チャンネル、Shorts、ライブ映像、本人歌唱版（合成音声版が別にある場合はそちらを入れる）。同じ曲が複数あるときは 1 本にする。1 人の P は最大 8 曲。
+
+そのまま入れる境目の例：作り直し版（「まにまに 2025 Edit」など）、亡くなった P の公式レーベルのチャンネル（椎名もた／U/M/A/A）、P 本人のサブチャンネル（傘村トータ）。
+
+運営者がはっきりしないチャンネルは入れない（2026-12-05 時点では、crownrecord、ifcat110、「M＆K」、ZERO などを除外）。
 - YouTube のページをスクレイピングしない。音源・映像・サムネイルを保存しない（サムネイルは `i.ytimg.com` の URL を表示するだけ、再生は youtube-nocookie の公式埋め込み）。
 
 ## レア度（`src/rarity.js`）

@@ -66,7 +66,7 @@ app.innerHTML = `
 
   <footer class="foot">
     <p><b>非公式のファンサイトです。</b>YouTube・各ボカロ P・レーベル・合成音声の開発元とは関係ありません。曲・MV・サムネイルの権利は、各作者と権利者にあります。</p>
-    <p>収録はボカロ P 本人か公式レーベルのチャンネルにある公式 MV だけです（転載・歌ってみたは含めません）。再生は YouTube 公式の埋め込みプレイヤーで行い、音源や映像を保存・配布していません。</p>
+    <p>収録は、ボカロ P 本人・P のプロジェクトや公式レーベル・合成音声の権利者の公式チャンネルにある公式 MV だけです（転載・歌ってみたは含めません）。再生は YouTube 公式の埋め込みプレイヤーで行い、音源や映像を保存・配布していません。</p>
     <p>図鑑はこの端末のブラウザーにだけ保存されます。<a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube 利用規約</a> ・ <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a></p>
   </footer>
 

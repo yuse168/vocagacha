@@ -1,1986 +1,2274 @@
 [
-  {
-    "id": "t5U0rrj0dio",
-    "title": "ハローセカイ",
-    "producer": "DECO*27",
-    "channel": "DECO*27",
-    "oembedTitle": "DECO*27 - ハローセカイ feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "hDz5oUodoTY",
-    "title": "ジェスチャ",
-    "producer": "DECO*27",
-    "channel": "DECO*27",
-    "oembedTitle": "DECO*27 - ジェスチャ feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "c56TpxfO9q0",
-    "title": "テレパシ",
-    "producer": "DECO*27",
-    "channel": "DECO*27",
-    "oembedTitle": "DECO*27 - テレパシ feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "nUzjJ1mNRRQ",
-    "title": "毒林檎",
-    "producer": "DECO*27",
-    "channel": "DECO*27",
-    "oembedTitle": "DECO*27 - 毒林檎 feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "RgVLBtRLX9k",
-    "title": "ラブパラ",
-    "producer": "DECO*27",
-    "channel": "DECO*27",
-    "oembedTitle": "DECO*27 - ラブパラ feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "hEyvYm2YRXQ",
-    "title": "clock lock works",
-    "producer": "ハチ",
-    "channel": "Kenshi Yonezu  米津玄師",
-    "oembedTitle": "ハチ MV「clock lock works」HACHI",
-    "found": "search"
-  },
-  {
-    "id": "AKffZySqQts",
-    "title": "結ンデ開イテ羅刹ト骸",
-    "producer": "ハチ",
-    "channel": "Kenshi Yonezu  米津玄師",
-    "oembedTitle": "ハチ MV「結ンデ開イテ羅刹ト骸」HACHI / Musunde Hiraite Rasetsu to Mukuro",
-    "found": "search"
-  },
-  {
-    "id": "wjau2XZEH4A",
-    "title": "ワンダーランドと羊の歌",
-    "producer": "ハチ",
-    "channel": "Kenshi Yonezu  米津玄師",
-    "oembedTitle": "ハチ  MV「ワンダーランドと羊の歌」HACHI / Wonderland to Hitsujinouta",
-    "found": "search"
-  },
-  {
-    "id": "GlBWvRslL2c",
-    "title": "WORLD'S END UMBRELLA",
-    "producer": "ハチ",
-    "channel": "Kenshi Yonezu  米津玄師",
-    "oembedTitle": "ハチ MV「WORLD'S  END UMBRELLA」HACHI",
-    "found": "search"
-  },
-  {
-    "id": "EahYs-8tTjQ",
-    "title": "リンネ",
-    "producer": "ハチ",
-    "channel": "Kenshi Yonezu  米津玄師",
-    "oembedTitle": "ハチ MV「リンネ」HACHI / Rinne",
-    "found": "search"
-  },
-  {
-    "id": "8Z3TbMBfDM0",
-    "title": "ありふれたせかいせいふく",
-    "producer": "ピノキオピー",
-    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
-    "oembedTitle": "ピノキオピー - ありふれたせかいせいふく feat. 初音ミク / Common World Domination",
-    "found": "search"
-  },
-  {
-    "id": "LYWP8HtgeLQ",
-    "title": "転生林檎",
-    "producer": "ピノキオピー",
-    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
-    "oembedTitle": "ピノキオピー - 転生林檎 feat. 初音ミク / Reincarnation Apple",
-    "found": "search"
-  },
-  {
-    "id": "adE8jVLoLPo",
-    "title": "歌姫失格",
-    "producer": "ピノキオピー",
-    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
-    "oembedTitle": "ピノキオピー - 歌姫失格 feat. 初音ミク / Rejected Diva",
-    "found": "search"
-  },
-  {
-    "id": "khnNHHGR8jw",
-    "title": "アポカリプスなう",
-    "producer": "ピノキオピー",
-    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
-    "oembedTitle": "ピノキオピー - アポカリプスなう feat. 初音ミク / Apocalypse Now",
-    "found": "search"
-  },
-  {
-    "id": "ARt2fVT33Lw",
-    "title": "すろぉもぉしょん",
-    "producer": "ピノキオピー",
-    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
-    "oembedTitle": "ピノキオピー - すろぉもぉしょん feat. 初音ミク / SLoWMoTIoN",
-    "found": "search"
-  },
-  {
-    "id": "A3oQOEUeQk4",
-    "title": "化物宇宙",
-    "producer": "ピノキオピー",
-    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
-    "oembedTitle": "ピノキオピー - 化物宇宙 feat. 初音ミク / Monster Universe",
-    "found": "search"
-  },
-  {
-    "id": "b_cuMcDWwsI",
-    "title": "裏表ラバーズ",
-    "producer": "wowaka",
-    "channel": "ヒトリエ / wowaka",
-    "oembedTitle": "wowaka 『裏表ラバーズ』feat. 初音ミク / wowaka - Ura-Omote Lovers (Official Video) ft. Hatsune Miku",
-    "found": "search"
-  },
-  {
-    "id": "ZB75e7vzX0I",
-    "title": "ワールズエンド・ダンスホール",
-    "producer": "wowaka",
-    "channel": "ヒトリエ / wowaka",
-    "oembedTitle": "wowaka 『ワールズエンド・ダンスホール』feat. 初音ミク＆巡音ルカ",
-    "found": "search"
-  },
-  {
-    "id": "uMlv9VWAxko",
-    "title": "アンハッピーリフレイン",
-    "producer": "wowaka",
-    "channel": "ヒトリエ / wowaka",
-    "oembedTitle": "wowaka 『アンハッピーリフレイン』feat. 初音ミク / wowaka - Unhappy Refrain (Official Video) ft. Hatsune Miku",
-    "found": "search"
-  },
-  {
-    "id": "e5JjR7XVtEo",
-    "title": "ずれていく",
-    "producer": "wowaka",
-    "channel": "ヒトリエ / wowaka",
-    "oembedTitle": "wowaka 『ずれていく』feat. 初音ミク / wowaka - Zureteiku (Official Video) ft. Hatsune Miku",
-    "found": "search"
-  },
-  {
-    "id": "6nrK6iTVkz4",
-    "title": "積み木の人形",
-    "producer": "wowaka",
-    "channel": "ヒトリエ / wowaka",
-    "oembedTitle": "wowaka 『積み木の人形』feat. 初音ミク / wowaka - Tsumiki no Ningyou (Official Video) ft. Hatsune Miku",
-    "found": "search"
-  },
-  {
-    "id": "DXcY0HUURKw",
-    "title": "ラインアート",
-    "producer": "wowaka",
-    "channel": "ヒトリエ / wowaka",
-    "oembedTitle": "wowaka 『ラインアート』feat. 初音ミク / wowaka - Lineart (Official Video) ft. Hatsune Miku",
-    "found": "search"
-  },
-  {
-    "id": "OmHD11TOD08",
-    "title": "瓦礫の塔",
-    "producer": "kemu",
-    "channel": "kemu",
-    "oembedTitle": "瓦礫の塔 - kemu feat. GUMI",
-    "found": "search"
-  },
-  {
-    "id": "2qla5phsDEQ",
-    "title": "だんだん高くなる",
-    "producer": "40mP",
-    "channel": "40meterP",
-    "oembedTitle": "【初音ミク】 だんだん高くなる Getting Higher and Higer【オリジナルMV】",
-    "found": "search"
-  },
-  {
-    "id": "8uV_czuhdjc",
-    "title": "悪役にキスシーンを",
-    "producer": "40mP",
-    "channel": "40meterP",
-    "oembedTitle": "【初音ミク】 悪役にキスシーンを 【オリジナルMV】_Kiss the Villain",
-    "found": "search"
-  },
-  {
-    "id": "3o1PMk6gYLY",
-    "title": "夕暮れワンルーム",
-    "producer": "40mP",
-    "channel": "40meterP",
-    "oembedTitle": "【初音ミク】 夕暮れワンルーム 【オリジナルMV】",
-    "found": "search"
-  },
-  {
-    "id": "zsTrukFHHYc",
-    "title": "雨とアスファルト",
-    "producer": "40mP",
-    "channel": "40meterP",
-    "oembedTitle": "【初音ミク(40㍍)】 雨とアスファルト 【オリジナルPV】",
-    "found": "search"
-  },
-  {
-    "id": "4DbM_WD0kl8",
-    "title": "ハイスペックニート",
-    "producer": "40mP",
-    "channel": "40meterP",
-    "oembedTitle": "【初音ミク】 ハイスペックニート 【オリジナルMV】_High Spec Neet",
-    "found": "search"
-  },
-  {
-    "id": "OFCc0_dlExc",
-    "title": "雨音ノイズ",
-    "producer": "40mP",
-    "channel": "40meterP",
-    "oembedTitle": "【初音ミク】 雨音ノイズ  The Noise of rain【オリジナルMV】",
-    "found": "search"
-  },
-  {
-    "id": "LNX0GsjBP2w",
-    "title": "惑星ループ",
-    "producer": "ナユタン星人",
-    "channel": "ナユタン星人Official / NayutalieN",
-    "oembedTitle": "ナユタン星人 - 惑星ループ (ft.初音ミク) OFFICIAL MUSIC VIDEO",
-    "found": "search"
-  },
-  {
-    "id": "2t1NMRse6aI",
-    "title": "エイリアンエイリアン",
-    "producer": "ナユタン星人",
-    "channel": "ナユタン星人Official / NayutalieN",
-    "oembedTitle": "ナユタン星人 - エイリアンエイリアン (ft.初音ミク) OFFICIAL MUSIC VIDEO",
-    "found": "search"
-  },
-  {
-    "id": "g7dvpD_zlIM",
-    "title": "ダンスロボットダンス",
-    "producer": "ナユタン星人",
-    "channel": "ナユタン星人Official / NayutalieN",
-    "oembedTitle": "ナユタン星人 - ダンスロボットダンス (ft.初音ミク) OFFICIAL MUSIC VIDEO",
-    "found": "search"
-  },
-  {
-    "id": "fd8uXlrr5is",
-    "title": "金星のダンス",
-    "producer": "ナユタン星人",
-    "channel": "ナユタン星人Official / NayutalieN",
-    "oembedTitle": "ナユタン星人 - 金星のダンス (ft.初音ミク) OFFICIAL MUSIC VIDEO",
-    "found": "search"
-  },
-  {
-    "id": "wCj04kwAFX8",
-    "title": "彗星ハネムーン",
-    "producer": "ナユタン星人",
-    "channel": "ナユタン星人Official / NayutalieN",
-    "oembedTitle": "彗星ハネムーン - ナユタン星人 ft.初音ミク OFFICIAL MUSIC VIDEO",
-    "found": "search"
-  },
-  {
-    "id": "ou-ZYF0WO20",
-    "title": "パーフェクト生命",
-    "producer": "ナユタン星人",
-    "channel": "ナユタン星人Official / NayutalieN",
-    "oembedTitle": "ナユタン星人 - パーフェクト生命 (ft.初音ミク) OFFICIAL MUSIC VIDEO",
-    "found": "search"
-  },
-  {
-    "id": "nXNeufhq_nw",
-    "title": "ニューダーリン",
-    "producer": "MARETU",
-    "channel": "MARETU",
-    "oembedTitle": "【初音ミク】　ニューダーリン　【オリジナル】",
-    "found": "search"
-  },
-  {
-    "id": "Yt5-aNnDvBE",
-    "title": "エンゼル92",
-    "producer": "MARETU",
-    "channel": "MARETU",
-    "oembedTitle": "【初音ミク】　エンゼル92　【オリジナル】",
-    "found": "search"
-  },
-  {
-    "id": "f0Y8Mo7nhC8",
-    "title": "スヂ",
-    "producer": "MARETU",
-    "channel": "MARETU",
-    "oembedTitle": "【初音ミク】　スヂ　【オリジナル】",
-    "found": "search"
-  },
-  {
-    "id": "siyb_Xo-p54",
-    "title": "アイムハイ",
-    "producer": "MARETU",
-    "channel": "MARETU",
-    "oembedTitle": "【初音ミク】　アイムハイ　【オリジナル】",
-    "found": "search"
-  },
-  {
-    "id": "j-cQ97A0OPM",
-    "title": "始発とカフカ",
-    "producer": "n-buna",
-    "channel": "ヨルシカ / n-buna Official",
-    "oembedTitle": "【初音ミク】 始発とカフカ 【オリジナル曲】",
-    "found": "search"
-  },
-  {
-    "id": "MecJkEnEG9w",
-    "title": "ご主人様、ロックのお時間にございます",
-    "producer": "Neru",
-    "channel": "Neru OFFICIAL",
-    "oembedTitle": "ご主人様、ロックのお時間にございます / Neru feat. 鏡音リン、鏡音レン",
-    "found": "search"
-  },
-  {
-    "id": "z8IpY_XeusQ",
-    "title": "花降らし",
-    "producer": "n-buna",
-    "channel": "ヨルシカ / n-buna Official",
-    "oembedTitle": "花降らし / 初音ミクオリジナル",
-    "found": "search"
-  },
-  {
-    "id": "L13gCEZJVRU",
-    "title": "Henceforth",
-    "producer": "Orangestar",
-    "channel": "Orangestar",
-    "oembedTitle": "Orangestar - Henceforth (feat. IA) Official Video",
-    "found": "search"
-  },
-  {
-    "id": "emrt46SRyYs",
-    "title": "DAYBREAK FRONTLINE",
-    "producer": "Orangestar",
-    "channel": "Orangestar",
-    "oembedTitle": "Orangestar - DAYBREAK FRONTLINE (feat. IA) Official Video",
-    "found": "search"
-  },
-  {
-    "id": "rc8vrHd0T_4",
-    "title": "濫觴生命",
-    "producer": "Orangestar",
-    "channel": "Orangestar",
-    "oembedTitle": "Orangestar - 濫觴生命 (feat. IA) Official Video",
-    "found": "search"
-  },
-  {
-    "id": "jQmYZWjLwzw",
-    "title": "Alice in 冷凍庫",
-    "producer": "Orangestar",
-    "channel": "Orangestar",
-    "oembedTitle": "Orangestar - Alice in 冷凍庫 (feat. IA) Official Video",
-    "found": "search"
-  },
-  {
-    "id": "S6_zybtKN5k",
-    "title": "夏色アンサー",
-    "producer": "Orangestar",
-    "channel": "Orangestar",
-    "oembedTitle": "Orangestar - 夏色アンサー (feat. IA) Official Video",
-    "found": "search"
-  },
-  {
-    "id": "t4olLwsyWSg",
-    "title": "文化になっていく",
-    "producer": "カンザキイオリ",
-    "channel": "カンザキイオリ",
-    "oembedTitle": "文化になっていく/初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "DMEmRL5YGTM",
-    "title": "スーツ",
-    "producer": "カンザキイオリ",
-    "channel": "カンザキイオリ",
-    "oembedTitle": "スーツ/重音テトSV&初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "7LHkz1gs5kI",
-    "title": "自由に捕らわれる。",
-    "producer": "カンザキイオリ",
-    "channel": "カンザキイオリ",
-    "oembedTitle": "自由に捕らわれる。/初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "pfT4CQfQFsk",
-    "title": "アンチサイノウ",
-    "producer": "syudou",
-    "channel": "syudou",
-    "oembedTitle": "【初音ミク】アンチサイノウ【syudou】",
-    "found": "search"
-  },
-  {
-    "id": "0tvR79q69Jc",
-    "title": "やっちゃったわね",
-    "producer": "syudou",
-    "channel": "syudou",
-    "oembedTitle": "【初音ミク】やっちゃったわね【syudou】",
-    "found": "search"
-  },
-  {
-    "id": "GTgMgxtl0Eg",
-    "title": "邪魔",
-    "producer": "syudou",
-    "channel": "syudou",
-    "oembedTitle": "【初音ミク】邪魔【syudou】",
-    "found": "search"
-  },
-  {
-    "id": "B2llCEKbxwA",
-    "title": "ジャックポットサッドガール",
-    "producer": "syudou",
-    "channel": "syudou",
-    "oembedTitle": "【初音ミク】ジャックポットサッドガール【syudou】",
-    "found": "search"
-  },
-  {
-    "id": "_FhgjDhBAWI",
-    "title": "孤独毒毒",
-    "producer": "syudou",
-    "channel": "syudou",
-    "oembedTitle": "【初音ミク】孤独毒毒【syudou】",
-    "found": "search"
-  },
-  {
-    "id": "QiR07U_xpYo",
-    "title": "キャラバン",
-    "producer": "syudou",
-    "channel": "syudou",
-    "oembedTitle": "【初音ミク】キャラバン【syudou】",
-    "found": "search"
-  },
-  {
-    "id": "FXnzOGTEcuc",
-    "title": "コールボーイ",
-    "producer": "syudou",
-    "channel": "syudou",
-    "oembedTitle": "【初音ミク】コールボーイ【syudou】",
-    "found": "search"
-  },
-  {
-    "id": "rpPqsJj2YwQ",
-    "title": "ドキドキ！",
-    "producer": "すりぃ",
-    "channel": "すりぃ",
-    "oembedTitle": "すりぃ - ドキドキ！feat. 初音ミク＆鏡音レン",
-    "found": "search"
-  },
-  {
-    "id": "UOcKAfS1x1o",
-    "title": "バニー",
-    "producer": "すりぃ",
-    "channel": "すりぃ",
-    "oembedTitle": "バニー / すりぃ feat.鏡音レン",
-    "found": "search"
-  },
-  {
-    "id": "6U-5xAh3cKg",
-    "title": "カメレオン",
-    "producer": "すりぃ",
-    "channel": "すりぃ",
-    "oembedTitle": "カメレオン / すりぃ feat.鏡音レン",
-    "found": "search"
-  },
-  {
-    "id": "cwLlHFMlBNQ",
-    "title": "限りなく灰色へ",
-    "producer": "すりぃ",
-    "channel": "すりぃ",
-    "oembedTitle": "限りなく灰色へ / すりぃ feat.鏡音レン",
-    "found": "search"
-  },
-  {
-    "id": "dby7Z3_N_3U",
-    "title": "フクロウさん",
-    "producer": "すりぃ",
-    "channel": "すりぃ",
-    "oembedTitle": "フクロウさん  / すりぃ feat.鏡音レン",
-    "found": "search"
-  },
-  {
-    "id": "Wr-2xcQkke4",
-    "title": "あだぽしゃ",
-    "producer": "いよわ",
-    "channel": "いよわ/ iyowa",
-    "oembedTitle": "あだぽしゃ / いよわ feat.初音ミク（Adipocere / Iyowa feat.Hatsune Miku）",
-    "found": "search"
-  },
-  {
-    "id": "aBZqxfnvaVA",
-    "title": "パジャミィ",
-    "producer": "いよわ",
-    "channel": "いよわ/ iyowa",
-    "oembedTitle": "パジャミィ / いよわ feat.初音ミク（Pajamy / Iyowa feat. Hatsune Miku）",
-    "found": "search"
-  },
-  {
-    "id": "IBDa5nHgQ74",
-    "title": "クリエイトがある",
-    "producer": "いよわ",
-    "channel": "いよわ/ iyowa",
-    "oembedTitle": "クリエイトがある / いよわ feat.初音ミク（Create-girl / iyowa feat. Hatsune Miku）",
-    "found": "search"
-  },
-  {
-    "id": "eUDtDGh_XeM",
-    "title": "最愛人生ランナー",
-    "producer": "かいりきベア",
-    "channel": "かいりきベア／Kairiki bear",
-    "oembedTitle": "【公式】 最愛人生ランナー／かいりきベア feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "ZaqryLW9ZV4",
-    "title": "ダウンタイマー",
-    "producer": "かいりきベア",
-    "channel": "かいりきベア／Kairiki bear",
-    "oembedTitle": "【公式】 ダウンタイマー／かいりきベア feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "FkO8ub83wss",
-    "title": "バグ",
-    "producer": "かいりきベア",
-    "channel": "かいりきベア／Kairiki bear",
-    "oembedTitle": "【公式】 バグ／かいりきベア feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "GiMaQnRk8kw",
-    "title": "ヤミカワトーキョー",
-    "producer": "かいりきベア",
-    "channel": "かいりきベア／Kairiki bear",
-    "oembedTitle": "【公式】 ヤミカワトーキョー／かいりきベア feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "mwnu2aP0Q8g",
-    "title": "マオ",
-    "producer": "かいりきベア",
-    "channel": "かいりきベア／Kairiki bear",
-    "oembedTitle": "【公式】 マオ／かいりきベア・まふまふ feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "zLmopbS97aY",
-    "title": "アルカリレットウセイ",
-    "producer": "かいりきベア",
-    "channel": "かいりきベア／Kairiki bear",
-    "oembedTitle": "【公式】 アルカリレットウセイ／かいりきベア feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "_l4FsnJt0k4",
-    "title": "イナイイナイ依存症",
-    "producer": "かいりきベア",
-    "channel": "かいりきベア／Kairiki bear",
-    "oembedTitle": "【公式】 イナイイナイ依存症／かいりきベア・MARETU feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "LFZK8GbCmQY",
-    "title": "オーパーツ",
-    "producer": "煮ル果実",
-    "channel": "煮ル果実 / NILFRUITS",
-    "oembedTitle": "∴煮ル果実「オーパーツ」with 初音ミク【Official】- OOPÁRTS",
-    "found": "search"
-  },
-  {
-    "id": "SAJCzFqHFEs",
-    "title": "Neira",
-    "producer": "煮ル果実",
-    "channel": "煮ル果実 / NILFRUITS",
-    "oembedTitle": "∴煮ル果実「Neira」with 初音ミク【Official】",
-    "found": "search"
-  },
-  {
-    "id": "MJa46AEGMb4",
-    "title": "ヘイヴン",
-    "producer": "煮ル果実",
-    "channel": "煮ル果実 / NILFRUITS",
-    "oembedTitle": "∴煮ル果実「ヘイヴン」with Flower【Official】 - HAVEN",
-    "found": "search"
-  },
-  {
-    "id": "jfJHFh7uyNA",
-    "title": "アンドリューがいったから",
-    "producer": "煮ル果実",
-    "channel": "煮ル果実 / NILFRUITS",
-    "oembedTitle": "∴煮ル果実「アンドリューがいったから」with 初音ミク【Official】- Because Andrew said",
-    "found": "search"
-  },
-  {
-    "id": "sSHkXxADtaE",
-    "title": "EYE",
-    "producer": "Kanaria",
-    "channel": "Kanaria",
-    "oembedTitle": "【GUMI】EYE【Kanaria】",
-    "found": "search"
-  },
-  {
-    "id": "Giy8DGNhXo0",
-    "title": "ファファファ現象",
-    "producer": "Chinozo",
-    "channel": "Chinozo",
-    "oembedTitle": "Chinozo 'ファファファ現象' feat.FloweR",
-    "found": "search"
-  },
-  {
-    "id": "dH4b59syDYs",
-    "title": "シェーマ",
-    "producer": "Chinozo",
-    "channel": "Chinozo",
-    "oembedTitle": "Chinozo  'シェーマ' feat. FloweR",
-    "found": "search"
-  },
-  {
-    "id": "g_COlOBAV7I",
-    "title": "アワーオース",
-    "producer": "Chinozo",
-    "channel": "Chinozo",
-    "oembedTitle": "Chinozo 'アワーオース' feat.FloweR,KafU",
-    "found": "search"
-  },
-  {
-    "id": "H_WXMJ6dUGY",
-    "title": "TAMAYA",
-    "producer": "Chinozo",
-    "channel": "Chinozo",
-    "oembedTitle": "Chinozo  'TAMAYA' feat.FloweR",
-    "found": "search"
-  },
-  {
-    "id": "dA3LyKztYI0",
-    "title": "ミザン",
-    "producer": "バルーン",
-    "channel": "須田景凪 バルーン",
-    "oembedTitle": "ミザン／flower, 歌愛ユキ",
-    "found": "search"
-  },
-  {
-    "id": "mKfwzOgorXs",
-    "title": "ノマド",
-    "producer": "バルーン",
-    "channel": "須田景凪 バルーン",
-    "oembedTitle": "ノマド／flower",
-    "found": "search"
-  },
-  {
-    "id": "UPUb8UyWf3k",
-    "title": "サラダボウル",
-    "producer": "ぬゆり",
-    "channel": "Lanndo / ぬゆり Official",
-    "oembedTitle": "ぬゆり - サラダボウル / Flower - Salad bowl",
-    "found": "search"
-  },
-  {
-    "id": "YDnZFwlZa1g",
-    "title": "命ばっかり",
-    "producer": "ぬゆり",
-    "channel": "Lanndo / ぬゆり Official",
-    "oembedTitle": "命ばっかり / Flower･結月ゆかり : It's Just Life / nulut,avogado6",
-    "found": "search"
-  },
-  {
-    "id": "wdUCRDvFv3Q",
-    "title": "ひみつの小学生",
-    "producer": "稲葉曇",
-    "channel": "稲葉曇",
-    "oembedTitle": "稲葉曇『ひみつの小学生』Vo. 歌愛ユキ",
-    "found": "search"
-  },
-  {
-    "id": "STBoCK69vVQ",
-    "title": "スポットレイト",
-    "producer": "稲葉曇",
-    "channel": "稲葉曇",
-    "oembedTitle": "稲葉曇『スポットレイト』Vo. 歌愛ユキ",
-    "found": "search"
-  },
-  {
-    "id": "b56xjtP6Qac",
-    "title": "リレイアウター",
-    "producer": "稲葉曇",
-    "channel": "稲葉曇",
-    "oembedTitle": "稲葉曇『リレイアウター』Vo. 歌愛ユキ",
-    "found": "search"
-  },
-  {
-    "id": "-5T-L0b43no",
-    "title": "ノンユース",
-    "producer": "稲葉曇",
-    "channel": "稲葉曇",
-    "oembedTitle": "稲葉曇『ノンユース』Vo. 歌愛ユキ & 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "9x7t1s4xMw4",
-    "title": "アイペース",
-    "producer": "稲葉曇",
-    "channel": "稲葉曇",
-    "oembedTitle": "稲葉曇『アイペース』Vo. 歌愛ユキ",
-    "found": "search"
-  },
-  {
-    "id": "sXc204xHj8g",
-    "title": "秘密音楽",
-    "producer": "稲葉曇",
-    "channel": "稲葉曇",
-    "oembedTitle": "稲葉曇『秘密音楽』Vo. 歌愛ユキ",
-    "found": "search"
-  },
-  {
-    "id": "1Esz9ONM9X8",
-    "title": "ラブカ？",
-    "producer": "柊キライ",
-    "channel": "柊キライ",
-    "oembedTitle": "ラブカ？ / 柊キライ feat.flower",
-    "found": "search"
-  },
-  {
-    "id": "hKIDiRJpHmw",
-    "title": "エウレカ",
-    "producer": "柊キライ",
-    "channel": "柊キライ",
-    "oembedTitle": "エウレカ / 柊キライ feat.flower",
-    "found": "search"
-  },
-  {
-    "id": "zOmCdi_P954",
-    "title": "ギャラリア",
-    "producer": "柊キライ",
-    "channel": "柊キライ",
-    "oembedTitle": "ギャラリア / 柊キライ feat.flower",
-    "found": "search"
-  },
-  {
-    "id": "pcguAehlybA",
-    "title": "ヴィータ",
-    "producer": "柊キライ",
-    "channel": "柊キライ",
-    "oembedTitle": "ヴィータ / 柊キライ feat.flower",
-    "found": "search"
-  },
-  {
-    "id": "UwDAJGELocI",
-    "title": "アガペーハッピー",
-    "producer": "柊キライ",
-    "channel": "柊キライ",
-    "oembedTitle": "アガペーハッピー / 柊キライ feat.flower",
-    "found": "search"
-  },
-  {
-    "id": "manhCKjYZ1g",
-    "title": "ミテ・ミテ",
-    "producer": "柊キライ",
-    "channel": "柊キライ",
-    "oembedTitle": "ミテ・ミテ / 柊キライ feat.flower",
-    "found": "search"
-  },
-  {
-    "id": "hunqo6DgjD8",
-    "title": "メビウス",
-    "producer": "柊キライ",
-    "channel": "柊キライ",
-    "oembedTitle": "メビウス / 柊キライ feat.flower",
-    "found": "search"
-  },
-  {
-    "id": "6eDhCz2vzVc",
-    "title": "まにまに",
-    "producer": "r-906",
-    "channel": "r-906",
-    "oembedTitle": "r-906 - まにまに 2025 Edit (feat. 初音ミク)",
-    "found": "search"
-  },
-  {
-    "id": "pUH9vCsvq08",
-    "title": "春嵐",
-    "producer": "john",
-    "channel": "john / TOOBOE",
-    "oembedTitle": "春嵐 / 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "ejG2_B95DzY",
-    "title": "オールセーブチャレンジ",
-    "producer": "香椎モイミ",
-    "channel": "香椎モイミ",
-    "oembedTitle": "オールセーブチャレンジ / 香椎モイミ feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "IjrGuhL1_18",
-    "title": "エリンジウム",
-    "producer": "香椎モイミ",
-    "channel": "香椎モイミ",
-    "oembedTitle": "エリンジウム / 香椎モイミ feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "kqmefn-0lnc",
-    "title": "あくむのひかり",
-    "producer": "香椎モイミ",
-    "channel": "香椎モイミ",
-    "oembedTitle": "あくむのひかり / 香椎モイミ feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "TSR7q2cIMwU",
-    "title": "Immorality",
-    "producer": "香椎モイミ",
-    "channel": "香椎モイミ",
-    "oembedTitle": "Immorality / 香椎モイミ feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "lBs5_3DoOkY",
-    "title": "Makeup",
-    "producer": "香椎モイミ",
-    "channel": "香椎モイミ",
-    "oembedTitle": "Makeup / 香椎モイミ feat. 初音ミク＆巡音ルカ",
-    "found": "search"
-  },
-  {
-    "id": "x320pFJEy8g",
-    "title": "モラトリアムの悪態",
-    "producer": "香椎モイミ",
-    "channel": "香椎モイミ",
-    "oembedTitle": "モラトリアムの悪態 / 香椎モイミ feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "r-Hrngs7Skw",
-    "title": "潜水花",
-    "producer": "ねじ式",
-    "channel": "Ｐねじ式",
-    "oembedTitle": "潜水花 / ねじ式 feat. 初音ミク #VocaDuo2024vv #真夏のうに丼",
-    "found": "search"
-  },
-  {
-    "id": "hPoIEgy6yJ0",
-    "title": "マスターキー",
-    "producer": "ねじ式",
-    "channel": "Ｐねじ式",
-    "oembedTitle": "マスターキー/ ねじ式 feat.初音ミク/ MasterKey / Nejishiki feat.Hatsune Miku",
-    "found": "search"
-  },
-  {
-    "id": "LPQ7ufeBK2M",
-    "title": "アカイト",
-    "producer": "みきとP",
-    "channel": "みきとP mikitoP OFFICIAL",
-    "oembedTitle": "みきとP『 アカイト 』MV",
-    "found": "search"
-  },
-  {
-    "id": "7BH8DFyg-Og",
-    "title": "僕は初音ミクとキスをした",
-    "producer": "みきとP",
-    "channel": "みきとP mikitoP OFFICIAL",
-    "oembedTitle": "みきとP 『 僕は初音ミクとキスをした 』 MV",
-    "found": "search"
-  },
-  {
-    "id": "xZRXVJbR8pg",
-    "title": "Sister",
-    "producer": "みきとP",
-    "channel": "みきとP mikitoP OFFICIAL",
-    "oembedTitle": "みきとP 『 Sister 』 MV",
-    "found": "search"
-  },
-  {
-    "id": "S-o3MbJmYJc",
-    "title": "刹那プラス",
-    "producer": "みきとP",
-    "channel": "みきとP mikitoP OFFICIAL",
-    "oembedTitle": "みきとP『 刹那プラス 』MV",
-    "found": "search"
-  },
-  {
-    "id": "VWVtIg5cdDU",
-    "title": "初音ミクの消失",
-    "producer": "cosMo@暴走P",
-    "channel": "cosMo@暴走P",
-    "oembedTitle": "初音ミクの消失(THE END OF HATSUNE MIKU) - cosMo＠暴走P",
-    "found": "search"
-  },
-  {
-    "id": "m_phuaZAsGk",
-    "title": "終点",
-    "producer": "cosMo@暴走P",
-    "channel": "cosMo@暴走P",
-    "oembedTitle": "終点 - cosMo＠暴走P feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "7xEkLsQXONQ",
-    "title": "歌に形はないけれど",
-    "producer": "doriko",
-    "channel": "doriko",
-    "oembedTitle": "歌に形はないけれど - doriko feat.初音ミク【official MV】",
-    "found": "search"
-  },
-  {
-    "id": "OQz8nEKzgZs",
-    "title": "カンタレラ",
-    "producer": "黒うさP",
-    "channel": "WhiteFlame official",
-    "oembedTitle": "「ＭＶ」　カンタレラ　WhiteFlame feat KAITO＆MIKU",
-    "found": "search"
-  },
-  {
-    "id": "xgO-uGH7tho",
-    "title": "暗殺プリンセス",
-    "producer": "Mitchie M",
-    "channel": "Mitchie M",
-    "oembedTitle": "初音ミクのスナイパー漫画MV『暗殺プリンセス』/Mitchie M",
-    "found": "search"
-  },
-  {
-    "id": "UGG7tUMg77A",
-    "title": "Carry Me Off",
-    "producer": "八王子P",
-    "channel": "八王子P",
-    "oembedTitle": "八王子P「Carry Me Off feat. 初音ミク」Music Video",
-    "found": "search"
-  },
-  {
-    "id": "o1iz4L-5zkQ",
-    "title": "気まぐれメルシィ",
-    "producer": "八王子P",
-    "channel": "八王子P",
-    "oembedTitle": "八王子P 「気まぐれメルシィ  feat. 初音ミク」(6/15発売Best AL「Eight」収録）",
-    "found": "search"
-  },
-  {
-    "id": "rQCPXcckCaQ",
-    "title": "デスクトップ・シンデレラ",
-    "producer": "八王子P",
-    "channel": "八王子P",
-    "oembedTitle": "八王子P「デスクトップ・シンデレラ feat. 初音ミク」Music Video",
-    "found": "search"
-  },
-  {
-    "id": "4jhjgoFv4D4",
-    "title": "HORIZON",
-    "producer": "八王子P",
-    "channel": "八王子P",
-    "oembedTitle": "八王子P「HORIZON feat. 初音ミク」Music Video",
-    "found": "search"
-  },
-  {
-    "id": "xSnuVnOZd1U",
-    "title": "Blue Star",
-    "producer": "八王子P",
-    "channel": "八王子P",
-    "oembedTitle": "八王子P 「Blue Star feat. 初音ミク」(6/15発売Best AL「Eight」収録）",
-    "found": "search"
-  },
-  {
-    "id": "2L5oiwBSvWI",
-    "title": "VIRTUAL COMPLEX",
-    "producer": "八王子P",
-    "channel": "八王子P",
-    "oembedTitle": "八王子P 「VIRTUAL COMPLEX feat. 初音ミク」",
-    "found": "search"
-  },
-  {
-    "id": "Z1VhvAIa3UA",
-    "title": "fake doll",
-    "producer": "八王子P",
-    "channel": "八王子P",
-    "oembedTitle": "八王子P「fake doll feat. 初音ミク」Music Video",
-    "found": "search"
-  },
-  {
-    "id": "AENjIA-j7yo",
-    "title": "Tomorrow",
-    "producer": "八王子P",
-    "channel": "八王子P",
-    "oembedTitle": "八王子P「Tomorrow feat. 初音ミク」",
-    "found": "search"
-  },
-  {
-    "id": "PqJNc9KVIZE",
-    "title": "Tell Your World",
-    "producer": "livetune",
-    "channel": "kz-livetune",
-    "oembedTitle": "livetune feat. 初音ミク 『Tell Your World』Music Video",
-    "found": "search"
-  },
-  {
-    "id": "41wQdL3T05I",
-    "title": "QUI",
-    "producer": "sasakure.UK",
-    "channel": "sasakure. UK",
-    "oembedTitle": "sasakure. UK  -  QUI  feat.初音ミク  MV",
-    "found": "search"
-  },
-  {
-    "id": "Bz69fDuM3OE",
-    "title": "キマイラ",
-    "producer": "sasakure.UK",
-    "channel": "sasakure. UK",
-    "oembedTitle": "sasakure.UK - キマイラ feat.初音ミク MV",
-    "found": "search"
-  },
-  {
-    "id": "79LwIdheZts",
-    "title": "エゴ",
-    "producer": "sasakure.UK",
-    "channel": "sasakure. UK",
-    "oembedTitle": "\"エゴ\"  feat.初音ミク / sasakure.‌UK",
-    "found": "search"
-  },
-  {
-    "id": "fl3tWO1v8RY",
-    "title": "モンダイナイトリッパー！",
-    "producer": "sasakure.UK",
-    "channel": "sasakure. UK",
-    "oembedTitle": "\"モンダイナイトリッパー！(code:MK ver)\" feat.初音ミク / sasakure.‌UK",
-    "found": "search"
-  },
-  {
-    "id": "76FXPXzEl7w",
-    "title": "ディカダンス",
-    "producer": "sasakure.UK",
-    "channel": "sasakure. UK",
-    "oembedTitle": "『ディカダンス』 feat.初音ミク / sasakure.‌UK",
-    "found": "search"
-  },
-  {
-    "id": "btYMfaIyVao",
-    "title": "マージナル",
-    "producer": "OSTER project",
-    "channel": "OSTER projectテスロ&ロゼット",
-    "oembedTitle": "【official mv】マージナル feat. 初音ミク - OSTER project",
-    "found": "search"
-  },
-  {
-    "id": "QHa0_A5_dFA",
-    "title": "フキゲンワルツ",
-    "producer": "OSTER project",
-    "channel": "OSTER projectテスロ&ロゼット",
-    "oembedTitle": "【official mv】 フキゲンワルツ feat. 初音ミク - OSTER project",
-    "found": "search"
-  },
-  {
-    "id": "2-zPY0vrpjQ",
-    "title": "天ノ弱",
-    "producer": "164",
-    "channel": "164",
-    "oembedTitle": "天ノ弱／164 feat.GUMI（公式)",
-    "found": "search"
-  },
-  {
-    "id": "gJqsFNNCIX0",
-    "title": "演劇",
-    "producer": "ナノウ",
-    "channel": "Nanou Official",
-    "oembedTitle": "演劇 / ナノウ feat. 初音ミク (Engeki / Nanou feat. Hatsune Miku)",
-    "found": "search"
-  },
-  {
-    "id": "3iUgKH8c7p4",
-    "title": "いますぐ輪廻",
-    "producer": "なきそ",
-    "channel": "なきそ",
-    "oembedTitle": "いますぐ輪廻 / 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "sja_sX0MXXg",
-    "title": "ガ",
-    "producer": "鬱P",
-    "channel": "鬱P / Utsu-P",
-    "oembedTitle": "Utsu-P - ガ / Ga  feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "n9xeDxXE4Jc",
-    "title": "フューエル",
-    "producer": "鬱P",
-    "channel": "鬱P / Utsu-P",
-    "oembedTitle": "Utsu-P - フューエル / FUEL feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "8sGfkLkQx9M",
-    "title": "ユニークパレード",
-    "producer": "鬱P",
-    "channel": "鬱P / Utsu-P",
-    "oembedTitle": "Utsu-P - ユニークパレード / Unique Parade  feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "L2hzsXOT0Nc",
-    "title": "オブソミート",
-    "producer": "サツキ",
-    "channel": "サツキ",
-    "oembedTitle": "オブソミート / 初音ミク・重音テトSV - Obsolete Meat",
-    "found": "search"
-  },
-  {
-    "id": "p4Gbtcup0gM",
-    "title": "サイマル的な、",
-    "producer": "吉田夜世",
-    "channel": "吉田夜世",
-    "oembedTitle": "サイマル的な、- 重音テトSV[吉田夜世]",
-    "found": "search"
-  },
-  {
-    "id": "Z3TMzWomOW0",
-    "title": "サヨナラ風の？",
-    "producer": "吉田夜世",
-    "channel": "吉田夜世",
-    "oembedTitle": "サヨナラ風の？ - 重音テトSV[吉田夜世]",
-    "found": "search"
-  },
-  {
-    "id": "2nk4KNjK9qQ",
-    "title": "重ねトマト缶",
-    "producer": "原口沙輔",
-    "channel": "原口沙輔",
-    "oembedTitle": "重ねトマト缶 - 重音テト",
-    "found": "search"
-  },
-  {
-    "id": "4ztXhkdlKHg",
-    "title": "ミニ偏",
-    "producer": "原口沙輔",
-    "channel": "原口沙輔",
-    "oembedTitle": "ミニ偏 - 重音テト",
-    "found": "search"
-  },
-  {
-    "id": "VkWhbmeeTXs",
-    "title": "外のヒト",
-    "producer": "原口沙輔",
-    "channel": "原口沙輔",
-    "oembedTitle": "外のヒト - 重音テト",
-    "found": "search"
-  },
-  {
-    "id": "owAteX-4kcw",
-    "title": "スーパー類",
-    "producer": "原口沙輔",
-    "channel": "原口沙輔",
-    "oembedTitle": "スーパー類 - 重音テト",
-    "found": "search"
-  },
-  {
-    "id": "_yvA2OTqDzA",
-    "title": "良い人",
-    "producer": "原口沙輔",
-    "channel": "原口沙輔",
-    "oembedTitle": "良い人 - 重音テト ver",
-    "found": "search"
-  },
-  {
-    "id": "o1B8L2l-4dM",
-    "title": "Heretic",
-    "producer": "jon-YAKITORY",
-    "channel": "jon -YAKITORY",
-    "oembedTitle": "Heretic / jon-YAKITORY feat. IA (Official Video)",
-    "found": "search"
-  },
-  {
-    "id": "e-i2_WHxUBg",
-    "title": "アンチシステム's",
-    "producer": "jon-YAKITORY",
-    "channel": "jon -YAKITORY",
-    "oembedTitle": "アンチシステム's / jon-YAKITORY + 初音ミク(Offcial Video) - AntiSystem's  / jon-YAKITORY + Hatsune Miku",
-    "found": "search"
-  },
-  {
-    "id": "YHbr4iWvdSc",
-    "title": "ヴィーナス",
-    "producer": "ナナホシ管弦楽団",
-    "channel": "ナナホシ管弦楽団/岩見陸official",
-    "oembedTitle": "ヴィーナス / 巡音ルカ - ナナホシ管弦楽団",
-    "found": "search"
-  },
-  {
-    "id": "r4VyLWjDaZ8",
-    "title": "藍時雨",
-    "producer": "Aqu3ra",
-    "channel": "Aqu3ra",
-    "oembedTitle": "藍時雨 / aqu3ra feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "Q7k_ZNjZS94",
-    "title": "透明なパレット",
-    "producer": "Aqu3ra",
-    "channel": "Aqu3ra",
-    "oembedTitle": "透明なパレット feat. 初音ミク / Aqu3ra",
-    "found": "search"
-  },
-  {
-    "id": "WXvm5XfkXrk",
-    "title": "アイスドロップ",
-    "producer": "Aqu3ra",
-    "channel": "Aqu3ra",
-    "oembedTitle": "アイスドロップ feat. 初音ミク / aqu3ra",
-    "found": "search"
-  },
-  {
-    "id": "oJlmclcLD74",
-    "title": "ゴーストダンス",
-    "producer": "Aqu3ra",
-    "channel": "Aqu3ra",
-    "oembedTitle": "ゴーストダンス / Aqu3ra feat.初音ミク / Ghost Dance",
-    "found": "search"
-  },
-  {
-    "id": "v2jLhjJ7E7s",
-    "title": "リトルハートダイアリー",
-    "producer": "Aqu3ra",
-    "channel": "Aqu3ra",
-    "oembedTitle": "リトルハートダイアリー / aqu3ra feat.初音ミク & flower",
-    "found": "search"
-  },
-  {
-    "id": "D6DVTLvOupE",
-    "title": "強風オールバック",
-    "producer": "ゆこぴ",
-    "channel": "Yukopi",
-    "oembedTitle": "Yukopi - 強風オールバック (feat.歌愛ユキ)",
-    "found": "search"
-  },
-  {
-    "id": "Td9YlfLfXzM",
-    "title": "愛してランデブー",
-    "producer": "MIMI",
-    "channel": "MIMI",
-    "oembedTitle": "『 愛してランデブー 』/ MIMI feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "OQvIBUvto5U",
-    "title": "ソラの議事録",
-    "producer": "MIMI",
-    "channel": "MIMI",
-    "oembedTitle": "『ソラの議事録』 / MIMI feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "N5YD6SEVwKs",
-    "title": "シャボン",
-    "producer": "MIMI",
-    "channel": "MIMI",
-    "oembedTitle": "『シャボン』/ feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "xgNeFTCzpgo",
-    "title": "フィオーレ",
-    "producer": "MIMI",
-    "channel": "MIMI",
-    "oembedTitle": "『フィオーレ 』/ feat. 初音ミク＆可不",
-    "found": "search"
-  },
-  {
-    "id": "dgkP8RQw-sQ",
-    "title": "茜の鼓動",
-    "producer": "MIMI",
-    "channel": "MIMI",
-    "oembedTitle": "『茜の鼓動 』/ feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "bNPzF89addE",
-    "title": "ぽい",
-    "producer": "雨良",
-    "channel": "雨良 Amala",
-    "oembedTitle": "ぽい / 雨良 feat.初音ミク+α ( Poi / Amala feat. Hatsune Miku+α )",
-    "found": "search"
-  },
-  {
-    "id": "7sygL13R0-c",
-    "title": "ガム",
-    "producer": "雨良",
-    "channel": "雨良 Amala",
-    "oembedTitle": "ガム / 雨良 ft.初音ミク (Gum / Amala ft.Miku)",
-    "found": "search"
-  },
-  {
-    "id": "44NOVAIBcnE",
-    "title": "ぐるぐる",
-    "producer": "雨良",
-    "channel": "雨良 Amala",
-    "oembedTitle": "ぐるぐる / 雨良 feat.初音ミク&カゼヒキ (Guruguru / Amala ft.Miku&Kazehiki)",
-    "found": "search"
-  },
-  {
-    "id": "4thcMKIMBYE",
-    "title": "アリフレーション",
-    "producer": "雨良",
-    "channel": "雨良 Amala",
-    "oembedTitle": "アリフレーション / 雨良 feat.初音ミク (ARIFRESHON / Amala ft.Hatsune Miku)",
-    "found": "search"
-  },
-  {
-    "id": "aDk9C41J5Cc",
-    "title": "ユニークエンド",
-    "producer": "雨良",
-    "channel": "雨良 Amala",
-    "oembedTitle": "ユニークエンド / 雨良 feat.初音ミク (UniqueEnd / Amala ft.Miku)",
-    "found": "search"
-  },
-  {
-    "id": "LaceJI6HjpI",
-    "title": "明日、僕が消える前に",
-    "producer": "雨良",
-    "channel": "雨良 Amala",
-    "oembedTitle": "明日、僕が消える前に / 雨良 feat.初音ミク (Tomorrow, before I disappear / Amala ft.Miku)",
-    "found": "search"
-  },
-  {
-    "id": "POy0RvJeaqM",
-    "title": "シャンティ",
-    "producer": "wotaku",
-    "channel": "wotaku",
-    "oembedTitle": "シャンティ(SHANTI) / wotaku feat. KAITO",
-    "found": "search"
-  },
-  {
-    "id": "LU02-Z8_zBs",
-    "title": "隠したボルケーノ",
-    "producer": "獅子志司",
-    "channel": "獅子志司",
-    "oembedTitle": "隠したボルケーノ / 初音ミク MV",
-    "found": "search"
-  },
-  {
-    "id": "G6azqC91xqE",
-    "title": "目に緋色",
-    "producer": "獅子志司",
-    "channel": "獅子志司",
-    "oembedTitle": "目に緋色 (Many Hero) - 初音ミク MV",
-    "found": "search"
-  },
-  {
-    "id": "eu3yoLa3dgs",
-    "title": "傀儡のうつつ",
-    "producer": "獅子志司",
-    "channel": "獅子志司",
-    "oembedTitle": "傀儡のうつつ / 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "E6GimcGTCvk",
-    "title": "半透明",
-    "producer": "獅子志司",
-    "channel": "獅子志司",
-    "oembedTitle": "半透明 / 初音ミク MV",
-    "found": "search"
-  },
-  {
-    "id": "cqj6B7crEOA",
-    "title": "Chaotic Love Revolution",
-    "producer": "ポリスピカデリー",
-    "channel": "ポリスピカデリー / Police Piccadilly",
-    "oembedTitle": "Chaotic Love Revolution - ポリスピカデリー feat. 初音ミク / Police Piccadilly",
-    "found": "search"
-  },
-  {
-    "id": "gz_hUjcj1ww",
-    "title": "セパレイト",
-    "producer": "ポリスピカデリー",
-    "channel": "ポリスピカデリー / Police Piccadilly",
-    "oembedTitle": "セパレイト - ポリスピカデリー feat. 初音ミク / Separate",
-    "found": "search"
-  },
-  {
-    "id": "VeKyARRrCkc",
-    "title": "ヨイヤミ",
-    "producer": "一二三",
-    "channel": "一二三",
-    "oembedTitle": "ヨイヤミ ／ 一二三 feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "XPxepjejVmk",
-    "title": "ちょこれいと",
-    "producer": "一二三",
-    "channel": "一二三",
-    "oembedTitle": "ちょこれいと ／ 一二三 feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "8Ouug7zCS2s",
-    "title": "十七才",
-    "producer": "一二三",
-    "channel": "一二三",
-    "oembedTitle": "十七才／一二三 feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "VXHu8PfkVVw",
-    "title": "礼儀作法",
-    "producer": "一二三",
-    "channel": "一二三",
-    "oembedTitle": "礼儀作法 ／ 一二三feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "wxjrvsBC9-M",
-    "title": "さよなら微炭酸がぁる",
-    "producer": "一二三",
-    "channel": "一二三",
-    "oembedTitle": "さよなら微炭酸がぁる／一二三 feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "1Les-FYXDzQ",
-    "title": "君中毒",
-    "producer": "一二三",
-    "channel": "一二三",
-    "oembedTitle": "君中毒／一二三 feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "XAg1jDDG49Y",
-    "title": "Ready Steady",
-    "producer": "Giga",
-    "channel": "Giga",
-    "oembedTitle": "Giga - 'Ready Steady' ft. 初音ミク・鏡音リン・鏡音レン【MV】",
-    "found": "search"
-  },
-  {
-    "id": "n77fjnp_BxM",
-    "title": "ストロボライト",
-    "producer": "椎名もた",
-    "channel": "U/M/A/A Inc.",
-    "oembedTitle": "椎名もた「ストロボライト」（Official MV）【初音ミク】",
-    "found": "search"
-  },
-  {
-    "id": "sYwcA2bT-M0",
-    "title": "それは、真昼の彗星",
-    "producer": "椎名もた",
-    "channel": "U/M/A/A Inc.",
-    "oembedTitle": "椎名もた「それは、真昼の彗星」 feat.初音ミク（Official MV）",
-    "found": "search"
-  },
-  {
-    "id": "eSI7RsjZy1E",
-    "title": "東京テディベア",
-    "producer": "Neru",
-    "channel": "Neru OFFICIAL",
-    "oembedTitle": "Neru - 東京テディベア(Tokyo Teddy Bear) feat. Kagamine Rin",
-    "found": "search"
-  },
-  {
-    "id": "dgS6HvEohsw",
-    "title": "エンヴィーベイビー",
-    "producer": "Kanaria",
-    "channel": "Kanaria",
-    "oembedTitle": "【GUMI】エンヴィーベイビー【Kanaria】",
-    "found": "search"
-  },
-  {
-    "id": "InZ7GOU-CQ8",
-    "title": "エンパープル",
-    "producer": "はるまきごはん",
-    "channel": "はるまきごはん / Harumaki Gohan Official",
-    "oembedTitle": "エンパープル / はるまきごはん feat.初音ミク アニメMV",
-    "found": "search"
-  },
-  {
-    "id": "Tq49NR_HzfY",
-    "title": "アスター",
-    "producer": "はるまきごはん",
-    "channel": "はるまきごはん / Harumaki Gohan Official",
-    "oembedTitle": "アスター  / はるまきごはん feat.初音ミク アニメMV - Aster",
-    "found": "search"
-  },
-  {
-    "id": "P6mpzUVVD2Q",
-    "title": "みかげ日記",
-    "producer": "はるまきごはん",
-    "channel": "はるまきごはん / Harumaki Gohan Official",
-    "oembedTitle": "みかげ日記 / はるまきごはん feat.初音ミク アニメMV",
-    "found": "search"
-  },
-  {
-    "id": "BEZ_oACkyKE",
-    "title": "スチールワンダー",
-    "producer": "はるまきごはん",
-    "channel": "はるまきごはん / Harumaki Gohan Official",
-    "oembedTitle": "スチールワンダー / はるまきごはん feat.初音ミク アニメMV - Steel Wonder",
-    "found": "search"
-  },
-  {
-    "id": "nAedpjeXI4s",
-    "title": "もしも僕が傘になれたら",
-    "producer": "傘村トータ",
-    "channel": "傘村トータのサブチャンネル",
-    "oembedTitle": "もしも僕が傘になれたら　/  feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "JDR5UY4HNXA",
-    "title": "オフトゥン",
-    "producer": "傘村トータ",
-    "channel": "傘村トータ",
-    "oembedTitle": "オフトゥン　/  feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "AsMGJaKyX-E",
-    "title": "大切な人たちへ",
-    "producer": "傘村トータ",
-    "channel": "傘村トータ",
-    "oembedTitle": "大切な人たちへ　/  feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "7jdtSik5qUQ",
-    "title": "泣かないあなたの守り方",
-    "producer": "傘村トータ",
-    "channel": "傘村トータ",
-    "oembedTitle": "泣かないあなたの守り方　/  feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "gZJUOfU_22g",
-    "title": "モノノケミステリヰ",
-    "producer": "てにをは",
-    "channel": "てにをは",
-    "oembedTitle": "【初音ミク】　モノノケミステリヰ　【てにをは】",
-    "found": "search"
-  },
-  {
-    "id": "VIjqWffacio",
-    "title": "Major",
-    "producer": "ど〜ぱみん",
-    "channel": "どーぱみん",
-    "oembedTitle": "Major / 重音テト",
-    "found": "search"
-  },
-  {
-    "id": "1FL7rXqpsec",
-    "title": "しゃにむに",
-    "producer": "ど〜ぱみん",
-    "channel": "どーぱみん",
-    "oembedTitle": "しゃにむに / 重音テト",
-    "found": "search"
-  },
-  {
-    "id": "8Cm-7oCq9HA",
-    "title": "PPPP",
-    "producer": "TAK",
-    "channel": "TAK / DORIDORI",
-    "oembedTitle": "[MV] TAK - ‘PPPP’ feat. 初音ミク、重音テト",
-    "found": "search"
-  },
-  {
-    "id": "0YHJoexs5TU",
-    "title": "ミラーミラー",
-    "producer": "TAK",
-    "channel": "TAK / DORIDORI",
-    "oembedTitle": "[MV] TAK - ‘ミラーミラー’ feat. 初音ミク、重音テト",
-    "found": "search"
-  },
-  {
-    "id": "5l8VZEyNRH8",
-    "title": "LEMON MELON COOKIE",
-    "producer": "TAK",
-    "channel": "TAK / DORIDORI",
-    "oembedTitle": "[MV] TAK - ‘LEMON MELON COOKIE’ feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "N2-HzUpMY7c",
-    "title": "JUVENILE",
-    "producer": "じん",
-    "channel": "じん OFFICIAL YOUTUBE CHANNEL",
-    "oembedTitle": "JUVENILE / 初音ミク feat. じん【Official MV】",
-    "found": "search"
-  },
-  {
-    "id": "zRar5r3TieE",
-    "title": "ミルククラウン・オン・ソーネチカ",
-    "producer": "ユジー",
-    "channel": "ユジー Yuzy OFFICIAL",
-    "oembedTitle": "【MV】ミルククラウン・オン・ソーネチカ/初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "sTZEvg55C34",
-    "title": "え？あぁ、そう。",
-    "producer": "蝶々P",
-    "channel": "蝶々P / 一之瀬ユウ",
-    "oembedTitle": "え？あぁ、そう。- 10th Anniversary Edition - / 蝶々P feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "FTEoVXw6RdM",
-    "title": "End of the World",
-    "producer": "蝶々P",
-    "channel": "蝶々P / 一之瀬ユウ",
-    "oembedTitle": "【初音ミク】 End of the World 【オリジナルPV】 /【papiyon feat. Hatsune Miku】 End of the World 【Original】",
-    "found": "search"
-  },
-  {
-    "id": "XjcfzyAtzug",
-    "title": "Black Board",
-    "producer": "蝶々P",
-    "channel": "蝶々P / 一之瀬ユウ",
-    "oembedTitle": "【初音ミク】 Black Board 【オリジナルPV】/papiyon feat. Hatune Miku】 Black Board 【Original】",
-    "found": "search"
-  },
-  {
-    "id": "KcaXPHFy4lg",
-    "title": "神様の言うとおり",
-    "producer": "蝶々P",
-    "channel": "蝶々P / 一之瀬ユウ",
-    "oembedTitle": "神様の言うとおり / 蝶々P×NARLOW feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "uj93VQCpQYE",
-    "title": "夏の透明",
-    "producer": "buzzG",
-    "channel": "buzzG",
-    "oembedTitle": "夏の透明 / buzzG feat.初音ミク (Invisible in Summer / buzzG feat.Hatsune miku",
-    "found": "search"
-  },
-  {
-    "id": "lhJlObsXsug",
-    "title": "Mercurian",
-    "producer": "buzzG",
-    "channel": "buzzG",
-    "oembedTitle": "Mercurian / buzzG feat.GUMI",
-    "found": "search"
-  },
-  {
-    "id": "iwmCnWjoIpU",
-    "title": "エンドロールには載らない君へ",
-    "producer": "buzzG",
-    "channel": "buzzG",
-    "oembedTitle": "エンドロールには載らない君へ / buzzG feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "9yLkCqAcu_k",
-    "title": "フェレス",
-    "producer": "栗山夕璃",
-    "channel": "栗山夕璃",
-    "oembedTitle": "フェレス（feat.初音ミク＆MEIKO）／ 栗山夕璃 with #GABULI - Pheles‗Hatsune Miku＆MEIKO",
-    "found": "search"
-  },
-  {
-    "id": "8D_7-jNaErg",
-    "title": "ひゅ〜どろどろ",
-    "producer": "栗山夕璃",
-    "channel": "栗山夕璃",
-    "oembedTitle": "ひゅ〜どろどろ feat 初音ミク＆MEIKO / 栗山夕璃",
-    "found": "search"
-  },
-  {
-    "id": "LVZX8Sj5eD0",
-    "title": "解毒不能だった",
-    "producer": "栗山夕璃",
-    "channel": "栗山夕璃",
-    "oembedTitle": "解毒不能だった / 栗山夕璃 feat. 重音テトSV＆初音ミク -Impossible to detoxify -",
-    "found": "search"
-  },
-  {
-    "id": "UoptEaMrnok",
-    "title": "Worlders",
-    "producer": "じん",
-    "channel": "じん OFFICIAL YOUTUBE CHANNEL",
-    "oembedTitle": "Worlders feat. 初音ミク / じん【Official MV】",
-    "found": "search"
-  },
-  {
-    "id": "UbOlbKI-bF0",
-    "title": "ヘンシン",
-    "producer": "じん",
-    "channel": "じん OFFICIAL YOUTUBE CHANNEL",
-    "oembedTitle": "ヘンシン / じん【Official MV】",
-    "found": "search"
-  },
-  {
-    "id": "1UAkQP8tytM",
-    "title": "桜ノ雨",
-    "producer": "halyosy",
-    "channel": "halyosy",
-    "oembedTitle": "halyosy - 桜ノ雨 feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "W77q-kK8iA8",
-    "title": "悪ノ娘",
-    "producer": "mothy",
-    "channel": "mothy akuno",
-    "oembedTitle": "【公式】 悪ノ娘  / 鏡音リン【中世物語風オリジナル】",
-    "found": "search"
-  },
-  {
-    "id": "vB8sxY_PJ_w",
-    "title": "酔いどれ知らず",
-    "producer": "Kanaria",
-    "channel": "Kanaria",
-    "oembedTitle": "【GUMI】酔いどれ知らず【Kanaria】",
-    "found": "search"
-  },
-  {
-    "id": "V2586UuR-4w",
-    "title": "ミュージック",
-    "producer": "Guiano",
-    "channel": "Guiano",
-    "oembedTitle": "Guiano - ミュージック (feat.初音ミク)",
-    "found": "search"
-  },
-  {
-    "id": "T1K831KdL1o",
-    "title": "光線歌",
-    "producer": "Guiano",
-    "channel": "Guiano",
-    "oembedTitle": "Guiano - 光線歌 (feat.重音テト)",
-    "found": "search"
-  },
-  {
-    "id": "I9VfWCyCagQ",
-    "title": "私は、私達は",
-    "producer": "Guiano",
-    "channel": "Guiano",
-    "oembedTitle": "Guiano - 私は、私達は (feat.可不)",
-    "found": "search"
-  },
-  {
-    "id": "USFfzg2fXyE",
-    "title": "ロウカラット",
-    "producer": "雄之助",
-    "channel": "雄之助/Yunosuke",
-    "oembedTitle": "ロウカラット / 初音ミク×可不×重音テトSV",
-    "found": "search"
-  },
-  {
-    "id": "ZF_d6LymgIQ",
-    "title": "ネハン",
-    "producer": "雄之助",
-    "channel": "雄之助/Yunosuke",
-    "oembedTitle": "ネハン / 重音テトSV",
-    "found": "search"
-  },
-  {
-    "id": "O0IKk2C4kzg",
-    "title": "君の脈で踊りたかった",
-    "producer": "ピコン",
-    "channel": "Picon / ピコン OFFICIAL CHANNEL",
-    "oembedTitle": "ピコン - 君の脈で踊りたかった ft. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "TzqBFURAZDA",
-    "title": "タタラ",
-    "producer": "ピコン",
-    "channel": "Picon / ピコン OFFICIAL CHANNEL",
-    "oembedTitle": "ピコン - タタラ ft. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "ajTbRe7mXHQ",
-    "title": "ヴェルティゴダンス",
-    "producer": "ピコン",
-    "channel": "Picon / ピコン OFFICIAL CHANNEL",
-    "oembedTitle": "ピコン - ヴェルティゴダンス ft. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "zkLJoFp2UAE",
-    "title": "愛Dee",
-    "producer": "Mitchie M",
-    "channel": "Mitchie M",
-    "oembedTitle": "初音ミクの歌に巡音ルカが英語でラップ！『愛Dee』PV - Mitchie M",
-    "found": "search"
-  },
-  {
-    "id": "bmkY2yc1K7Q",
-    "title": "テオ",
-    "producer": "Omoi",
-    "channel": "Omoi",
-    "oembedTitle": "テオ / 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "1st0XSY0VKQ",
-    "title": "リモコン",
-    "producer": "じーざすP",
-    "channel": "WONDERFUL★OPPORTUNITY!",
-    "oembedTitle": "【鏡音リンレン】リモコン【MV】/ Remote Control",
-    "found": "search"
-  },
-  {
-    "id": "AhIPLdltlbY",
-    "title": "KSGR地獄の刑",
-    "producer": "じーざすP",
-    "channel": "WONDERFUL★OPPORTUNITY!",
-    "oembedTitle": "【鏡音リンレン】KSGR地獄の刑【オリジナルMV/ワンオポ】/ KSGR Jigoku no kei - Kagamine Rin&Len",
-    "found": "search"
-  },
-  {
-    "id": "4bXrHtUbxJc",
-    "title": "インフルエンサー・イズ・デッド",
-    "producer": "じーざすP",
-    "channel": "WONDERFUL★OPPORTUNITY!",
-    "oembedTitle": "【鏡音リンレン】インフルエンサー・イズ・デッド【ワンオポ】/ INFLUENCER IS DEAD ft.Rin Len",
-    "found": "search"
-  },
-  {
-    "id": "SaJGucHdAuw",
-    "title": "SI・RI・TO・RI",
-    "producer": "じーざすP",
-    "channel": "WONDERFUL★OPPORTUNITY!",
-    "oembedTitle": "【鏡音リンレン】SI・RI・TO・RI【オリジナルMV】",
-    "found": "search"
-  },
-  {
-    "id": "d5Lo6fkCYZM",
-    "title": "ラピッドチューン",
-    "producer": "DIVELA",
-    "channel": "DIVELA / Official",
-    "oembedTitle": "ラピッドチューン ／ DIVELA feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "3_pFniucTiQ",
-    "title": "メルティレコード",
-    "producer": "DIVELA",
-    "channel": "DIVELA / Official",
-    "oembedTitle": "メルティレコード ／ DIVELA feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "Fb1_fpuYX1I",
-    "title": "そこに命はありますか。",
-    "producer": "DIVELA",
-    "channel": "DIVELA / Official",
-    "oembedTitle": "そこに命はありますか。 ／ DIVELA feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "E9p_1GK6xyU",
-    "title": "デイドリームファンタジア",
-    "producer": "DIVELA",
-    "channel": "DIVELA / Official",
-    "oembedTitle": "デイドリームファンタジア ／ DIVELA feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "flHZVieWtc8",
-    "title": "ブルーユニオン",
-    "producer": "DIVELA",
-    "channel": "DIVELA / Official",
-    "oembedTitle": "ブルーユニオン ／ DIVELA feat.初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "243vPl8HdVk",
-    "title": "Redial",
-    "producer": "livetune",
-    "channel": "kz-livetune",
-    "oembedTitle": "livetune feat. 初音ミク「Redial」Music Video",
-    "found": "search"
-  },
-  {
-    "id": "D5s8U3IDfwI",
-    "title": "ババロア",
-    "producer": "TAK",
-    "channel": "TAK / DORIDORI",
-    "oembedTitle": "[MV] TAK - ‘ババロア (Bavaroa)’ feat. 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "AWVvuh9L2cc",
-    "title": "キレキャリオン",
-    "producer": "ポリスピカデリー",
-    "channel": "ポリスピカデリー / Police Piccadilly",
-    "oembedTitle": "キレキャリオン - ポリスピカデリー feat. 初音ミク / Kire Carry On - Police Piccadilly feat. Hatsune Miku",
-    "found": "search"
-  },
-  {
-    "id": "csfPVDnVqiE",
-    "title": "ダイアグラム",
-    "producer": "あばらや",
-    "channel": "あばらや",
-    "oembedTitle": "ダイアグラム / 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "bC3W-V3HvWY",
-    "title": "ポップにヘブン",
-    "producer": "あばらや",
-    "channel": "あばらや",
-    "oembedTitle": "ポップにヘブン / 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "VKB8IziZO0E",
-    "title": "aimai",
-    "producer": "瀬名航",
-    "channel": "瀬名航/Wataru Sena",
-    "oembedTitle": "瀬名航 - aimai(2025ver) feat.初音ミク / Wataru Sena - aimai(2025ver) ft. Miku Hatsune",
-    "found": "search"
-  },
-  {
-    "id": "mSneyX182po",
-    "title": "知らん。",
-    "producer": "アオワイファイ",
-    "channel": "アオワイファイ / ao_WiFi",
-    "oembedTitle": "知らん。 / 初音ミク - アオワイファイ",
-    "found": "search"
-  },
-  {
-    "id": "_ds13m0ORJY",
-    "title": "ミュータント",
-    "producer": "アオワイファイ",
-    "channel": "アオワイファイ / ao_WiFi",
-    "oembedTitle": "ミュータント / 初音ミク - アオワイファイ",
-    "found": "search"
-  },
-  {
-    "id": "r1Pt7hpw0oY",
-    "title": "JokerBoy",
-    "producer": "アオワイファイ",
-    "channel": "アオワイファイ / ao_WiFi",
-    "oembedTitle": "JokerBoy / 初音ミク - アオワイファイ",
-    "found": "search"
-  },
-  {
-    "id": "hm5QZIfGQ74",
-    "title": "明晰夢",
-    "producer": "アオワイファイ",
-    "channel": "アオワイファイ / ao_WiFi",
-    "oembedTitle": "明晰夢 / 初音ミク - アオワイファイ",
-    "found": "search"
-  },
-  {
-    "id": "DbsjV8TxN-g",
-    "title": "フラワーベッド・フェノメノン",
-    "producer": "アオワイファイ",
-    "channel": "アオワイファイ / ao_WiFi",
-    "oembedTitle": "フラワーベッド・フェノメノン / 初音ミク",
-    "found": "search"
-  },
-  {
-    "id": "6nlIkGRLymA",
-    "title": "ハイロー人生論",
-    "producer": "アオワイファイ",
-    "channel": "アオワイファイ / ao_WiFi",
-    "oembedTitle": "ハイロー人生論 / 初音ミク - アオワイファイ",
-    "found": "search"
-  },
-  {
-    "id": "MFEaIgMkR_0",
-    "title": "初音ミクの激唱",
-    "producer": "cosMo@暴走P",
-    "channel": "cosMo@暴走P",
-    "oembedTitle": "初音ミクの激唱(2018Remake) - cosMo＠暴走P",
-    "found": "search"
-  }
+ {
+  "id": "t5U0rrj0dio",
+  "title": "ハローセカイ",
+  "producer": "DECO*27",
+  "channel": "DECO*27",
+  "oembedTitle": "DECO*27 - ハローセカイ feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "hDz5oUodoTY",
+  "title": "ジェスチャ",
+  "producer": "DECO*27",
+  "channel": "DECO*27",
+  "oembedTitle": "DECO*27 - ジェスチャ feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "c56TpxfO9q0",
+  "title": "テレパシ",
+  "producer": "DECO*27",
+  "channel": "DECO*27",
+  "oembedTitle": "DECO*27 - テレパシ feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "nUzjJ1mNRRQ",
+  "title": "毒林檎",
+  "producer": "DECO*27",
+  "channel": "DECO*27",
+  "oembedTitle": "DECO*27 - 毒林檎 feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "RgVLBtRLX9k",
+  "title": "ラブパラ",
+  "producer": "DECO*27",
+  "channel": "DECO*27",
+  "oembedTitle": "DECO*27 - ラブパラ feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "hEyvYm2YRXQ",
+  "title": "clock lock works",
+  "producer": "ハチ",
+  "channel": "Kenshi Yonezu  米津玄師",
+  "oembedTitle": "ハチ MV「clock lock works」HACHI",
+  "found": "search"
+ },
+ {
+  "id": "AKffZySqQts",
+  "title": "結ンデ開イテ羅刹ト骸",
+  "producer": "ハチ",
+  "channel": "Kenshi Yonezu  米津玄師",
+  "oembedTitle": "ハチ MV「結ンデ開イテ羅刹ト骸」HACHI / Musunde Hiraite Rasetsu to Mukuro",
+  "found": "search"
+ },
+ {
+  "id": "wjau2XZEH4A",
+  "title": "ワンダーランドと羊の歌",
+  "producer": "ハチ",
+  "channel": "Kenshi Yonezu  米津玄師",
+  "oembedTitle": "ハチ  MV「ワンダーランドと羊の歌」HACHI / Wonderland to Hitsujinouta",
+  "found": "search"
+ },
+ {
+  "id": "GlBWvRslL2c",
+  "title": "WORLD'S END UMBRELLA",
+  "producer": "ハチ",
+  "channel": "Kenshi Yonezu  米津玄師",
+  "oembedTitle": "ハチ MV「WORLD'S  END UMBRELLA」HACHI",
+  "found": "search"
+ },
+ {
+  "id": "EahYs-8tTjQ",
+  "title": "リンネ",
+  "producer": "ハチ",
+  "channel": "Kenshi Yonezu  米津玄師",
+  "oembedTitle": "ハチ MV「リンネ」HACHI / Rinne",
+  "found": "search"
+ },
+ {
+  "id": "8Z3TbMBfDM0",
+  "title": "ありふれたせかいせいふく",
+  "producer": "ピノキオピー",
+  "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
+  "oembedTitle": "ピノキオピー - ありふれたせかいせいふく feat. 初音ミク / Common World Domination",
+  "found": "search"
+ },
+ {
+  "id": "LYWP8HtgeLQ",
+  "title": "転生林檎",
+  "producer": "ピノキオピー",
+  "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
+  "oembedTitle": "ピノキオピー - 転生林檎 feat. 初音ミク / Reincarnation Apple",
+  "found": "search"
+ },
+ {
+  "id": "adE8jVLoLPo",
+  "title": "歌姫失格",
+  "producer": "ピノキオピー",
+  "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
+  "oembedTitle": "ピノキオピー - 歌姫失格 feat. 初音ミク / Rejected Diva",
+  "found": "search"
+ },
+ {
+  "id": "khnNHHGR8jw",
+  "title": "アポカリプスなう",
+  "producer": "ピノキオピー",
+  "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
+  "oembedTitle": "ピノキオピー - アポカリプスなう feat. 初音ミク / Apocalypse Now",
+  "found": "search"
+ },
+ {
+  "id": "ARt2fVT33Lw",
+  "title": "すろぉもぉしょん",
+  "producer": "ピノキオピー",
+  "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
+  "oembedTitle": "ピノキオピー - すろぉもぉしょん feat. 初音ミク / SLoWMoTIoN",
+  "found": "search"
+ },
+ {
+  "id": "A3oQOEUeQk4",
+  "title": "化物宇宙",
+  "producer": "ピノキオピー",
+  "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
+  "oembedTitle": "ピノキオピー - 化物宇宙 feat. 初音ミク / Monster Universe",
+  "found": "search"
+ },
+ {
+  "id": "b_cuMcDWwsI",
+  "title": "裏表ラバーズ",
+  "producer": "wowaka",
+  "channel": "ヒトリエ / wowaka",
+  "oembedTitle": "wowaka 『裏表ラバーズ』feat. 初音ミク / wowaka - Ura-Omote Lovers (Official Video) ft. Hatsune Miku",
+  "found": "search"
+ },
+ {
+  "id": "ZB75e7vzX0I",
+  "title": "ワールズエンド・ダンスホール",
+  "producer": "wowaka",
+  "channel": "ヒトリエ / wowaka",
+  "oembedTitle": "wowaka 『ワールズエンド・ダンスホール』feat. 初音ミク＆巡音ルカ",
+  "found": "search"
+ },
+ {
+  "id": "uMlv9VWAxko",
+  "title": "アンハッピーリフレイン",
+  "producer": "wowaka",
+  "channel": "ヒトリエ / wowaka",
+  "oembedTitle": "wowaka 『アンハッピーリフレイン』feat. 初音ミク / wowaka - Unhappy Refrain (Official Video) ft. Hatsune Miku",
+  "found": "search"
+ },
+ {
+  "id": "e5JjR7XVtEo",
+  "title": "ずれていく",
+  "producer": "wowaka",
+  "channel": "ヒトリエ / wowaka",
+  "oembedTitle": "wowaka 『ずれていく』feat. 初音ミク / wowaka - Zureteiku (Official Video) ft. Hatsune Miku",
+  "found": "search"
+ },
+ {
+  "id": "6nrK6iTVkz4",
+  "title": "積み木の人形",
+  "producer": "wowaka",
+  "channel": "ヒトリエ / wowaka",
+  "oembedTitle": "wowaka 『積み木の人形』feat. 初音ミク / wowaka - Tsumiki no Ningyou (Official Video) ft. Hatsune Miku",
+  "found": "search"
+ },
+ {
+  "id": "DXcY0HUURKw",
+  "title": "ラインアート",
+  "producer": "wowaka",
+  "channel": "ヒトリエ / wowaka",
+  "oembedTitle": "wowaka 『ラインアート』feat. 初音ミク / wowaka - Lineart (Official Video) ft. Hatsune Miku",
+  "found": "search"
+ },
+ {
+  "id": "OmHD11TOD08",
+  "title": "瓦礫の塔",
+  "producer": "kemu",
+  "channel": "kemu",
+  "oembedTitle": "瓦礫の塔 - kemu feat. GUMI",
+  "found": "search"
+ },
+ {
+  "id": "2qla5phsDEQ",
+  "title": "だんだん高くなる",
+  "producer": "40mP",
+  "channel": "40meterP",
+  "oembedTitle": "【初音ミク】 だんだん高くなる Getting Higher and Higer【オリジナルMV】",
+  "found": "search"
+ },
+ {
+  "id": "8uV_czuhdjc",
+  "title": "悪役にキスシーンを",
+  "producer": "40mP",
+  "channel": "40meterP",
+  "oembedTitle": "【初音ミク】 悪役にキスシーンを 【オリジナルMV】_Kiss the Villain",
+  "found": "search"
+ },
+ {
+  "id": "3o1PMk6gYLY",
+  "title": "夕暮れワンルーム",
+  "producer": "40mP",
+  "channel": "40meterP",
+  "oembedTitle": "【初音ミク】 夕暮れワンルーム 【オリジナルMV】",
+  "found": "search"
+ },
+ {
+  "id": "zsTrukFHHYc",
+  "title": "雨とアスファルト",
+  "producer": "40mP",
+  "channel": "40meterP",
+  "oembedTitle": "【初音ミク(40㍍)】 雨とアスファルト 【オリジナルPV】",
+  "found": "search"
+ },
+ {
+  "id": "4DbM_WD0kl8",
+  "title": "ハイスペックニート",
+  "producer": "40mP",
+  "channel": "40meterP",
+  "oembedTitle": "【初音ミク】 ハイスペックニート 【オリジナルMV】_High Spec Neet",
+  "found": "search"
+ },
+ {
+  "id": "OFCc0_dlExc",
+  "title": "雨音ノイズ",
+  "producer": "40mP",
+  "channel": "40meterP",
+  "oembedTitle": "【初音ミク】 雨音ノイズ  The Noise of rain【オリジナルMV】",
+  "found": "search"
+ },
+ {
+  "id": "LNX0GsjBP2w",
+  "title": "惑星ループ",
+  "producer": "ナユタン星人",
+  "channel": "ナユタン星人Official / NayutalieN",
+  "oembedTitle": "ナユタン星人 - 惑星ループ (ft.初音ミク) OFFICIAL MUSIC VIDEO",
+  "found": "search"
+ },
+ {
+  "id": "2t1NMRse6aI",
+  "title": "エイリアンエイリアン",
+  "producer": "ナユタン星人",
+  "channel": "ナユタン星人Official / NayutalieN",
+  "oembedTitle": "ナユタン星人 - エイリアンエイリアン (ft.初音ミク) OFFICIAL MUSIC VIDEO",
+  "found": "search"
+ },
+ {
+  "id": "g7dvpD_zlIM",
+  "title": "ダンスロボットダンス",
+  "producer": "ナユタン星人",
+  "channel": "ナユタン星人Official / NayutalieN",
+  "oembedTitle": "ナユタン星人 - ダンスロボットダンス (ft.初音ミク) OFFICIAL MUSIC VIDEO",
+  "found": "search"
+ },
+ {
+  "id": "fd8uXlrr5is",
+  "title": "金星のダンス",
+  "producer": "ナユタン星人",
+  "channel": "ナユタン星人Official / NayutalieN",
+  "oembedTitle": "ナユタン星人 - 金星のダンス (ft.初音ミク) OFFICIAL MUSIC VIDEO",
+  "found": "search"
+ },
+ {
+  "id": "wCj04kwAFX8",
+  "title": "彗星ハネムーン",
+  "producer": "ナユタン星人",
+  "channel": "ナユタン星人Official / NayutalieN",
+  "oembedTitle": "彗星ハネムーン - ナユタン星人 ft.初音ミク OFFICIAL MUSIC VIDEO",
+  "found": "search"
+ },
+ {
+  "id": "ou-ZYF0WO20",
+  "title": "パーフェクト生命",
+  "producer": "ナユタン星人",
+  "channel": "ナユタン星人Official / NayutalieN",
+  "oembedTitle": "ナユタン星人 - パーフェクト生命 (ft.初音ミク) OFFICIAL MUSIC VIDEO",
+  "found": "search"
+ },
+ {
+  "id": "nXNeufhq_nw",
+  "title": "ニューダーリン",
+  "producer": "MARETU",
+  "channel": "MARETU",
+  "oembedTitle": "【初音ミク】　ニューダーリン　【オリジナル】",
+  "found": "search"
+ },
+ {
+  "id": "Yt5-aNnDvBE",
+  "title": "エンゼル92",
+  "producer": "MARETU",
+  "channel": "MARETU",
+  "oembedTitle": "【初音ミク】　エンゼル92　【オリジナル】",
+  "found": "search"
+ },
+ {
+  "id": "f0Y8Mo7nhC8",
+  "title": "スヂ",
+  "producer": "MARETU",
+  "channel": "MARETU",
+  "oembedTitle": "【初音ミク】　スヂ　【オリジナル】",
+  "found": "search"
+ },
+ {
+  "id": "siyb_Xo-p54",
+  "title": "アイムハイ",
+  "producer": "MARETU",
+  "channel": "MARETU",
+  "oembedTitle": "【初音ミク】　アイムハイ　【オリジナル】",
+  "found": "search"
+ },
+ {
+  "id": "j-cQ97A0OPM",
+  "title": "始発とカフカ",
+  "producer": "n-buna",
+  "channel": "ヨルシカ / n-buna Official",
+  "oembedTitle": "【初音ミク】 始発とカフカ 【オリジナル曲】",
+  "found": "search"
+ },
+ {
+  "id": "MecJkEnEG9w",
+  "title": "ご主人様、ロックのお時間にございます",
+  "producer": "Neru",
+  "channel": "Neru OFFICIAL",
+  "oembedTitle": "ご主人様、ロックのお時間にございます / Neru feat. 鏡音リン、鏡音レン",
+  "found": "search"
+ },
+ {
+  "id": "z8IpY_XeusQ",
+  "title": "花降らし",
+  "producer": "n-buna",
+  "channel": "ヨルシカ / n-buna Official",
+  "oembedTitle": "花降らし / 初音ミクオリジナル",
+  "found": "search"
+ },
+ {
+  "id": "L13gCEZJVRU",
+  "title": "Henceforth",
+  "producer": "Orangestar",
+  "channel": "Orangestar",
+  "oembedTitle": "Orangestar - Henceforth (feat. IA) Official Video",
+  "found": "search"
+ },
+ {
+  "id": "emrt46SRyYs",
+  "title": "DAYBREAK FRONTLINE",
+  "producer": "Orangestar",
+  "channel": "Orangestar",
+  "oembedTitle": "Orangestar - DAYBREAK FRONTLINE (feat. IA) Official Video",
+  "found": "search"
+ },
+ {
+  "id": "rc8vrHd0T_4",
+  "title": "濫觴生命",
+  "producer": "Orangestar",
+  "channel": "Orangestar",
+  "oembedTitle": "Orangestar - 濫觴生命 (feat. IA) Official Video",
+  "found": "search"
+ },
+ {
+  "id": "jQmYZWjLwzw",
+  "title": "Alice in 冷凍庫",
+  "producer": "Orangestar",
+  "channel": "Orangestar",
+  "oembedTitle": "Orangestar - Alice in 冷凍庫 (feat. IA) Official Video",
+  "found": "search"
+ },
+ {
+  "id": "S6_zybtKN5k",
+  "title": "夏色アンサー",
+  "producer": "Orangestar",
+  "channel": "Orangestar",
+  "oembedTitle": "Orangestar - 夏色アンサー (feat. IA) Official Video",
+  "found": "search"
+ },
+ {
+  "id": "t4olLwsyWSg",
+  "title": "文化になっていく",
+  "producer": "カンザキイオリ",
+  "channel": "カンザキイオリ",
+  "oembedTitle": "文化になっていく/初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "DMEmRL5YGTM",
+  "title": "スーツ",
+  "producer": "カンザキイオリ",
+  "channel": "カンザキイオリ",
+  "oembedTitle": "スーツ/重音テトSV&初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "7LHkz1gs5kI",
+  "title": "自由に捕らわれる。",
+  "producer": "カンザキイオリ",
+  "channel": "カンザキイオリ",
+  "oembedTitle": "自由に捕らわれる。/初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "pfT4CQfQFsk",
+  "title": "アンチサイノウ",
+  "producer": "syudou",
+  "channel": "syudou",
+  "oembedTitle": "【初音ミク】アンチサイノウ【syudou】",
+  "found": "search"
+ },
+ {
+  "id": "0tvR79q69Jc",
+  "title": "やっちゃったわね",
+  "producer": "syudou",
+  "channel": "syudou",
+  "oembedTitle": "【初音ミク】やっちゃったわね【syudou】",
+  "found": "search"
+ },
+ {
+  "id": "GTgMgxtl0Eg",
+  "title": "邪魔",
+  "producer": "syudou",
+  "channel": "syudou",
+  "oembedTitle": "【初音ミク】邪魔【syudou】",
+  "found": "search"
+ },
+ {
+  "id": "B2llCEKbxwA",
+  "title": "ジャックポットサッドガール",
+  "producer": "syudou",
+  "channel": "syudou",
+  "oembedTitle": "【初音ミク】ジャックポットサッドガール【syudou】",
+  "found": "search"
+ },
+ {
+  "id": "_FhgjDhBAWI",
+  "title": "孤独毒毒",
+  "producer": "syudou",
+  "channel": "syudou",
+  "oembedTitle": "【初音ミク】孤独毒毒【syudou】",
+  "found": "search"
+ },
+ {
+  "id": "QiR07U_xpYo",
+  "title": "キャラバン",
+  "producer": "syudou",
+  "channel": "syudou",
+  "oembedTitle": "【初音ミク】キャラバン【syudou】",
+  "found": "search"
+ },
+ {
+  "id": "FXnzOGTEcuc",
+  "title": "コールボーイ",
+  "producer": "syudou",
+  "channel": "syudou",
+  "oembedTitle": "【初音ミク】コールボーイ【syudou】",
+  "found": "search"
+ },
+ {
+  "id": "rpPqsJj2YwQ",
+  "title": "ドキドキ！",
+  "producer": "すりぃ",
+  "channel": "すりぃ",
+  "oembedTitle": "すりぃ - ドキドキ！feat. 初音ミク＆鏡音レン",
+  "found": "search"
+ },
+ {
+  "id": "UOcKAfS1x1o",
+  "title": "バニー",
+  "producer": "すりぃ",
+  "channel": "すりぃ",
+  "oembedTitle": "バニー / すりぃ feat.鏡音レン",
+  "found": "search"
+ },
+ {
+  "id": "6U-5xAh3cKg",
+  "title": "カメレオン",
+  "producer": "すりぃ",
+  "channel": "すりぃ",
+  "oembedTitle": "カメレオン / すりぃ feat.鏡音レン",
+  "found": "search"
+ },
+ {
+  "id": "cwLlHFMlBNQ",
+  "title": "限りなく灰色へ",
+  "producer": "すりぃ",
+  "channel": "すりぃ",
+  "oembedTitle": "限りなく灰色へ / すりぃ feat.鏡音レン",
+  "found": "search"
+ },
+ {
+  "id": "dby7Z3_N_3U",
+  "title": "フクロウさん",
+  "producer": "すりぃ",
+  "channel": "すりぃ",
+  "oembedTitle": "フクロウさん  / すりぃ feat.鏡音レン",
+  "found": "search"
+ },
+ {
+  "id": "Wr-2xcQkke4",
+  "title": "あだぽしゃ",
+  "producer": "いよわ",
+  "channel": "いよわ/ iyowa",
+  "oembedTitle": "あだぽしゃ / いよわ feat.初音ミク（Adipocere / Iyowa feat.Hatsune Miku）",
+  "found": "search"
+ },
+ {
+  "id": "aBZqxfnvaVA",
+  "title": "パジャミィ",
+  "producer": "いよわ",
+  "channel": "いよわ/ iyowa",
+  "oembedTitle": "パジャミィ / いよわ feat.初音ミク（Pajamy / Iyowa feat. Hatsune Miku）",
+  "found": "search"
+ },
+ {
+  "id": "IBDa5nHgQ74",
+  "title": "クリエイトがある",
+  "producer": "いよわ",
+  "channel": "いよわ/ iyowa",
+  "oembedTitle": "クリエイトがある / いよわ feat.初音ミク（Create-girl / iyowa feat. Hatsune Miku）",
+  "found": "search"
+ },
+ {
+  "id": "eUDtDGh_XeM",
+  "title": "最愛人生ランナー",
+  "producer": "かいりきベア",
+  "channel": "かいりきベア／Kairiki bear",
+  "oembedTitle": "【公式】 最愛人生ランナー／かいりきベア feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "ZaqryLW9ZV4",
+  "title": "ダウンタイマー",
+  "producer": "かいりきベア",
+  "channel": "かいりきベア／Kairiki bear",
+  "oembedTitle": "【公式】 ダウンタイマー／かいりきベア feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "FkO8ub83wss",
+  "title": "バグ",
+  "producer": "かいりきベア",
+  "channel": "かいりきベア／Kairiki bear",
+  "oembedTitle": "【公式】 バグ／かいりきベア feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "GiMaQnRk8kw",
+  "title": "ヤミカワトーキョー",
+  "producer": "かいりきベア",
+  "channel": "かいりきベア／Kairiki bear",
+  "oembedTitle": "【公式】 ヤミカワトーキョー／かいりきベア feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "mwnu2aP0Q8g",
+  "title": "マオ",
+  "producer": "かいりきベア",
+  "channel": "かいりきベア／Kairiki bear",
+  "oembedTitle": "【公式】 マオ／かいりきベア・まふまふ feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "zLmopbS97aY",
+  "title": "アルカリレットウセイ",
+  "producer": "かいりきベア",
+  "channel": "かいりきベア／Kairiki bear",
+  "oembedTitle": "【公式】 アルカリレットウセイ／かいりきベア feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "_l4FsnJt0k4",
+  "title": "イナイイナイ依存症",
+  "producer": "かいりきベア",
+  "channel": "かいりきベア／Kairiki bear",
+  "oembedTitle": "【公式】 イナイイナイ依存症／かいりきベア・MARETU feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "LFZK8GbCmQY",
+  "title": "オーパーツ",
+  "producer": "煮ル果実",
+  "channel": "煮ル果実 / NILFRUITS",
+  "oembedTitle": "∴煮ル果実「オーパーツ」with 初音ミク【Official】- OOPÁRTS",
+  "found": "search"
+ },
+ {
+  "id": "SAJCzFqHFEs",
+  "title": "Neira",
+  "producer": "煮ル果実",
+  "channel": "煮ル果実 / NILFRUITS",
+  "oembedTitle": "∴煮ル果実「Neira」with 初音ミク【Official】",
+  "found": "search"
+ },
+ {
+  "id": "MJa46AEGMb4",
+  "title": "ヘイヴン",
+  "producer": "煮ル果実",
+  "channel": "煮ル果実 / NILFRUITS",
+  "oembedTitle": "∴煮ル果実「ヘイヴン」with Flower【Official】 - HAVEN",
+  "found": "search"
+ },
+ {
+  "id": "jfJHFh7uyNA",
+  "title": "アンドリューがいったから",
+  "producer": "煮ル果実",
+  "channel": "煮ル果実 / NILFRUITS",
+  "oembedTitle": "∴煮ル果実「アンドリューがいったから」with 初音ミク【Official】- Because Andrew said",
+  "found": "search"
+ },
+ {
+  "id": "sSHkXxADtaE",
+  "title": "EYE",
+  "producer": "Kanaria",
+  "channel": "Kanaria",
+  "oembedTitle": "【GUMI】EYE【Kanaria】",
+  "found": "search"
+ },
+ {
+  "id": "Giy8DGNhXo0",
+  "title": "ファファファ現象",
+  "producer": "Chinozo",
+  "channel": "Chinozo",
+  "oembedTitle": "Chinozo 'ファファファ現象' feat.FloweR",
+  "found": "search"
+ },
+ {
+  "id": "dH4b59syDYs",
+  "title": "シェーマ",
+  "producer": "Chinozo",
+  "channel": "Chinozo",
+  "oembedTitle": "Chinozo  'シェーマ' feat. FloweR",
+  "found": "search"
+ },
+ {
+  "id": "g_COlOBAV7I",
+  "title": "アワーオース",
+  "producer": "Chinozo",
+  "channel": "Chinozo",
+  "oembedTitle": "Chinozo 'アワーオース' feat.FloweR,KafU",
+  "found": "search"
+ },
+ {
+  "id": "H_WXMJ6dUGY",
+  "title": "TAMAYA",
+  "producer": "Chinozo",
+  "channel": "Chinozo",
+  "oembedTitle": "Chinozo  'TAMAYA' feat.FloweR",
+  "found": "search"
+ },
+ {
+  "id": "dA3LyKztYI0",
+  "title": "ミザン",
+  "producer": "バルーン",
+  "channel": "須田景凪 バルーン",
+  "oembedTitle": "ミザン／flower, 歌愛ユキ",
+  "found": "search"
+ },
+ {
+  "id": "mKfwzOgorXs",
+  "title": "ノマド",
+  "producer": "バルーン",
+  "channel": "須田景凪 バルーン",
+  "oembedTitle": "ノマド／flower",
+  "found": "search"
+ },
+ {
+  "id": "UPUb8UyWf3k",
+  "title": "サラダボウル",
+  "producer": "ぬゆり",
+  "channel": "Lanndo / ぬゆり Official",
+  "oembedTitle": "ぬゆり - サラダボウル / Flower - Salad bowl",
+  "found": "search"
+ },
+ {
+  "id": "YDnZFwlZa1g",
+  "title": "命ばっかり",
+  "producer": "ぬゆり",
+  "channel": "Lanndo / ぬゆり Official",
+  "oembedTitle": "命ばっかり / Flower･結月ゆかり : It's Just Life / nulut,avogado6",
+  "found": "search"
+ },
+ {
+  "id": "wdUCRDvFv3Q",
+  "title": "ひみつの小学生",
+  "producer": "稲葉曇",
+  "channel": "稲葉曇",
+  "oembedTitle": "稲葉曇『ひみつの小学生』Vo. 歌愛ユキ",
+  "found": "search"
+ },
+ {
+  "id": "STBoCK69vVQ",
+  "title": "スポットレイト",
+  "producer": "稲葉曇",
+  "channel": "稲葉曇",
+  "oembedTitle": "稲葉曇『スポットレイト』Vo. 歌愛ユキ",
+  "found": "search"
+ },
+ {
+  "id": "b56xjtP6Qac",
+  "title": "リレイアウター",
+  "producer": "稲葉曇",
+  "channel": "稲葉曇",
+  "oembedTitle": "稲葉曇『リレイアウター』Vo. 歌愛ユキ",
+  "found": "search"
+ },
+ {
+  "id": "-5T-L0b43no",
+  "title": "ノンユース",
+  "producer": "稲葉曇",
+  "channel": "稲葉曇",
+  "oembedTitle": "稲葉曇『ノンユース』Vo. 歌愛ユキ & 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "9x7t1s4xMw4",
+  "title": "アイペース",
+  "producer": "稲葉曇",
+  "channel": "稲葉曇",
+  "oembedTitle": "稲葉曇『アイペース』Vo. 歌愛ユキ",
+  "found": "search"
+ },
+ {
+  "id": "sXc204xHj8g",
+  "title": "秘密音楽",
+  "producer": "稲葉曇",
+  "channel": "稲葉曇",
+  "oembedTitle": "稲葉曇『秘密音楽』Vo. 歌愛ユキ",
+  "found": "search"
+ },
+ {
+  "id": "1Esz9ONM9X8",
+  "title": "ラブカ？",
+  "producer": "柊キライ",
+  "channel": "柊キライ",
+  "oembedTitle": "ラブカ？ / 柊キライ feat.flower",
+  "found": "search"
+ },
+ {
+  "id": "hKIDiRJpHmw",
+  "title": "エウレカ",
+  "producer": "柊キライ",
+  "channel": "柊キライ",
+  "oembedTitle": "エウレカ / 柊キライ feat.flower",
+  "found": "search"
+ },
+ {
+  "id": "zOmCdi_P954",
+  "title": "ギャラリア",
+  "producer": "柊キライ",
+  "channel": "柊キライ",
+  "oembedTitle": "ギャラリア / 柊キライ feat.flower",
+  "found": "search"
+ },
+ {
+  "id": "pcguAehlybA",
+  "title": "ヴィータ",
+  "producer": "柊キライ",
+  "channel": "柊キライ",
+  "oembedTitle": "ヴィータ / 柊キライ feat.flower",
+  "found": "search"
+ },
+ {
+  "id": "UwDAJGELocI",
+  "title": "アガペーハッピー",
+  "producer": "柊キライ",
+  "channel": "柊キライ",
+  "oembedTitle": "アガペーハッピー / 柊キライ feat.flower",
+  "found": "search"
+ },
+ {
+  "id": "manhCKjYZ1g",
+  "title": "ミテ・ミテ",
+  "producer": "柊キライ",
+  "channel": "柊キライ",
+  "oembedTitle": "ミテ・ミテ / 柊キライ feat.flower",
+  "found": "search"
+ },
+ {
+  "id": "hunqo6DgjD8",
+  "title": "メビウス",
+  "producer": "柊キライ",
+  "channel": "柊キライ",
+  "oembedTitle": "メビウス / 柊キライ feat.flower",
+  "found": "search"
+ },
+ {
+  "id": "6eDhCz2vzVc",
+  "title": "まにまに",
+  "producer": "r-906",
+  "channel": "r-906",
+  "oembedTitle": "r-906 - まにまに 2025 Edit (feat. 初音ミク)",
+  "found": "search"
+ },
+ {
+  "id": "pUH9vCsvq08",
+  "title": "春嵐",
+  "producer": "john",
+  "channel": "john / TOOBOE",
+  "oembedTitle": "春嵐 / 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "ejG2_B95DzY",
+  "title": "オールセーブチャレンジ",
+  "producer": "香椎モイミ",
+  "channel": "香椎モイミ",
+  "oembedTitle": "オールセーブチャレンジ / 香椎モイミ feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "IjrGuhL1_18",
+  "title": "エリンジウム",
+  "producer": "香椎モイミ",
+  "channel": "香椎モイミ",
+  "oembedTitle": "エリンジウム / 香椎モイミ feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "kqmefn-0lnc",
+  "title": "あくむのひかり",
+  "producer": "香椎モイミ",
+  "channel": "香椎モイミ",
+  "oembedTitle": "あくむのひかり / 香椎モイミ feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "TSR7q2cIMwU",
+  "title": "Immorality",
+  "producer": "香椎モイミ",
+  "channel": "香椎モイミ",
+  "oembedTitle": "Immorality / 香椎モイミ feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "lBs5_3DoOkY",
+  "title": "Makeup",
+  "producer": "香椎モイミ",
+  "channel": "香椎モイミ",
+  "oembedTitle": "Makeup / 香椎モイミ feat. 初音ミク＆巡音ルカ",
+  "found": "search"
+ },
+ {
+  "id": "x320pFJEy8g",
+  "title": "モラトリアムの悪態",
+  "producer": "香椎モイミ",
+  "channel": "香椎モイミ",
+  "oembedTitle": "モラトリアムの悪態 / 香椎モイミ feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "r-Hrngs7Skw",
+  "title": "潜水花",
+  "producer": "ねじ式",
+  "channel": "Ｐねじ式",
+  "oembedTitle": "潜水花 / ねじ式 feat. 初音ミク #VocaDuo2024vv #真夏のうに丼",
+  "found": "search"
+ },
+ {
+  "id": "hPoIEgy6yJ0",
+  "title": "マスターキー",
+  "producer": "ねじ式",
+  "channel": "Ｐねじ式",
+  "oembedTitle": "マスターキー/ ねじ式 feat.初音ミク/ MasterKey / Nejishiki feat.Hatsune Miku",
+  "found": "search"
+ },
+ {
+  "id": "LPQ7ufeBK2M",
+  "title": "アカイト",
+  "producer": "みきとP",
+  "channel": "みきとP mikitoP OFFICIAL",
+  "oembedTitle": "みきとP『 アカイト 』MV",
+  "found": "search"
+ },
+ {
+  "id": "7BH8DFyg-Og",
+  "title": "僕は初音ミクとキスをした",
+  "producer": "みきとP",
+  "channel": "みきとP mikitoP OFFICIAL",
+  "oembedTitle": "みきとP 『 僕は初音ミクとキスをした 』 MV",
+  "found": "search"
+ },
+ {
+  "id": "xZRXVJbR8pg",
+  "title": "Sister",
+  "producer": "みきとP",
+  "channel": "みきとP mikitoP OFFICIAL",
+  "oembedTitle": "みきとP 『 Sister 』 MV",
+  "found": "search"
+ },
+ {
+  "id": "S-o3MbJmYJc",
+  "title": "刹那プラス",
+  "producer": "みきとP",
+  "channel": "みきとP mikitoP OFFICIAL",
+  "oembedTitle": "みきとP『 刹那プラス 』MV",
+  "found": "search"
+ },
+ {
+  "id": "VWVtIg5cdDU",
+  "title": "初音ミクの消失",
+  "producer": "cosMo@暴走P",
+  "channel": "cosMo@暴走P",
+  "oembedTitle": "初音ミクの消失(THE END OF HATSUNE MIKU) - cosMo＠暴走P",
+  "found": "search"
+ },
+ {
+  "id": "m_phuaZAsGk",
+  "title": "終点",
+  "producer": "cosMo@暴走P",
+  "channel": "cosMo@暴走P",
+  "oembedTitle": "終点 - cosMo＠暴走P feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "7xEkLsQXONQ",
+  "title": "歌に形はないけれど",
+  "producer": "doriko",
+  "channel": "doriko",
+  "oembedTitle": "歌に形はないけれど - doriko feat.初音ミク【official MV】",
+  "found": "search"
+ },
+ {
+  "id": "OQz8nEKzgZs",
+  "title": "カンタレラ",
+  "producer": "黒うさP",
+  "channel": "WhiteFlame official",
+  "oembedTitle": "「ＭＶ」　カンタレラ　WhiteFlame feat KAITO＆MIKU",
+  "found": "search"
+ },
+ {
+  "id": "xgO-uGH7tho",
+  "title": "暗殺プリンセス",
+  "producer": "Mitchie M",
+  "channel": "Mitchie M",
+  "oembedTitle": "初音ミクのスナイパー漫画MV『暗殺プリンセス』/Mitchie M",
+  "found": "search"
+ },
+ {
+  "id": "UGG7tUMg77A",
+  "title": "Carry Me Off",
+  "producer": "八王子P",
+  "channel": "八王子P",
+  "oembedTitle": "八王子P「Carry Me Off feat. 初音ミク」Music Video",
+  "found": "search"
+ },
+ {
+  "id": "o1iz4L-5zkQ",
+  "title": "気まぐれメルシィ",
+  "producer": "八王子P",
+  "channel": "八王子P",
+  "oembedTitle": "八王子P 「気まぐれメルシィ  feat. 初音ミク」(6/15発売Best AL「Eight」収録）",
+  "found": "search"
+ },
+ {
+  "id": "rQCPXcckCaQ",
+  "title": "デスクトップ・シンデレラ",
+  "producer": "八王子P",
+  "channel": "八王子P",
+  "oembedTitle": "八王子P「デスクトップ・シンデレラ feat. 初音ミク」Music Video",
+  "found": "search"
+ },
+ {
+  "id": "4jhjgoFv4D4",
+  "title": "HORIZON",
+  "producer": "八王子P",
+  "channel": "八王子P",
+  "oembedTitle": "八王子P「HORIZON feat. 初音ミク」Music Video",
+  "found": "search"
+ },
+ {
+  "id": "xSnuVnOZd1U",
+  "title": "Blue Star",
+  "producer": "八王子P",
+  "channel": "八王子P",
+  "oembedTitle": "八王子P 「Blue Star feat. 初音ミク」(6/15発売Best AL「Eight」収録）",
+  "found": "search"
+ },
+ {
+  "id": "2L5oiwBSvWI",
+  "title": "VIRTUAL COMPLEX",
+  "producer": "八王子P",
+  "channel": "八王子P",
+  "oembedTitle": "八王子P 「VIRTUAL COMPLEX feat. 初音ミク」",
+  "found": "search"
+ },
+ {
+  "id": "Z1VhvAIa3UA",
+  "title": "fake doll",
+  "producer": "八王子P",
+  "channel": "八王子P",
+  "oembedTitle": "八王子P「fake doll feat. 初音ミク」Music Video",
+  "found": "search"
+ },
+ {
+  "id": "AENjIA-j7yo",
+  "title": "Tomorrow",
+  "producer": "八王子P",
+  "channel": "八王子P",
+  "oembedTitle": "八王子P「Tomorrow feat. 初音ミク」",
+  "found": "search"
+ },
+ {
+  "id": "PqJNc9KVIZE",
+  "title": "Tell Your World",
+  "producer": "livetune",
+  "channel": "kz-livetune",
+  "oembedTitle": "livetune feat. 初音ミク 『Tell Your World』Music Video",
+  "found": "search"
+ },
+ {
+  "id": "41wQdL3T05I",
+  "title": "QUI",
+  "producer": "sasakure.UK",
+  "channel": "sasakure. UK",
+  "oembedTitle": "sasakure. UK  -  QUI  feat.初音ミク  MV",
+  "found": "search"
+ },
+ {
+  "id": "Bz69fDuM3OE",
+  "title": "キマイラ",
+  "producer": "sasakure.UK",
+  "channel": "sasakure. UK",
+  "oembedTitle": "sasakure.UK - キマイラ feat.初音ミク MV",
+  "found": "search"
+ },
+ {
+  "id": "79LwIdheZts",
+  "title": "エゴ",
+  "producer": "sasakure.UK",
+  "channel": "sasakure. UK",
+  "oembedTitle": "\"エゴ\"  feat.初音ミク / sasakure.‌UK",
+  "found": "search"
+ },
+ {
+  "id": "fl3tWO1v8RY",
+  "title": "モンダイナイトリッパー！",
+  "producer": "sasakure.UK",
+  "channel": "sasakure. UK",
+  "oembedTitle": "\"モンダイナイトリッパー！(code:MK ver)\" feat.初音ミク / sasakure.‌UK",
+  "found": "search"
+ },
+ {
+  "id": "76FXPXzEl7w",
+  "title": "ディカダンス",
+  "producer": "sasakure.UK",
+  "channel": "sasakure. UK",
+  "oembedTitle": "『ディカダンス』 feat.初音ミク / sasakure.‌UK",
+  "found": "search"
+ },
+ {
+  "id": "btYMfaIyVao",
+  "title": "マージナル",
+  "producer": "OSTER project",
+  "channel": "OSTER projectテスロ&ロゼット",
+  "oembedTitle": "【official mv】マージナル feat. 初音ミク - OSTER project",
+  "found": "search"
+ },
+ {
+  "id": "QHa0_A5_dFA",
+  "title": "フキゲンワルツ",
+  "producer": "OSTER project",
+  "channel": "OSTER projectテスロ&ロゼット",
+  "oembedTitle": "【official mv】 フキゲンワルツ feat. 初音ミク - OSTER project",
+  "found": "search"
+ },
+ {
+  "id": "2-zPY0vrpjQ",
+  "title": "天ノ弱",
+  "producer": "164",
+  "channel": "164",
+  "oembedTitle": "天ノ弱／164 feat.GUMI（公式)",
+  "found": "search"
+ },
+ {
+  "id": "gJqsFNNCIX0",
+  "title": "演劇",
+  "producer": "ナノウ",
+  "channel": "Nanou Official",
+  "oembedTitle": "演劇 / ナノウ feat. 初音ミク (Engeki / Nanou feat. Hatsune Miku)",
+  "found": "search"
+ },
+ {
+  "id": "3iUgKH8c7p4",
+  "title": "いますぐ輪廻",
+  "producer": "なきそ",
+  "channel": "なきそ",
+  "oembedTitle": "いますぐ輪廻 / 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "sja_sX0MXXg",
+  "title": "ガ",
+  "producer": "鬱P",
+  "channel": "鬱P / Utsu-P",
+  "oembedTitle": "Utsu-P - ガ / Ga  feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "n9xeDxXE4Jc",
+  "title": "フューエル",
+  "producer": "鬱P",
+  "channel": "鬱P / Utsu-P",
+  "oembedTitle": "Utsu-P - フューエル / FUEL feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "8sGfkLkQx9M",
+  "title": "ユニークパレード",
+  "producer": "鬱P",
+  "channel": "鬱P / Utsu-P",
+  "oembedTitle": "Utsu-P - ユニークパレード / Unique Parade  feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "L2hzsXOT0Nc",
+  "title": "オブソミート",
+  "producer": "サツキ",
+  "channel": "サツキ",
+  "oembedTitle": "オブソミート / 初音ミク・重音テトSV - Obsolete Meat",
+  "found": "search"
+ },
+ {
+  "id": "p4Gbtcup0gM",
+  "title": "サイマル的な、",
+  "producer": "吉田夜世",
+  "channel": "吉田夜世",
+  "oembedTitle": "サイマル的な、- 重音テトSV[吉田夜世]",
+  "found": "search"
+ },
+ {
+  "id": "Z3TMzWomOW0",
+  "title": "サヨナラ風の？",
+  "producer": "吉田夜世",
+  "channel": "吉田夜世",
+  "oembedTitle": "サヨナラ風の？ - 重音テトSV[吉田夜世]",
+  "found": "search"
+ },
+ {
+  "id": "2nk4KNjK9qQ",
+  "title": "重ねトマト缶",
+  "producer": "原口沙輔",
+  "channel": "原口沙輔",
+  "oembedTitle": "重ねトマト缶 - 重音テト",
+  "found": "search"
+ },
+ {
+  "id": "4ztXhkdlKHg",
+  "title": "ミニ偏",
+  "producer": "原口沙輔",
+  "channel": "原口沙輔",
+  "oembedTitle": "ミニ偏 - 重音テト",
+  "found": "search"
+ },
+ {
+  "id": "VkWhbmeeTXs",
+  "title": "外のヒト",
+  "producer": "原口沙輔",
+  "channel": "原口沙輔",
+  "oembedTitle": "外のヒト - 重音テト",
+  "found": "search"
+ },
+ {
+  "id": "owAteX-4kcw",
+  "title": "スーパー類",
+  "producer": "原口沙輔",
+  "channel": "原口沙輔",
+  "oembedTitle": "スーパー類 - 重音テト",
+  "found": "search"
+ },
+ {
+  "id": "_yvA2OTqDzA",
+  "title": "良い人",
+  "producer": "原口沙輔",
+  "channel": "原口沙輔",
+  "oembedTitle": "良い人 - 重音テト ver",
+  "found": "search"
+ },
+ {
+  "id": "o1B8L2l-4dM",
+  "title": "Heretic",
+  "producer": "jon-YAKITORY",
+  "channel": "jon -YAKITORY",
+  "oembedTitle": "Heretic / jon-YAKITORY feat. IA (Official Video)",
+  "found": "search"
+ },
+ {
+  "id": "e-i2_WHxUBg",
+  "title": "アンチシステム's",
+  "producer": "jon-YAKITORY",
+  "channel": "jon -YAKITORY",
+  "oembedTitle": "アンチシステム's / jon-YAKITORY + 初音ミク(Offcial Video) - AntiSystem's  / jon-YAKITORY + Hatsune Miku",
+  "found": "search"
+ },
+ {
+  "id": "YHbr4iWvdSc",
+  "title": "ヴィーナス",
+  "producer": "ナナホシ管弦楽団",
+  "channel": "ナナホシ管弦楽団/岩見陸official",
+  "oembedTitle": "ヴィーナス / 巡音ルカ - ナナホシ管弦楽団",
+  "found": "search"
+ },
+ {
+  "id": "r4VyLWjDaZ8",
+  "title": "藍時雨",
+  "producer": "Aqu3ra",
+  "channel": "Aqu3ra",
+  "oembedTitle": "藍時雨 / aqu3ra feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "Q7k_ZNjZS94",
+  "title": "透明なパレット",
+  "producer": "Aqu3ra",
+  "channel": "Aqu3ra",
+  "oembedTitle": "透明なパレット feat. 初音ミク / Aqu3ra",
+  "found": "search"
+ },
+ {
+  "id": "WXvm5XfkXrk",
+  "title": "アイスドロップ",
+  "producer": "Aqu3ra",
+  "channel": "Aqu3ra",
+  "oembedTitle": "アイスドロップ feat. 初音ミク / aqu3ra",
+  "found": "search"
+ },
+ {
+  "id": "oJlmclcLD74",
+  "title": "ゴーストダンス",
+  "producer": "Aqu3ra",
+  "channel": "Aqu3ra",
+  "oembedTitle": "ゴーストダンス / Aqu3ra feat.初音ミク / Ghost Dance",
+  "found": "search"
+ },
+ {
+  "id": "v2jLhjJ7E7s",
+  "title": "リトルハートダイアリー",
+  "producer": "Aqu3ra",
+  "channel": "Aqu3ra",
+  "oembedTitle": "リトルハートダイアリー / aqu3ra feat.初音ミク & flower",
+  "found": "search"
+ },
+ {
+  "id": "D6DVTLvOupE",
+  "title": "強風オールバック",
+  "producer": "ゆこぴ",
+  "channel": "Yukopi",
+  "oembedTitle": "Yukopi - 強風オールバック (feat.歌愛ユキ)",
+  "found": "search"
+ },
+ {
+  "id": "Td9YlfLfXzM",
+  "title": "愛してランデブー",
+  "producer": "MIMI",
+  "channel": "MIMI",
+  "oembedTitle": "『 愛してランデブー 』/ MIMI feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "OQvIBUvto5U",
+  "title": "ソラの議事録",
+  "producer": "MIMI",
+  "channel": "MIMI",
+  "oembedTitle": "『ソラの議事録』 / MIMI feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "N5YD6SEVwKs",
+  "title": "シャボン",
+  "producer": "MIMI",
+  "channel": "MIMI",
+  "oembedTitle": "『シャボン』/ feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "xgNeFTCzpgo",
+  "title": "フィオーレ",
+  "producer": "MIMI",
+  "channel": "MIMI",
+  "oembedTitle": "『フィオーレ 』/ feat. 初音ミク＆可不",
+  "found": "search"
+ },
+ {
+  "id": "dgkP8RQw-sQ",
+  "title": "茜の鼓動",
+  "producer": "MIMI",
+  "channel": "MIMI",
+  "oembedTitle": "『茜の鼓動 』/ feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "bNPzF89addE",
+  "title": "ぽい",
+  "producer": "雨良",
+  "channel": "雨良 Amala",
+  "oembedTitle": "ぽい / 雨良 feat.初音ミク+α ( Poi / Amala feat. Hatsune Miku+α )",
+  "found": "search"
+ },
+ {
+  "id": "7sygL13R0-c",
+  "title": "ガム",
+  "producer": "雨良",
+  "channel": "雨良 Amala",
+  "oembedTitle": "ガム / 雨良 ft.初音ミク (Gum / Amala ft.Miku)",
+  "found": "search"
+ },
+ {
+  "id": "44NOVAIBcnE",
+  "title": "ぐるぐる",
+  "producer": "雨良",
+  "channel": "雨良 Amala",
+  "oembedTitle": "ぐるぐる / 雨良 feat.初音ミク&カゼヒキ (Guruguru / Amala ft.Miku&Kazehiki)",
+  "found": "search"
+ },
+ {
+  "id": "4thcMKIMBYE",
+  "title": "アリフレーション",
+  "producer": "雨良",
+  "channel": "雨良 Amala",
+  "oembedTitle": "アリフレーション / 雨良 feat.初音ミク (ARIFRESHON / Amala ft.Hatsune Miku)",
+  "found": "search"
+ },
+ {
+  "id": "aDk9C41J5Cc",
+  "title": "ユニークエンド",
+  "producer": "雨良",
+  "channel": "雨良 Amala",
+  "oembedTitle": "ユニークエンド / 雨良 feat.初音ミク (UniqueEnd / Amala ft.Miku)",
+  "found": "search"
+ },
+ {
+  "id": "LaceJI6HjpI",
+  "title": "明日、僕が消える前に",
+  "producer": "雨良",
+  "channel": "雨良 Amala",
+  "oembedTitle": "明日、僕が消える前に / 雨良 feat.初音ミク (Tomorrow, before I disappear / Amala ft.Miku)",
+  "found": "search"
+ },
+ {
+  "id": "POy0RvJeaqM",
+  "title": "シャンティ",
+  "producer": "wotaku",
+  "channel": "wotaku",
+  "oembedTitle": "シャンティ(SHANTI) / wotaku feat. KAITO",
+  "found": "search"
+ },
+ {
+  "id": "LU02-Z8_zBs",
+  "title": "隠したボルケーノ",
+  "producer": "獅子志司",
+  "channel": "獅子志司",
+  "oembedTitle": "隠したボルケーノ / 初音ミク MV",
+  "found": "search"
+ },
+ {
+  "id": "G6azqC91xqE",
+  "title": "目に緋色",
+  "producer": "獅子志司",
+  "channel": "獅子志司",
+  "oembedTitle": "目に緋色 (Many Hero) - 初音ミク MV",
+  "found": "search"
+ },
+ {
+  "id": "eu3yoLa3dgs",
+  "title": "傀儡のうつつ",
+  "producer": "獅子志司",
+  "channel": "獅子志司",
+  "oembedTitle": "傀儡のうつつ / 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "E6GimcGTCvk",
+  "title": "半透明",
+  "producer": "獅子志司",
+  "channel": "獅子志司",
+  "oembedTitle": "半透明 / 初音ミク MV",
+  "found": "search"
+ },
+ {
+  "id": "cqj6B7crEOA",
+  "title": "Chaotic Love Revolution",
+  "producer": "ポリスピカデリー",
+  "channel": "ポリスピカデリー / Police Piccadilly",
+  "oembedTitle": "Chaotic Love Revolution - ポリスピカデリー feat. 初音ミク / Police Piccadilly",
+  "found": "search"
+ },
+ {
+  "id": "gz_hUjcj1ww",
+  "title": "セパレイト",
+  "producer": "ポリスピカデリー",
+  "channel": "ポリスピカデリー / Police Piccadilly",
+  "oembedTitle": "セパレイト - ポリスピカデリー feat. 初音ミク / Separate",
+  "found": "search"
+ },
+ {
+  "id": "VeKyARRrCkc",
+  "title": "ヨイヤミ",
+  "producer": "一二三",
+  "channel": "一二三",
+  "oembedTitle": "ヨイヤミ ／ 一二三 feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "XPxepjejVmk",
+  "title": "ちょこれいと",
+  "producer": "一二三",
+  "channel": "一二三",
+  "oembedTitle": "ちょこれいと ／ 一二三 feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "8Ouug7zCS2s",
+  "title": "十七才",
+  "producer": "一二三",
+  "channel": "一二三",
+  "oembedTitle": "十七才／一二三 feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "VXHu8PfkVVw",
+  "title": "礼儀作法",
+  "producer": "一二三",
+  "channel": "一二三",
+  "oembedTitle": "礼儀作法 ／ 一二三feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "wxjrvsBC9-M",
+  "title": "さよなら微炭酸がぁる",
+  "producer": "一二三",
+  "channel": "一二三",
+  "oembedTitle": "さよなら微炭酸がぁる／一二三 feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "1Les-FYXDzQ",
+  "title": "君中毒",
+  "producer": "一二三",
+  "channel": "一二三",
+  "oembedTitle": "君中毒／一二三 feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "XAg1jDDG49Y",
+  "title": "Ready Steady",
+  "producer": "Giga",
+  "channel": "Giga",
+  "oembedTitle": "Giga - 'Ready Steady' ft. 初音ミク・鏡音リン・鏡音レン【MV】",
+  "found": "search"
+ },
+ {
+  "id": "n77fjnp_BxM",
+  "title": "ストロボライト",
+  "producer": "椎名もた",
+  "channel": "U/M/A/A Inc.",
+  "oembedTitle": "椎名もた「ストロボライト」（Official MV）【初音ミク】",
+  "found": "search"
+ },
+ {
+  "id": "sYwcA2bT-M0",
+  "title": "それは、真昼の彗星",
+  "producer": "椎名もた",
+  "channel": "U/M/A/A Inc.",
+  "oembedTitle": "椎名もた「それは、真昼の彗星」 feat.初音ミク（Official MV）",
+  "found": "search"
+ },
+ {
+  "id": "eSI7RsjZy1E",
+  "title": "東京テディベア",
+  "producer": "Neru",
+  "channel": "Neru OFFICIAL",
+  "oembedTitle": "Neru - 東京テディベア(Tokyo Teddy Bear) feat. Kagamine Rin",
+  "found": "search"
+ },
+ {
+  "id": "dgS6HvEohsw",
+  "title": "エンヴィーベイビー",
+  "producer": "Kanaria",
+  "channel": "Kanaria",
+  "oembedTitle": "【GUMI】エンヴィーベイビー【Kanaria】",
+  "found": "search"
+ },
+ {
+  "id": "InZ7GOU-CQ8",
+  "title": "エンパープル",
+  "producer": "はるまきごはん",
+  "channel": "はるまきごはん / Harumaki Gohan Official",
+  "oembedTitle": "エンパープル / はるまきごはん feat.初音ミク アニメMV",
+  "found": "search"
+ },
+ {
+  "id": "Tq49NR_HzfY",
+  "title": "アスター",
+  "producer": "はるまきごはん",
+  "channel": "はるまきごはん / Harumaki Gohan Official",
+  "oembedTitle": "アスター  / はるまきごはん feat.初音ミク アニメMV - Aster",
+  "found": "search"
+ },
+ {
+  "id": "P6mpzUVVD2Q",
+  "title": "みかげ日記",
+  "producer": "はるまきごはん",
+  "channel": "はるまきごはん / Harumaki Gohan Official",
+  "oembedTitle": "みかげ日記 / はるまきごはん feat.初音ミク アニメMV",
+  "found": "search"
+ },
+ {
+  "id": "BEZ_oACkyKE",
+  "title": "スチールワンダー",
+  "producer": "はるまきごはん",
+  "channel": "はるまきごはん / Harumaki Gohan Official",
+  "oembedTitle": "スチールワンダー / はるまきごはん feat.初音ミク アニメMV - Steel Wonder",
+  "found": "search"
+ },
+ {
+  "id": "nAedpjeXI4s",
+  "title": "もしも僕が傘になれたら",
+  "producer": "傘村トータ",
+  "channel": "傘村トータのサブチャンネル",
+  "oembedTitle": "もしも僕が傘になれたら　/  feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "JDR5UY4HNXA",
+  "title": "オフトゥン",
+  "producer": "傘村トータ",
+  "channel": "傘村トータ",
+  "oembedTitle": "オフトゥン　/  feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "AsMGJaKyX-E",
+  "title": "大切な人たちへ",
+  "producer": "傘村トータ",
+  "channel": "傘村トータ",
+  "oembedTitle": "大切な人たちへ　/  feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "7jdtSik5qUQ",
+  "title": "泣かないあなたの守り方",
+  "producer": "傘村トータ",
+  "channel": "傘村トータ",
+  "oembedTitle": "泣かないあなたの守り方　/  feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "gZJUOfU_22g",
+  "title": "モノノケミステリヰ",
+  "producer": "てにをは",
+  "channel": "てにをは",
+  "oembedTitle": "【初音ミク】　モノノケミステリヰ　【てにをは】",
+  "found": "search"
+ },
+ {
+  "id": "VIjqWffacio",
+  "title": "Major",
+  "producer": "ど〜ぱみん",
+  "channel": "どーぱみん",
+  "oembedTitle": "Major / 重音テト",
+  "found": "search"
+ },
+ {
+  "id": "1FL7rXqpsec",
+  "title": "しゃにむに",
+  "producer": "ど〜ぱみん",
+  "channel": "どーぱみん",
+  "oembedTitle": "しゃにむに / 重音テト",
+  "found": "search"
+ },
+ {
+  "id": "8Cm-7oCq9HA",
+  "title": "PPPP",
+  "producer": "TAK",
+  "channel": "TAK / DORIDORI",
+  "oembedTitle": "[MV] TAK - ‘PPPP’ feat. 初音ミク、重音テト",
+  "found": "search"
+ },
+ {
+  "id": "0YHJoexs5TU",
+  "title": "ミラーミラー",
+  "producer": "TAK",
+  "channel": "TAK / DORIDORI",
+  "oembedTitle": "[MV] TAK - ‘ミラーミラー’ feat. 初音ミク、重音テト",
+  "found": "search"
+ },
+ {
+  "id": "5l8VZEyNRH8",
+  "title": "LEMON MELON COOKIE",
+  "producer": "TAK",
+  "channel": "TAK / DORIDORI",
+  "oembedTitle": "[MV] TAK - ‘LEMON MELON COOKIE’ feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "N2-HzUpMY7c",
+  "title": "JUVENILE",
+  "producer": "じん",
+  "channel": "じん OFFICIAL YOUTUBE CHANNEL",
+  "oembedTitle": "JUVENILE / 初音ミク feat. じん【Official MV】",
+  "found": "search"
+ },
+ {
+  "id": "zRar5r3TieE",
+  "title": "ミルククラウン・オン・ソーネチカ",
+  "producer": "ユジー",
+  "channel": "ユジー Yuzy OFFICIAL",
+  "oembedTitle": "【MV】ミルククラウン・オン・ソーネチカ/初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "sTZEvg55C34",
+  "title": "え？あぁ、そう。",
+  "producer": "蝶々P",
+  "channel": "蝶々P / 一之瀬ユウ",
+  "oembedTitle": "え？あぁ、そう。- 10th Anniversary Edition - / 蝶々P feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "FTEoVXw6RdM",
+  "title": "End of the World",
+  "producer": "蝶々P",
+  "channel": "蝶々P / 一之瀬ユウ",
+  "oembedTitle": "【初音ミク】 End of the World 【オリジナルPV】 /【papiyon feat. Hatsune Miku】 End of the World 【Original】",
+  "found": "search"
+ },
+ {
+  "id": "XjcfzyAtzug",
+  "title": "Black Board",
+  "producer": "蝶々P",
+  "channel": "蝶々P / 一之瀬ユウ",
+  "oembedTitle": "【初音ミク】 Black Board 【オリジナルPV】/papiyon feat. Hatune Miku】 Black Board 【Original】",
+  "found": "search"
+ },
+ {
+  "id": "KcaXPHFy4lg",
+  "title": "神様の言うとおり",
+  "producer": "蝶々P",
+  "channel": "蝶々P / 一之瀬ユウ",
+  "oembedTitle": "神様の言うとおり / 蝶々P×NARLOW feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "uj93VQCpQYE",
+  "title": "夏の透明",
+  "producer": "buzzG",
+  "channel": "buzzG",
+  "oembedTitle": "夏の透明 / buzzG feat.初音ミク (Invisible in Summer / buzzG feat.Hatsune miku",
+  "found": "search"
+ },
+ {
+  "id": "lhJlObsXsug",
+  "title": "Mercurian",
+  "producer": "buzzG",
+  "channel": "buzzG",
+  "oembedTitle": "Mercurian / buzzG feat.GUMI",
+  "found": "search"
+ },
+ {
+  "id": "iwmCnWjoIpU",
+  "title": "エンドロールには載らない君へ",
+  "producer": "buzzG",
+  "channel": "buzzG",
+  "oembedTitle": "エンドロールには載らない君へ / buzzG feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "9yLkCqAcu_k",
+  "title": "フェレス",
+  "producer": "栗山夕璃",
+  "channel": "栗山夕璃",
+  "oembedTitle": "フェレス（feat.初音ミク＆MEIKO）／ 栗山夕璃 with #GABULI - Pheles‗Hatsune Miku＆MEIKO",
+  "found": "search"
+ },
+ {
+  "id": "8D_7-jNaErg",
+  "title": "ひゅ〜どろどろ",
+  "producer": "栗山夕璃",
+  "channel": "栗山夕璃",
+  "oembedTitle": "ひゅ〜どろどろ feat 初音ミク＆MEIKO / 栗山夕璃",
+  "found": "search"
+ },
+ {
+  "id": "LVZX8Sj5eD0",
+  "title": "解毒不能だった",
+  "producer": "栗山夕璃",
+  "channel": "栗山夕璃",
+  "oembedTitle": "解毒不能だった / 栗山夕璃 feat. 重音テトSV＆初音ミク -Impossible to detoxify -",
+  "found": "search"
+ },
+ {
+  "id": "UoptEaMrnok",
+  "title": "Worlders",
+  "producer": "じん",
+  "channel": "じん OFFICIAL YOUTUBE CHANNEL",
+  "oembedTitle": "Worlders feat. 初音ミク / じん【Official MV】",
+  "found": "search"
+ },
+ {
+  "id": "UbOlbKI-bF0",
+  "title": "ヘンシン",
+  "producer": "じん",
+  "channel": "じん OFFICIAL YOUTUBE CHANNEL",
+  "oembedTitle": "ヘンシン / じん【Official MV】",
+  "found": "search"
+ },
+ {
+  "id": "1UAkQP8tytM",
+  "title": "桜ノ雨",
+  "producer": "halyosy",
+  "channel": "halyosy",
+  "oembedTitle": "halyosy - 桜ノ雨 feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "W77q-kK8iA8",
+  "title": "悪ノ娘",
+  "producer": "mothy",
+  "channel": "mothy akuno",
+  "oembedTitle": "【公式】 悪ノ娘  / 鏡音リン【中世物語風オリジナル】",
+  "found": "search"
+ },
+ {
+  "id": "vB8sxY_PJ_w",
+  "title": "酔いどれ知らず",
+  "producer": "Kanaria",
+  "channel": "Kanaria",
+  "oembedTitle": "【GUMI】酔いどれ知らず【Kanaria】",
+  "found": "search"
+ },
+ {
+  "id": "V2586UuR-4w",
+  "title": "ミュージック",
+  "producer": "Guiano",
+  "channel": "Guiano",
+  "oembedTitle": "Guiano - ミュージック (feat.初音ミク)",
+  "found": "search"
+ },
+ {
+  "id": "T1K831KdL1o",
+  "title": "光線歌",
+  "producer": "Guiano",
+  "channel": "Guiano",
+  "oembedTitle": "Guiano - 光線歌 (feat.重音テト)",
+  "found": "search"
+ },
+ {
+  "id": "I9VfWCyCagQ",
+  "title": "私は、私達は",
+  "producer": "Guiano",
+  "channel": "Guiano",
+  "oembedTitle": "Guiano - 私は、私達は (feat.可不)",
+  "found": "search"
+ },
+ {
+  "id": "USFfzg2fXyE",
+  "title": "ロウカラット",
+  "producer": "雄之助",
+  "channel": "雄之助/Yunosuke",
+  "oembedTitle": "ロウカラット / 初音ミク×可不×重音テトSV",
+  "found": "search"
+ },
+ {
+  "id": "ZF_d6LymgIQ",
+  "title": "ネハン",
+  "producer": "雄之助",
+  "channel": "雄之助/Yunosuke",
+  "oembedTitle": "ネハン / 重音テトSV",
+  "found": "search"
+ },
+ {
+  "id": "O0IKk2C4kzg",
+  "title": "君の脈で踊りたかった",
+  "producer": "ピコン",
+  "channel": "Picon / ピコン OFFICIAL CHANNEL",
+  "oembedTitle": "ピコン - 君の脈で踊りたかった ft. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "TzqBFURAZDA",
+  "title": "タタラ",
+  "producer": "ピコン",
+  "channel": "Picon / ピコン OFFICIAL CHANNEL",
+  "oembedTitle": "ピコン - タタラ ft. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "ajTbRe7mXHQ",
+  "title": "ヴェルティゴダンス",
+  "producer": "ピコン",
+  "channel": "Picon / ピコン OFFICIAL CHANNEL",
+  "oembedTitle": "ピコン - ヴェルティゴダンス ft. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "zkLJoFp2UAE",
+  "title": "愛Dee",
+  "producer": "Mitchie M",
+  "channel": "Mitchie M",
+  "oembedTitle": "初音ミクの歌に巡音ルカが英語でラップ！『愛Dee』PV - Mitchie M",
+  "found": "search"
+ },
+ {
+  "id": "bmkY2yc1K7Q",
+  "title": "テオ",
+  "producer": "Omoi",
+  "channel": "Omoi",
+  "oembedTitle": "テオ / 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "1st0XSY0VKQ",
+  "title": "リモコン",
+  "producer": "じーざすP",
+  "channel": "WONDERFUL★OPPORTUNITY!",
+  "oembedTitle": "【鏡音リンレン】リモコン【MV】/ Remote Control",
+  "found": "search"
+ },
+ {
+  "id": "AhIPLdltlbY",
+  "title": "KSGR地獄の刑",
+  "producer": "じーざすP",
+  "channel": "WONDERFUL★OPPORTUNITY!",
+  "oembedTitle": "【鏡音リンレン】KSGR地獄の刑【オリジナルMV/ワンオポ】/ KSGR Jigoku no kei - Kagamine Rin&Len",
+  "found": "search"
+ },
+ {
+  "id": "4bXrHtUbxJc",
+  "title": "インフルエンサー・イズ・デッド",
+  "producer": "じーざすP",
+  "channel": "WONDERFUL★OPPORTUNITY!",
+  "oembedTitle": "【鏡音リンレン】インフルエンサー・イズ・デッド【ワンオポ】/ INFLUENCER IS DEAD ft.Rin Len",
+  "found": "search"
+ },
+ {
+  "id": "SaJGucHdAuw",
+  "title": "SI・RI・TO・RI",
+  "producer": "じーざすP",
+  "channel": "WONDERFUL★OPPORTUNITY!",
+  "oembedTitle": "【鏡音リンレン】SI・RI・TO・RI【オリジナルMV】",
+  "found": "search"
+ },
+ {
+  "id": "d5Lo6fkCYZM",
+  "title": "ラピッドチューン",
+  "producer": "DIVELA",
+  "channel": "DIVELA / Official",
+  "oembedTitle": "ラピッドチューン ／ DIVELA feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "3_pFniucTiQ",
+  "title": "メルティレコード",
+  "producer": "DIVELA",
+  "channel": "DIVELA / Official",
+  "oembedTitle": "メルティレコード ／ DIVELA feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "Fb1_fpuYX1I",
+  "title": "そこに命はありますか。",
+  "producer": "DIVELA",
+  "channel": "DIVELA / Official",
+  "oembedTitle": "そこに命はありますか。 ／ DIVELA feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "E9p_1GK6xyU",
+  "title": "デイドリームファンタジア",
+  "producer": "DIVELA",
+  "channel": "DIVELA / Official",
+  "oembedTitle": "デイドリームファンタジア ／ DIVELA feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "flHZVieWtc8",
+  "title": "ブルーユニオン",
+  "producer": "DIVELA",
+  "channel": "DIVELA / Official",
+  "oembedTitle": "ブルーユニオン ／ DIVELA feat.初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "243vPl8HdVk",
+  "title": "Redial",
+  "producer": "livetune",
+  "channel": "kz-livetune",
+  "oembedTitle": "livetune feat. 初音ミク「Redial」Music Video",
+  "found": "search"
+ },
+ {
+  "id": "D5s8U3IDfwI",
+  "title": "ババロア",
+  "producer": "TAK",
+  "channel": "TAK / DORIDORI",
+  "oembedTitle": "[MV] TAK - ‘ババロア (Bavaroa)’ feat. 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "AWVvuh9L2cc",
+  "title": "キレキャリオン",
+  "producer": "ポリスピカデリー",
+  "channel": "ポリスピカデリー / Police Piccadilly",
+  "oembedTitle": "キレキャリオン - ポリスピカデリー feat. 初音ミク / Kire Carry On - Police Piccadilly feat. Hatsune Miku",
+  "found": "search"
+ },
+ {
+  "id": "csfPVDnVqiE",
+  "title": "ダイアグラム",
+  "producer": "あばらや",
+  "channel": "あばらや",
+  "oembedTitle": "ダイアグラム / 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "bC3W-V3HvWY",
+  "title": "ポップにヘブン",
+  "producer": "あばらや",
+  "channel": "あばらや",
+  "oembedTitle": "ポップにヘブン / 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "VKB8IziZO0E",
+  "title": "aimai",
+  "producer": "瀬名航",
+  "channel": "瀬名航/Wataru Sena",
+  "oembedTitle": "瀬名航 - aimai(2025ver) feat.初音ミク / Wataru Sena - aimai(2025ver) ft. Miku Hatsune",
+  "found": "search"
+ },
+ {
+  "id": "mSneyX182po",
+  "title": "知らん。",
+  "producer": "アオワイファイ",
+  "channel": "アオワイファイ / ao_WiFi",
+  "oembedTitle": "知らん。 / 初音ミク - アオワイファイ",
+  "found": "search"
+ },
+ {
+  "id": "_ds13m0ORJY",
+  "title": "ミュータント",
+  "producer": "アオワイファイ",
+  "channel": "アオワイファイ / ao_WiFi",
+  "oembedTitle": "ミュータント / 初音ミク - アオワイファイ",
+  "found": "search"
+ },
+ {
+  "id": "r1Pt7hpw0oY",
+  "title": "JokerBoy",
+  "producer": "アオワイファイ",
+  "channel": "アオワイファイ / ao_WiFi",
+  "oembedTitle": "JokerBoy / 初音ミク - アオワイファイ",
+  "found": "search"
+ },
+ {
+  "id": "hm5QZIfGQ74",
+  "title": "明晰夢",
+  "producer": "アオワイファイ",
+  "channel": "アオワイファイ / ao_WiFi",
+  "oembedTitle": "明晰夢 / 初音ミク - アオワイファイ",
+  "found": "search"
+ },
+ {
+  "id": "DbsjV8TxN-g",
+  "title": "フラワーベッド・フェノメノン",
+  "producer": "アオワイファイ",
+  "channel": "アオワイファイ / ao_WiFi",
+  "oembedTitle": "フラワーベッド・フェノメノン / 初音ミク",
+  "found": "search"
+ },
+ {
+  "id": "6nlIkGRLymA",
+  "title": "ハイロー人生論",
+  "producer": "アオワイファイ",
+  "channel": "アオワイファイ / ao_WiFi",
+  "oembedTitle": "ハイロー人生論 / 初音ミク - アオワイファイ",
+  "found": "search"
+ },
+ {
+  "id": "MFEaIgMkR_0",
+  "title": "初音ミクの激唱",
+  "producer": "cosMo@暴走P",
+  "channel": "cosMo@暴走P",
+  "oembedTitle": "初音ミクの激唱(2018Remake) - cosMo＠暴走P",
+  "found": "search"
+ },
+ {
+  "id": "HswIHVN5D4o",
+  "title": "アウターサイエンス",
+  "producer": "じん",
+  "channel": "IA PROJECT",
+  "oembedTitle": "じん / アウターサイエンス (IA)【OFFICIAL MUSIC VIDEO】",
+  "found": "search",
+  "basis": "project-or-label"
+ },
+ {
+  "id": "yJTQuDCnMjg",
+  "title": "ロスタイムメモリー",
+  "producer": "じん",
+  "channel": "IA PROJECT",
+  "oembedTitle": "じん / ロスタイムメモリー (IA)【OFFICIAL MUSIC VIDEO】",
+  "found": "search",
+  "basis": "project-or-label"
+ },
+ {
+  "id": "-y3BSoHOT9A",
+  "title": "如月アテンション",
+  "producer": "じん",
+  "channel": "IA PROJECT",
+  "oembedTitle": "じん /  如月アテンション (IA)【OFFICIAL MUSIC VIDEO】",
+  "found": "search",
+  "basis": "project-or-label"
+ },
+ {
+  "id": "8rqCABzT9Q8",
+  "title": "コノハの世界事情",
+  "producer": "じん",
+  "channel": "IA PROJECT",
+  "oembedTitle": "じん / コノハの世界事情【OFFICIAL MUSIC VIDEO】",
+  "found": "search",
+  "basis": "project-or-label"
+ },
+ {
+  "id": "vXSpdipuiFs",
+  "title": "インビジブル",
+  "producer": "kemu",
+  "channel": "ke-san β",
+  "oembedTitle": "【HD】 インビジブル 【GUMI・鏡音リン】- KEMU VOXX",
+  "found": "search",
+  "basis": "project-or-label"
+ },
+ {
+  "id": "s8KBk8ZRH54",
+  "title": "地球最後の告白を",
+  "producer": "kemu",
+  "channel": "ke-san β",
+  "oembedTitle": "【HD】 地球最後の告白を 【GUMI】- KEMU VOXX",
+  "found": "search",
+  "basis": "project-or-label"
+ },
+ {
+  "id": "5Pbx04sT-sU",
+  "title": "イカサマライフゲイム",
+  "producer": "kemu",
+  "channel": "ke-san β",
+  "oembedTitle": "【HD】 イカサマライフゲイム 【GUMI】 - KEMU VOXX",
+  "found": "search",
+  "basis": "project-or-label"
+ },
+ {
+  "id": "1EXGjYk_xXk",
+  "title": "リンカーネイション",
+  "producer": "kemu",
+  "channel": "ke-san β",
+  "oembedTitle": "【HD】　リンカーネイション　【GUMI・鏡音リン】- KEMU VOXX",
+  "found": "search",
+  "basis": "project-or-label"
+ },
+ {
+  "id": "w2ySuxC2SNI",
+  "title": "敗北の少年",
+  "producer": "kemu",
+  "channel": "ke-san β",
+  "oembedTitle": "【HD】 敗北の少年 【GUMI オリジナル曲】- KEMU VOXX",
+  "found": "search",
+  "basis": "project-or-label"
+ },
+ {
+  "id": "Om3MTou2kPg",
+  "title": "六兆年と一夜物語",
+  "producer": "kemu",
+  "channel": "ke-san β",
+  "oembedTitle": "【HD】 六兆年と一夜物語 【IAオリジナル曲・PV付】- KEMU VOXX",
+  "found": "search",
+  "basis": "project-or-label"
+ },
+ {
+  "id": "XgeICLjIf8Y",
+  "title": "Tell Your World",
+  "producer": "livetune",
+  "channel": "TOYSFACTORYJP",
+  "oembedTitle": "livetune feat. 初音ミク「Tell Your World」Music Video",
+  "found": "search",
+  "basis": "project-or-label"
+ },
+ {
+  "id": "jhl5afLEKdo",
+  "title": "ワールドイズマイン",
+  "producer": "ryo",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "【Hatsune Miku】 World is Mine / ryo（supercell）【初音ミク】",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "ZuT3xYLW7vA",
+  "title": "スターナイトスノウ",
+  "producer": "n-buna",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "【初音ミク】スターナイトスノウ【オリジナルMV】",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "D7-lYDOpA50",
+  "title": "SHIAWASE FOR YOU!",
+  "producer": "いよわ",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "SHIAWASE FOR YOU! / いよわ feat. 初音ミク",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "ttJ8JjxMFbE",
+  "title": "レスト",
+  "producer": "ねじ式",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "レスト / ねじ式 feat. 初音ミク",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "OuLZlZ18APQ",
+  "title": "39みゅーじっく！",
+  "producer": "みきとP",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "【初音ミク】39みゅーじっく！【オリジナルMV】",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "DmACzPgHYjQ",
+  "title": "NEPPUU〜熱風〜",
+  "producer": "みきとP",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "NEPPUU〜熱風〜 / みきとP feat.初音ミク",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "KAoY-tK1l0o",
+  "title": "カルチャ",
+  "producer": "ツミキ",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "カルチャ / ツミキ feat.初音ミク",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "aj5AOm5B0o8",
+  "title": "アフターエポックス",
+  "producer": "sasakure.UK",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "@sasakureUK0211  \"アフターエポックス\" feat.初音ミク / sasakure.UK #ポケミク　#初音ミク",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "bMkQnpo_Ifg",
+  "title": "魔法みたいなミュージック！",
+  "producer": "OSTER project",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "【MV】Music Like Magic! feat. Hatsune Miku / 魔法みたいなミュージック！ feat. 初音ミク",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "bY4JAa_vPVA",
+  "title": "Cocho Cocho",
+  "producer": "鬱P",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "Cocho Cocho / 鬱P feat. 初音ミク",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "-KGYcemo15A",
+  "title": "ずっとアタシ",
+  "producer": "jon-YAKITORY",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "ずっとアタシ / jon-YAKITORY feat. 初音ミク",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "QcHZdiVD0Ww",
+  "title": "クリスタルスノウ",
+  "producer": "Aqu3ra",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "クリスタルスノウ / Aqu3ra feat. 初音ミク",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "H7PR6K7xff0",
+  "title": "シアンブルー",
+  "producer": "ポリスピカデリー",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "シアンブルー / ポリスピカデリー feat. 初音ミク",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "N1vcMBMIha8",
+  "title": "Props",
+  "producer": "ポリスピカデリー",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "Props / ポリスピカデリー feat. 初音ミク",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "DXX0HY7lCZw",
+  "title": "ひろがる世界へはこぶ風",
+  "producer": "一二三",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "ひろがる世界へはこぶ風 / 一二三 feat. 初音ミク",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "97FDGjYGU20",
+  "title": "きみとそらをとぶ",
+  "producer": "傘村トータ",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "@KasamuraTota  きみとそらをとぶ　/ feat. 初音ミク & 巡音ルカ #ポケミク　#ポケモン",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "7ss1eoETcOY",
+  "title": "キュリオ・シティ",
+  "producer": "てにをは",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "キュリオ・シティ / てにをは feat. 初音ミク (Curio City / teniwoha feat. Hatsune Miku)",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "SmoTeJx0BOA",
+  "title": "ジャズコーラスの夏闌",
+  "producer": "buzzG",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "ジャズコーラスの夏闌 / buzzG feat.初音ミク  [reprise]",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "qzC-8hyleUU",
+  "title": "マインドブランド",
+  "producer": "MARETU",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "【初音ミク】　マインドブランド　【オリジナル】",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "mi3INrLXJ1Q",
+  "title": "すげぇアプリ開発中",
+  "producer": "じーざすP",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "【KAGAMINE RIN/LEN】 \" すげぇアプリ開発中 / Development Of Amazing Apps \" by じーざす 【鏡音リン・レン】",
+  "found": "search",
+  "basis": "crypton-official"
+ },
+ {
+  "id": "gdmLEu5fVz4",
+  "title": "ラストラス",
+  "producer": "*Luna",
+  "channel": "Hatsune Miku",
+  "oembedTitle": "ラストラス / *Luna feat. 初音ミク",
+  "found": "search",
+  "basis": "crypton-official"
+ }
 ]
