@@ -12,14 +12,22 @@ npm run build
 
 開発時だけ、ブラウザーのコンソールで `__force('UR')` と打つと、そのレア度の演出を確認できる。
 
-## 公開（Cloudflare Pages）
+## 公開
+
+API キーはサイトに入れない（データは取得済みの JSON を静的に置くだけ）。公開先の URL は `vite.config.js` の `URLS` にあり、`base` と og:url・og:image はそこから決まる。
+
+### いま：GitHub Pages（https://yuse168.github.io/vocagacha/）
+
+`main` に push すると `.github/workflows/pages.yml` がビルドして出す（リポジトリの Settings → Pages → Source は「GitHub Actions」）。
+
+### あとで：Cloudflare Pages（https://vocagacha.pages.dev/）へ移す
 
 ```
-npx wrangler@4 login          # 初回・期限切れのときだけ。ブラウザーで本人が承認する
-npm run deploy                # ビルドして vocagacha.pages.dev に出す（初回はプロジェクト作成を聞かれる）
+npx wrangler@4 login     # ゆせさんがブラウザーで承認（期限切れのときも）
+npm run deploy:cf        # --mode cloudflare でビルドし、vocagacha に出す（初回はプロジェクト作成を聞かれる）
 ```
 
-プロジェクト名を変えたら、`package.json` の deploy と `index.html` の og:url・og:image を直す。API キーはサイトに入れない（データは取得済みの JSON を静的に置くだけ）。
+移したら：`vite.config.js` の `production` を pages.dev にする（または build を build:cf に変える）→ X の共有先が新しい URL になる。GitHub Pages を止めるなら Settings → Pages で無効にし、`pages.yml` を消す。名前 vocagacha が取られていたら、`URLS.cloudflare` と `deploy:cf` の名前を合わせて直す。
 
 ## データ
 

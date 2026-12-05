@@ -7,7 +7,8 @@
     "dev": "vite --host",
     "build": "vite build",
     "preview": "vite preview --host",
-    "deploy": "vite build && npx wrangler@4 pages deploy dist --project-name vocagacha --branch main",
+    "build:cf": "vite build --mode cloudflare",
+    "deploy:cf": "vite build --mode cloudflare && npx wrangler@4 pages deploy dist --project-name vocagacha --branch main",
     "data:sample":"node scripts/build_sample.mjs",
     "data:fetch": "node scripts/fetch_stats.mjs"
   },
