@@ -9,3 +9,5 @@ sound_src/
 downloads/
 data/suggestions/
 public/songs.json
+data/harvest_raw.json
+data/harvest.json
