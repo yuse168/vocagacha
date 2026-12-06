@@ -1,0 +1,116 @@
+{
+ "tap": {
+  "src": "sound/tap.mp3",
+  "from": "847962_決定_タップ_クリック_200701.mp3",
+  "sec": 0.25,
+  "kb": 3
+ },
+ "tearTick": {
+  "src": "sound/tearTick.mp3",
+  "from": "1425575_電子音　スワイプなどに　その6.mp3",
+  "sec": 0.12,
+  "kb": 2
+ },
+ "tear": {
+  "src": "sound/tear.mp3",
+  "from": "670969_紙の封筒の破れ-紙の破れ-手紙を開く封筒.mp3",
+  "sec": 0.8,
+  "kb": 10
+ },
+ "flip": {
+  "src": "sound/flip.mp3",
+  "from": "64427_手紙などをめくる１.mp3",
+  "sec": 0.35,
+  "kb": 5
+ },
+ "tension": {
+  "src": "sound/tension.mp3",
+  "from": "1408283_パワーチャージ•出力上昇音chopped layered.mp3",
+  "sec": 1.4,
+  "kb": 17
+ },
+ "promote": {
+  "src": "sound/promote.mp3",
+  "from": "1673610_[ビュウーン]バフ・パワーアップ(SF).mp3",
+  "sec": 1.2,
+  "kb": 14
+ },
+ "reveal_N": {
+  "src": "sound/reveal_N.mp3",
+  "from": "1111414_ノーマルアイテムの入手ジングル.mp3",
+  "sec": 1.0,
+  "kb": 12
+ },
+ "reveal_R": {
+  "src": "sound/reveal_R.mp3",
+  "from": "138772_キラリン チャラリン クリック 38.mp3",
+  "sec": 1.0,
+  "kb": 12
+ },
+ "reveal_HR": {
+  "src": "sound/reveal_HR.mp3",
+  "from": "218673_キラリン キラキラ 星 魔法2.mp3",
+  "sec": 1.4,
+  "kb": 17
+ },
+ "reveal_SR": {
+  "src": "sound/reveal_SR.mp3",
+  "from": "953802_キラキラ⑦（輝く・アイテム発見・クリア）.mp3",
+  "sec": 1.8,
+  "kb": 21
+ },
+ "reveal_SSR": {
+  "src": "sound/reveal_SSR.mp3",
+  "from": "1488070_キラキラ、上昇、魔法_1.mp3",
+  "sec": 2.2,
+  "kb": 26
+ },
+ "reveal_UR": {
+  "src": "sound/reveal_UR.mp3",
+  "from": "819938_当選音、ファンファーレ.mp3",
+  "sec": 3.0,
+  "kb": 35
+ },
+ "reveal_LR": {
+  "src": "sound/reveal_LR.mp3",
+  "from": "1701940_RPG クリアファンファーレ2.mp3",
+  "sec": 4.0,
+  "kb": 47
+ },
+ "reveal_GOD": {
+  "src": "sound/reveal_GOD.mp3",
+  "from": "1445328_ファンファーレ_VIPの登場_セレモニー.mp3",
+  "sec": 5.0,
+  "kb": 59
+ },
+ "god_hit": {
+  "src": "sound/god_hit.mp3",
+  "from": "57538_ドーン（登場シーンなどの響く重低音）.mp3",
+  "sec": 2.5,
+  "kb": 30
+ },
+ "fresh": {
+  "src": "sound/fresh.mp3",
+  "from": "224300_キラリ(ヒント・お知らせ・通知音).mp3",
+  "sec": 0.8,
+  "kb": 10
+ },
+ "coin": {
+  "src": "sound/coin.mp3",
+  "from": "1701652_金貨１枚や鉱石アイテム入手時のキラン音.mp3",
+  "sec": 0.8,
+  "kb": 10
+ },
+ "unlock": {
+  "src": "sound/unlock.mp3",
+  "from": "824751_勝利、希望、レベルアップのオーケストラ.mp3",
+  "sec": 4.0,
+  "kb": 47
+ },
+ "burst": {
+  "src": "sound/burst.mp3",
+  "from": "155351_光が射す 場面転換 輝き アート 起動.mp3",
+  "sec": 2.0,
+  "kb": 24
+ }
+}

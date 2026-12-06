@@ -94,9 +94,10 @@ npm run deploy:cf        # --mode cloudflare でビルドし、vocagacha に出�
 
 ## 効果音（`src/sound.js`）
 
-- いまは全部ブラウザーで合成した音（音源ファイルなし）。
-- 音源ファイルに替えるときは `SOUND_FILES` に `{ src, credit, volume }` を足すだけ（キー：tap・tearTick・tear・flip・tension・promote・coin・unlock・reveal_N〜reveal_GOD）。読めないときは合成音で鳴る。
-- 足す前に素材サイトの規約（商用・Web 利用・クレジット）を確かめ、ここと `credit` に書く。`credit` はサイトの「このサイトについて」に自動で出る。
+- **効果音：Audiostock**（ゆせさんの Google ドライブ「音ズ素材」から。利用条件はゆせさんが確認済み）。
+- 元の MP3 は `sound_src/`（git に入れない）。`python scripts/make_sounds.py` で、頭の無音を切り・短くし・音の大きさをそろえたモノラル 96kbps の MP3 を `public/sound/` に作る。どの素材から作ったかは `data/sound_sources.json`。選んだ候補は `sound_picks.md`。
+- 鳴らす場所は `src/sound.js` の `SOUND_FILES`（キー：tap・tearTick・tear・flip・tension・promote・coin・unlock・fresh・burst・god_hit・reveal_N〜reveal_GOD）。ファイルが読めないときは、ブラウザーで合成した音で鳴る。`credit` はサイトの「このサイトについて」に出る。
+- 遊ぶ人が効果音を選んだり一覧で鳴らしたりする機能は作らない。
 
 ## ボーカル（`scripts/vocals.mjs`）
 

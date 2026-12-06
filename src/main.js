@@ -482,6 +482,7 @@ async function opening(results, kind) {
     stage.classList.add('god-dark');
     await wait(700);
     stage.classList.add('god');
+    setTimeout(() => sfx.god_hit(), 420); // 金文字が着地する瞬間
     sfx.reveal('GOD');
     buzz(BUZZ.GOD);
     await wait(1300);
@@ -489,6 +490,7 @@ async function opening(results, kind) {
   }
 
   stage.classList.add('burst', `burst-${top}`);
+  if (rank(top) >= R_SR) sfx.burst();
   if (results.length === 1) {
     if (top !== 'GOD') sfx.reveal(top);
     if (top !== 'GOD') buzz(BUZZ[top]);
@@ -518,7 +520,11 @@ function rarityLine(r) {
 function afterReveal(results, sourceEls) {
   const tabEl = $('#tab-zukan');
   results.forEach((r, i) => {
-    if (r.fresh && i < 4) setTimeout(() => flyTo(sourceEls[i], tabEl).then(refreshChrome), 500 + i * 160);
+    if (r.fresh && i < 4)
+      setTimeout(() => {
+        if (i === 0) sfx.fresh(); // NEW の音は 1 回だけ
+        flyTo(sourceEls[i], tabEl).then(refreshChrome);
+      }, 500 + i * 160);
   });
   const before = S.shards - results.reduce((a, r) => a + r.shards, 0);
   const u = nextUnlock();

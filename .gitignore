@@ -5,3 +5,4 @@ dist/
 *.log
 public/__*.html
 art_src/
+sound_src/

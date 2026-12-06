@@ -14,7 +14,10 @@ export function soundOn() {
 function ac() {
   if (!enabled) return null;
   try {
-    if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
+    if (!ctx) {
+      ctx = new (window.AudioContext || window.webkitAudioContext)();
+      preload(ctx); // 最初のタップで音源ファイルを読み始める
+    }
     if (ctx.state === 'suspended') ctx.resume();
     return ctx;
   } catch {
@@ -59,6 +62,20 @@ function noise(c, { start = 0, dur = 0.25, gain = 0.25, from = 1800, to = 5200 }
 const N = (semi) => 440 * Math.pow(2, (semi - 9) / 12); // 0 = C4
 
 const synth = {
+  /** 初めての曲（NEW）：短い高い 2 音 */
+  fresh() {
+    const c = ac();
+    if (!c) return;
+    tone(c, { freq: N(36), dur: 0.1, type: 'sine', gain: 0.08 });
+    tone(c, { freq: N(43), start: 0.08, dur: 0.18, type: 'sine', gain: 0.08 });
+  },
+  /** GOD の金文字が落ちる一撃 */
+  god_hit() {
+    const c = ac();
+    if (c) tone(c, { freq: 60, glideTo: 38, dur: 0.8, type: 'sawtooth', gain: 0.1 });
+  },
+  /** 開封の光（ファイルが無ければ鳴らさない） */
+  burst() {},
   tap() {
     const c = ac();
     if (c) tone(c, { freq: 880, dur: 0.06, type: 'square', gain: 0.05 });
@@ -136,11 +153,34 @@ function rank(k) {
  * 値：{ src: 'sfx/xxx.mp3'（public/ からの相対）, credit: 'サイト名「素材名」', volume: 0〜1 }
  * ここが空のあいだは、すべて合成音。ファイルがあるキーだけファイルで鳴らす。
  */
-export const SOUND_FILES = {};
+// 音ズ素材（Audiostock）から scripts/make_sounds.py で作った短い MP3。どの素材から作ったかは data/sound_sources.json
+const AS = 'Audiostock';
+export const SOUND_FILES = {
+  tap: { src: 'sound/tap.mp3', credit: AS, volume: 0.7 },
+  tearTick: { src: 'sound/tearTick.mp3', credit: AS, volume: 0.5 },
+  tear: { src: 'sound/tear.mp3', credit: AS, volume: 0.9 },
+  flip: { src: 'sound/flip.mp3', credit: AS, volume: 0.7 },
+  tension: { src: 'sound/tension.mp3', credit: AS, volume: 0.8 },
+  promote: { src: 'sound/promote.mp3', credit: AS, volume: 0.9 },
+  reveal_N: { src: 'sound/reveal_N.mp3', credit: AS, volume: 0.7 },
+  reveal_R: { src: 'sound/reveal_R.mp3', credit: AS, volume: 0.75 },
+  reveal_HR: { src: 'sound/reveal_HR.mp3', credit: AS, volume: 0.8 },
+  reveal_SR: { src: 'sound/reveal_SR.mp3', credit: AS, volume: 0.85 },
+  reveal_SSR: { src: 'sound/reveal_SSR.mp3', credit: AS, volume: 0.9 },
+  reveal_UR: { src: 'sound/reveal_UR.mp3', credit: AS, volume: 0.95 },
+  reveal_LR: { src: 'sound/reveal_LR.mp3', credit: AS, volume: 1 },
+  reveal_GOD: { src: 'sound/reveal_GOD.mp3', credit: AS, volume: 1 },
+  god_hit: { src: 'sound/god_hit.mp3', credit: AS, volume: 1 },
+  fresh: { src: 'sound/fresh.mp3', credit: AS, volume: 0.7 },
+  coin: { src: 'sound/coin.mp3', credit: AS, volume: 0.75 },
+  unlock: { src: 'sound/unlock.mp3', credit: AS, volume: 0.95 },
+  burst: { src: 'sound/burst.mp3', credit: AS, volume: 0.45 }, // 当たりの音と同時に鳴るので小さめ
+};
 
 export const soundCredits = () => [...new Set(Object.values(SOUND_FILES).map((f) => f.credit).filter(Boolean))];
 
 const buffers = new Map();
+const playing = { tension: null };
 let preloaded = false;
 function preload(c) {
   if (preloaded) return;
@@ -159,12 +199,25 @@ function playFile(key) {
   preload(c);
   const buf = buffers.get(key);
   if (!buf) return false; // まだ読めていなければ合成音で代わりに鳴らす
+  // 帯をなぞる音は、速くなぞっても 70ms に 1 回まで
+  if (key === 'tearTick') {
+    const now = performance.now(); // AudioContext の時計は止まっていることがあるので、ページの時計で測る
+    if (now - (playing.lastTick || 0) < 70) return true;
+    playing.lastTick = now;
+  }
+  // 当たりの音が鳴ったら、溜めの音はすっと消す（重ならないように）
+  if (key.startsWith('reveal_') && playing.tension) {
+    const { g: tg } = playing.tension;
+    tg.gain.setTargetAtTime(0, c.currentTime, 0.04);
+    playing.tension = null;
+  }
   const src = c.createBufferSource();
   const g = c.createGain();
   g.gain.value = SOUND_FILES[key].volume ?? 0.8;
   src.buffer = buf;
   src.connect(g).connect(c.destination);
   src.start();
+  if (key === 'tension') playing.tension = { src, g };
   return true;
 }
 
