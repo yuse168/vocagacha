@@ -1190,7 +1190,12 @@ function openDetail(s, { play = false } = {}) {
 // 合計はサーバー（Pages Functions + D1）。通信が失敗してもガチャは普通に遊べ、メーターは「集計中」になるだけ。
 const EVENT_ON = /\.pages\.dev$/.test(location.hostname) || (import.meta.env.DEV && location.search.includes('event'));
 let eventState = null; // { total, goal, done }
+// GitHub Pages（旧アドレス）では、メーターの場所に新しいアドレスへの案内を出す
+const MOVED = /\.github\.io$/.test(location.hostname);
 function meterHTML(where) {
+  if (MOVED) {
+    return `<section class="ev ev-${where} ev-moved"><p class="ev-h">新しいアドレスに引っ越しました</p><p class="ev-go"><a href="https://vocagacha.pages.dev/" rel="noopener">vocagacha.pages.dev</a></p><p class="ev-note">みんなで回数を集めるイベントは新しいアドレスだけ。図鑑などの記録はブラウザーごとなので、引き継がれません。</p></section>`;
+  }
   if (!EVENT_ON) return '';
   const st = eventState;
   const mine = S.eventMine || 0;

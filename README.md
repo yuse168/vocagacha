@@ -16,18 +16,21 @@ npm run build
 
 API キーはサイトに入れない（データは取得済みの JSON を静的に置くだけ）。公開先の URL は `vite.config.js` の `URLS` にあり、`base` と og:url・og:image はそこから決まる。
 
-### いま：GitHub Pages（https://yuse168.github.io/vocagacha/）
+### いま：Cloudflare Pages（https://vocagacha.pages.dev/、2026-12-07 から）
 
-`main` に push すると `.github/workflows/pages.yml` がビルドして出す（リポジトリの Settings → Pages → Source は「GitHub Actions」）。
-
-### あとで：Cloudflare Pages（https://vocagacha.pages.dev/）へ移す
+ゆせさん個人の Cloudflare アカウント。KV（提案）と D1（イベントの合計）もここ。ログインのアカウントが 2 つあるので、wrangler のコマンドの前に `CLOUDFLARE_ACCOUNT_ID` を入れる（値は wrangler.toml の先頭のコメント。Pages の設定ファイルには `account_id` を書けない）。
 
 ```
 npx wrangler@4 login     # ゆせさんがブラウザーで承認（期限切れのときも）
-npm run deploy:cf        # --mode cloudflare でビルドし、vocagacha に出す（初回はプロジェクト作成を聞かれる）
+npm run deploy:cf        # --mode cloudflare でビルドし、vocagacha に出す
 ```
 
-移したら：`vite.config.js` の `production` を pages.dev にする（または build を build:cf に変える）→ X の共有先が新しい URL になる。GitHub Pages を止めるなら Settings → Pages で無効にし、`pages.yml` を消す。名前 vocagacha が取られていたら、`URLS.cloudflare` と `deploy:cf` の名前を合わせて直す。
+- 出す前に dist を検査し、YOUTUBE_API_KEY の値・`AIza…` の形・追加待ちの曲（event_pool.json・その videoId）が 0 件のときだけ deploy する。
+- OGP・X カードの URL は、どちらでビルドしても pages.dev（`vite.config.js` の site-url）。
+
+### 前のアドレス：GitHub Pages（https://yuse168.github.io/vocagacha/）
+
+`main` に push すると `.github/workflows/pages.yml` がビルドして出す。メーターの場所に「新しいアドレスに引っ越しました」と pages.dev への案内を出す（`src/main.js` の MOVED）。記録（localStorage）はアドレスごとなので引き継がれない。止めるなら Settings → Pages で無効にし、`pages.yml` を消す。
 
 ## データ
 
@@ -114,10 +117,7 @@ npm run deploy:cf        # --mode cloudflare でビルドし、vocagacha に出�
   - 送るのはガチャの結果の動画 ID（1〜10 個）だけ。IP はハッシュにして、1 分あたり 40 回まで数える。個人情報は集めない。
   - 通信が失敗してもガチャは普通に遊べる（メーターは「集計中」、送れなかった分は最大 50 回ぶん端末にためて次に送る）。
   - 試験：node:sqlite で D1 の代わりを作り、同時に 200 件（10 連）送って 2,000 回が漏れなく足されること、回数制限、目標到達を確かめた。開発中は `npm run dev` の `?event` で、偽の /api/spins（vite.config.js）を使ってメーターを見られる。
-- 公開の手順（Cloudflare にログインしたあと）：
-  1. `npx wrangler@4 d1 create vocagacha` → 出た id を wrangler.toml の `database_id` に書く。
-  2. `npx wrangler@4 d1 migrations apply vocagacha --remote`（`migrations/0001_event.sql`。合計 0・目標 10,000 を作る）。
-  3. 提案フォームの KV と一緒に `npm run deploy:cf`。
+- 公開済み（2026-12-07）：D1 vocagacha を作り、`migrations/0001_event.sql` を当てた（合計 0・目標 10,000）。本番で 1 回引いて合計が 1 増えるのを確かめ、テストの 2 回ぶん（API から 1・画面から 1）は D1 で引き戻して 0 にした。
   - 今の合計を見る：`npx wrangler@4 d1 execute vocagacha --remote --command "SELECT * FROM event_total"`
 
 ### イベントの追加待ちの曲（`data/event_pool.json`、3,000 曲）

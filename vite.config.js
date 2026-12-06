@@ -35,7 +35,8 @@ export default defineConfig(({ command, mode }) => {
       },
       {
         name: 'site-url',
-        transformIndexHtml: (html) => html.replaceAll('__SITE_URL__', siteUrl),
+        // OGP・X カードは、どちらでビルドしても新しいアドレス（pages.dev）を指す（2026-12-07 から）
+        transformIndexHtml: (html) => html.replaceAll('__SITE_URL__', URLS.cloudflare),
       },
     ],
   };

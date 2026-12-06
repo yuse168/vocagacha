@@ -1,6 +1,8 @@
 # Cloudflare Pages（vocagacha.pages.dev）。ビルドは `npm run build:cf`、出力は dist。
-# KV の id は `npx wrangler@4 kv namespace create SUGGEST` で作って、下に書く（ログイン後）。
+# アカウントはゆせさん個人の Cloudflare（2026-12-07 作成）。KV の id は下の [[kv_namespaces]]。
 name = "vocagacha"
+# Pages の設定ファイルは account_id を書けない（wrangler が拒む）ので、コマンドの前に環境変数で渡す：
+#   CLOUDFLARE_ACCOUNT_ID=becdb93881047c90ce99896cd673f0dd（ゆせさん個人のアカウント）
 pages_build_output_dir = "dist"
 compatibility_date = "2026-12-01"
 
@@ -9,9 +11,9 @@ compatibility_date = "2026-12-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "vocagacha"
-database_id = "REPLACE_AFTER_LOGIN"
+database_id = "62c9e4d7-9896-41bb-a926-fb3f9a2f5820"
 migrations_dir = "migrations"
 
 [[kv_namespaces]]
 binding = "SUGGEST"
-id = "REPLACE_AFTER_LOGIN"
+id = "ea72242a885e45db8c6cb0e8e8172006"
