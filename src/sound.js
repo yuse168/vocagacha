@@ -79,6 +79,11 @@ function noise(c, { start = 0, dur = 0.25, gain = 0.25, from = 1800, to = 5200 }
 const N = (semi) => 440 * Math.pow(2, (semi - 9) / 12); // 0 = C4
 
 const synth = {
+  /** 再生回数のランクの境目（step が大きいほど高い音） */
+  tier(step = 0) {
+    const c = ac();
+    if (c) tone(c, { freq: N(24 + step * 2), dur: 0.14, type: 'square', gain: 0.06 });
+  },
   /** 初めての曲（NEW）：短い高い 2 音 */
   fresh() {
     const c = ac();
@@ -192,6 +197,7 @@ export const SOUND_FILES = {
   coin: { src: 'sound/coin.mp3', credit: AS, volume: 0.75 },
   unlock: { src: 'sound/unlock.mp3', credit: AS, volume: 0.95 },
   burst: { src: 'sound/burst.mp3', credit: AS, volume: 0.45 }, // 当たりの音と同時に鳴るので小さめ
+  tier: { src: 'sound/tier.mp3', credit: AS, volume: 0.8 }, // 境目を越えるたびに、少しずつ高く鳴らす
 };
 
 export const soundCredits = () => [...new Set(Object.values(SOUND_FILES).map((f) => f.credit).filter(Boolean))];
@@ -210,7 +216,7 @@ function preload(c) {
       .catch(() => {});
   }
 }
-function playFile(key) {
+function playFile(key, rate = 1) {
   const c = ac();
   if (!c) return true; // 音を切っているときは何も鳴らさない
   preload(c);
@@ -232,6 +238,7 @@ function playFile(key) {
   const g = c.createGain();
   g.gain.value = SOUND_FILES[key].volume ?? 0.8;
   src.buffer = buf;
+  src.playbackRate.value = rate;
   src.connect(g).connect(out(c));
   src.start();
   if (key === 'tension') playing.tension = { src, g };
@@ -243,7 +250,7 @@ export const sfx = Object.fromEntries(
     name,
     (...args) => {
       const key = name === 'reveal' ? `reveal_${args[0]}` : name;
-      if (SOUND_FILES[key] && playFile(key)) return;
+      if (SOUND_FILES[key] && playFile(key, name === 'tier' ? 1 + 0.07 * (args[0] || 0) : 1)) return;
       fn(...args);
     },
   ])

@@ -298,13 +298,18 @@ async function doUnlock() {
 }
 
 /* ---------- カード ---------- */
+/** 「1.62億回」を、数字を大きく・単位を小さく */
+function viewsHTML(n) {
+  const m = formatViews(n).match(/^([\d.,]+)(.*)$/);
+  return m ? `<b>${m[1]}</b><span class="unit">${m[2]}</span>` : formatViews(n);
+}
 function cardHTML(s, { big = false, fresh = false, frame = '' } = {}) {
   const shiny = rank(s.rarity) >= R_UR ? 'holo' : '';
   return `
     <article class="card r-${s.rarity} ${big ? 'card-big' : ''} ${shiny} ${frame ? 'frame-' + frame : ''}" data-id="${s.id}">
       <div class="obi">
         <span class="rar-text">${s.rarity}</span>
-        <span class="obi-views num">${formatViews(s.views)}</span>
+        <span class="obi-views num">${viewsHTML(s.views)}</span>
       </div>
       <div class="jacket">
         <span class="art"><img src="${thumb(s.id)}" alt="${esc(s.title)} のサムネイル（YouTube）" decoding="async" /></span>
@@ -313,8 +318,8 @@ function cardHTML(s, { big = false, fresh = false, frame = '' } = {}) {
       </div>
       <div class="meta">
         <h3 class="song">${esc(s.title)}</h3>
-        <p class="producer">${esc(s.producer)}<span class="vocal">歌：${esc(vocalText(s))}</span></p>
-        ${big ? `<p class="asof-s">YouTube 再生数・${asOf}時点${isSample ? '（推定を含む見本）' : ''}</p>` : ''}
+        <p class="producer"><span class="by">作曲</span>${esc(s.producer)}</p>
+        <p class="asof-s">歌：${esc(vocalText(s))}${big ? `・${asOf}時点${isSample ? '（推定を含む見本）' : ''}` : ''}</p>
       </div>
     </article>`;
 }
@@ -512,7 +517,9 @@ function tearInteraction(stage, onProgress) {
 async function opening(results, kind) {
   const top = best(results.map((r) => r.song)).rarity;
   // 昇格演出：SR 以上のとき 4 回に 1 回、ひとつ下の色から始めて上がる（出る確率は変わらない）
-  const promo = rank(top) >= R_SR && Math.random() < 0.25;
+  // 単発で SR 以上は、開けてから曲が分かるまでに「再生回数のカウンター」で溜める（昇格演出の代わり）
+  const useCounter = results.length === 1 && rank(top) >= R_SR;
+  const promo = !useCounter && rank(top) >= R_SR && Math.random() < 0.25;
   const shown = promo ? ORDER[rank(top) - 1] : top;
   const stampText = (k) => (k === 'GOD' ? '神確定' : '虹確定');
 
@@ -570,7 +577,9 @@ async function opening(results, kind) {
     await wait(420);
   }
 
-  if (top === 'GOD') {
+  if (useCounter) await countUp(stage, results[0].song, { god: true });
+
+  if (top === 'GOD' && !useCounter) {
     // 最上位だけの演出：暗転 → 金の「GOD」が落ちてくる → 画面が揺れる
     stage.classList.add('god-dark');
     await wait(700);
@@ -595,6 +604,80 @@ async function opening(results, kind) {
   if (results.length === 1) showSingle(stage, results[0], kind);
   else await showTen(stage, results, kind);
 }
+
+/* 再生回数のカウンター：0 から勢いよく増え、ランクの境目を越えるたびに光・揺れ・音。最後に実際の回数で止まる */
+const COUNT_MS = { SR: 1400, SSR: 2000, UR: 2700, LR: 3400, GOD: 4000 }; // GOD でも、開けてから曲が分かるまで約 6 秒
+function liveViews(v) {
+  if (v >= 1e8) return [(v / 1e8).toFixed(2), '億回'];
+  if (v >= 1e4) return [Math.floor(v / 1e4).toLocaleString('ja-JP'), '万回'];
+  return [Math.floor(v).toLocaleString('ja-JP'), '回'];
+}
+async function countUp(stage, song, { scale = 1, god = false } = {}) {
+  const dur = (COUNT_MS[song.rarity] || 1500) * scale;
+  const tiers = [...RARITIES].reverse().filter((r) => r.min <= song.views); // 下の段から、この曲の段まで
+  const el = document.createElement('div');
+  el.className = 'counter';
+  el.innerHTML = `
+    <p class="cnt-k">YOUTUBE VIEWS</p>
+    <p class="cnt-n"><b class="num">0</b><span>回</span></p>
+    <div class="cnt-bar"><span></span></div>
+    <p class="cnt-tier"><span class="rar r-N">…</span><small>再生回数を数えています</small></p>
+    <p class="cnt-skip">タップで飛ばす</p>`;
+  stage.append(el);
+  stage.classList.add('counting');
+  const nEl = $('.cnt-n b', el);
+  const uEl = $('.cnt-n span', el);
+  const tierEl = $('.cnt-tier', el);
+  const bar = $('.cnt-bar span', el);
+  let skip = reduceMotionNow();
+  el.addEventListener('click', () => (skip = true));
+  sfx.tension();
+  const lo = 4; // 1 万回から
+  const hi = Math.log10(song.views);
+  const top = Math.log10(2.5e8);
+  let next = 0;
+  const hit = (t, i, loud) => {
+    tierEl.innerHTML = `<span class="rar r-${t.key}">${t.key}</span><small>${t.label}</small>`;
+    if (!loud) return;
+    tierEl.classList.remove('hit');
+    el.classList.remove('shake');
+    void el.offsetWidth;
+    tierEl.classList.add('hit');
+    if (rank(t.key) >= R_SR) el.classList.add('shake');
+    flashStage(stage, t.key);
+    pulse(0.25 + i * 0.06);
+    sfx.tier(i);
+    buzz(BUZZ.tick);
+    if (t.key === 'GOD' && god) {
+      stage.classList.add('god');
+      sfx.god_hit();
+      buzz(BUZZ.GOD);
+    }
+  };
+  const t0 = performance.now();
+  await new Promise((resolve) => {
+    (function frame(now) {
+      let p = Math.min(1, (now - t0) / dur);
+      if (skip) p = 1;
+      if (import.meta.env.DEV && window.__freezeCount != null) p = Math.min(p, window.__freezeCount); // 確認用（撮影のため止める）
+      const v = p >= 1 ? song.views : 10 ** (lo + (hi - lo) * p ** 1.35);
+      const [a, b] = liveViews(v);
+      nEl.textContent = a;
+      uEl.textContent = b;
+      bar.style.width = `${Math.min(100, ((Math.log10(v) - lo) / (top - lo)) * 100)}%`;
+      const crossed = [];
+      while (next < tiers.length && v >= tiers[next].min) crossed.push([tiers[next], next++]);
+      crossed.forEach(([t, i], j) => hit(t, i, !skip || j === crossed.length - 1));
+      if (p < 1) requestAnimationFrame(frame);
+      else resolve();
+    })(t0);
+  });
+  el.classList.add('done');
+  await wait(skip ? 200 : 450);
+  el.remove();
+  stage.classList.remove('counting');
+}
+const reduceMotionNow = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function closeStage() {
   const stage = $('#stage');
@@ -740,6 +823,7 @@ async function showTen(stage, results, kind) {
       sfx.tension();
       buzz(BUZZ.tear);
       await wait(rr >= R_LR ? 1300 : rr >= R_UR ? 900 : 500);
+      if (rr >= R_SSR) await countUp(stage, r.song, { scale: 0.6 });
       slots[i].classList.remove('charging');
       slots[i].classList.add('flipped');
       sfx.reveal(r.song.rarity);
@@ -774,10 +858,11 @@ async function showTen(stage, results, kind) {
     .map(
       (r, i) => `
       <li><button class="row" type="button" data-row="${i}">
-        <span class="rar r-${r.song.rarity}">${r.song.rarity}</span>
-        <span class="row-main"><span class="row-title">${esc(r.song.title)}</span><span class="row-p">${esc(r.song.producer)}・${esc(vocalText(r.song))}</span></span>
-        <span class="row-views num">${formatViews(r.song.views)}</span>
-        ${r.fresh ? '<span class="new new-inline">NEW</span>' : `<span class="row-shard num">+${r.shards}</span>`}
+        <span class="row-l"><span class="rar r-${r.song.rarity}">${r.song.rarity}</span>${r.fresh ? '<i class="row-tag new-tag">NEW</i>' : `<i class="row-tag num">+${r.shards}</i>`}</span>
+        <span class="row-main">
+          <span class="row-title">${esc(r.song.title)}</span>
+          <span class="row-sub"><span class="row-p">${esc(r.song.producer)}</span><span class="row-views num">${viewsHTML(r.song.views)}</span></span>
+        </span>
       </button></li>`
     )
     .join('');
@@ -909,6 +994,7 @@ function zcell(s) {
       <img src="${thumb(s.id, 'mqdefault')}" alt="" loading="lazy" decoding="async" width="320" height="180" />
       <span class="zname">${esc(s.title)}</span>
       <span class="zp">${esc(s.producer)}</span>
+      <span class="zv num">${formatViews(s.views)}</span>
       ${S.newIds.includes(s.id) ? '<i class="znew">NEW</i>' : ''}
       ${S.owned[s.id] > 1 ? `<span class="zx num">×${S.owned[s.id]}</span>` : ''}
       ${S.fav === s.id ? '<span class="zfav">推し</span>' : ''}

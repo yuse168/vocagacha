@@ -425,3 +425,77 @@ body::after { /* 走査線 */
 .yt-btn { flex: none; min-height: 40px; padding: 0 12px; border: 1px solid var(--cyan); border-radius: 8px; background: rgb(57 243 255 / 0.08); color: var(--cyan); font-weight: 800; font-size: 13px; }
 .yt-btn[data-listen] { border-color: var(--magenta); color: #fff; background: var(--magenta); box-shadow: var(--glow-m); }
 .yt-btn[aria-pressed='true'] { border-color: var(--ink-3); color: var(--ink-3); }
+
+/* =========================================================
+ * 再生回数・曲名・作曲者をいちばん目立たせる
+ * ========================================================= */
+.card .obi { padding: 6px 14px; align-items: center; }
+.card .rar-text { font-size: 20px; }
+.card .obi-views { display: flex; align-items: baseline; gap: 2px; font-size: 15px; color: var(--ink-2); text-shadow: none; }
+.card .obi-views b { font-size: 34px; font-weight: 900; line-height: 1.05; color: #fff; letter-spacing: 0; text-shadow: 0 0 12px var(--c), 0 2px 0 #000; }
+.card .obi-views .unit { font-weight: 800; color: var(--ink); }
+.skin-frames .card .jacket, .skin-frames .result-one .card .jacket, .skin-frames .big-reveal .card .jacket { width: 84%; margin-top: 8px; }
+.card .meta, .skin-frames .card .meta, .skin-frames .result-one .card .meta { padding: 8px 14px 12px; text-align: center; }
+.card .song, .skin-frames .result-one .song { font-size: 25px; line-height: 1.3; color: #fff; }
+.card .producer, .skin-frames .card .producer { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 4px 0 0; font-size: 18px; font-weight: 800; color: var(--ink); }
+.producer .by { padding: 0 6px; border: 1px solid var(--line); border-radius: 3px; font-family: var(--f-num); font-size: 10px; font-weight: 600; letter-spacing: 0.08em; line-height: 18px; color: var(--cyan); }
+.card .asof-s { margin: 4px 0 0; font-size: 11px; color: var(--ink-3); }
+
+/* 10 連の一覧 */
+.row { min-height: 60px; gap: 10px; }
+.row-title { font-size: 16px; color: #fff; }
+.row-p { font-size: 13px; font-weight: 700; color: var(--ink); }
+.row-views { font-size: 17px; font-weight: 900; color: var(--cyan); text-shadow: 0 0 8px rgb(57 243 255 / 0.5); }
+.row .new-inline { padding: 0 6px; font-size: 11px; }
+
+/* 図鑑 */
+.zname { font-size: 13px; color: #fff; }
+.zp { font-size: 12px; font-weight: 700; color: var(--ink-2); }
+.zv { padding: 0 8px; font-size: 13px; font-weight: 900; color: var(--cyan); }
+
+/* =========================================================
+ * 再生回数のカウンター（SR 以上）
+ * ========================================================= */
+.counter {
+  position: fixed; left: 0; right: 0; top: 0; bottom: calc(var(--tab-h) + var(--sab)); z-index: 3;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center;
+  background: radial-gradient(60% 40% at 50% 45%, rgb(57 243 255 / 0.12), rgb(3 4 10 / 0.75) 75%);
+  animation: cnt-in 0.2s ease-out both;
+}
+@keyframes cnt-in { from { opacity: 0; } }
+.counter.done .cnt-n b { animation: cnt-stop 0.4s cubic-bezier(.2,.8,.3,1.4); }
+@keyframes cnt-stop { from { transform: scale(1.25); } }
+.cnt-k { margin: 0; font-family: var(--f-num); font-size: 12px; letter-spacing: 0.2em; color: var(--cyan); }
+.cnt-n { margin: 0; display: flex; align-items: baseline; gap: 6px; }
+.cnt-n b { min-width: 4ch; font-size: 68px; font-weight: 900; line-height: 1; color: #fff; text-align: right; text-shadow: -3px 0 var(--magenta), 3px 0 var(--cyan), 0 0 26px rgb(57 243 255 / 0.6); }
+.cnt-n span { font-size: 24px; font-weight: 800; color: var(--ink); }
+.cnt-bar { width: 76%; height: 12px; border-radius: 2px; overflow: hidden; background: repeating-linear-gradient(90deg, rgb(255 255 255 / 0.08) 0 6px, transparent 6px 8px), #02040a; }
+.cnt-bar span { display: block; width: 0; height: 100%; background: repeating-linear-gradient(90deg, var(--cyan) 0 6px, transparent 6px 8px); box-shadow: 0 0 12px var(--cyan); }
+.cnt-tier { margin: 8px 0 0; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.cnt-tier .rar { min-width: 96px; font-size: 24px; line-height: 40px; }
+.cnt-tier small { font-size: 13px; color: var(--ink-2); }
+.cnt-tier.hit .rar { animation: tier-hit 0.45s cubic-bezier(.2,.8,.3,1.4); }
+@keyframes tier-hit { from { transform: scale(1.9); filter: brightness(2.2); } }
+.counter.shake { animation: cnt-shake 0.25s linear; }
+@keyframes cnt-shake { 25% { transform: translate(-6px, 3px); } 50% { transform: translate(6px, -3px); } 75% { transform: translate(-3px, -2px); } }
+.cnt-skip { position: absolute; bottom: 24px; margin: 0; font-size: 12px; color: var(--ink-3); }
+.stage.counting .stage-pack, .stage.counting .stamp, .stage.counting .stage-hint, .stage.counting .eq-stage { opacity: 0; transition: opacity 0.25s; }
+.stage.counting .flash { z-index: 5; }
+@media (prefers-reduced-motion: reduce) { .counter, .counter.shake, .cnt-tier.hit .rar { animation: none; } }
+/* カウンター中の GOD は、上のほうで一瞬だけ（数字を隠さない） */
+.stage.counting .god-slam { top: 9%; font-size: 72px; }
+.stage.counting.god .god-slam { animation: god-flash 1.2s cubic-bezier(.3,1.4,.4,1) forwards; }
+@keyframes god-flash { 0% { opacity: 0; transform: scale(3); } 25% { opacity: 1; transform: scale(1); } 75% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(1.15); } }
+.stage.counting .stamp { display: none; }
+/* 10 連の一覧：1 行目に曲名を広く、2 行目に作曲者と再生回数 */
+.row { align-items: center; padding: 8px 12px; }
+.row-l { flex: none; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 52px; }
+.row-l .rar { width: 52px; }
+.row-tag { font-style: normal; font-size: 10px; font-weight: 800; line-height: 16px; color: var(--ink-3); }
+.row-tag.new-tag { padding: 0 6px; border-radius: 3px; background: var(--magenta); color: #fff; font-family: var(--f-num); letter-spacing: 0.06em; }
+.row-main { gap: 2px; }
+.row-title { font-size: 17px; }
+.row-sub { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; min-width: 0; }
+.row-sub .row-p { flex: 1; min-width: 0; }
+.row-views { flex: none; font-size: 13px; color: var(--ink-2); text-shadow: none; }
+.row-views b { font-size: 19px; color: var(--cyan); text-shadow: 0 0 8px rgb(57 243 255 / 0.5); margin-right: 1px; }
