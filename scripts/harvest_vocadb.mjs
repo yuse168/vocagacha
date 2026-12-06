@@ -7,6 +7,9 @@ import { readVocals } from './vocals.mjs';
 
 const GOAL = Number(process.argv[2] || 1100);
 const CAP = Number(process.argv[3] || 12);
+// イベント用（追加待ちの曲）：MIN_VIEWS=50000 OUT=event_pool_vocadb.json のように変える
+const MIN_VIEWS = Number(process.env.MIN_VIEWS || 100_000);
+const OUT = process.env.OUT || 'candidates5.json';
 const key = process.env.YOUTUBE_API_KEY;
 if (!key) {
   console.error('YOUTUBE_API_KEY が環境変数にありません。');
@@ -134,7 +137,7 @@ for (const s of raw) {
   const t = v.snippet.title;
   if (/- Topic$/.test(v.snippet.channelTitle)) skip('自動生成の Topic');
   else if (!v.status.embeddable) skip('埋め込み不可');
-  else if (views < 100_000) skip('10万回未満');
+  else if (views < MIN_VIEWS) skip(`${MIN_VIEWS / 10000}万回未満`);
   else if (sec(v.contentDetails.duration) < 90 || sec(v.contentDetails.duration) > 600) skip('短い・長い');
   else if (NG.test(t)) skip('タイトルが歌ってみた・ライブなど');
   else {
@@ -183,8 +186,7 @@ const add = (s) => {
   seen.add(k);
   haveIds.add(s.id);
   count[pN(s.producer)] = (count[pN(s.producer)] || 0) + 1;
-  const { views, ...rest } = s;
-  picked.push(rest);
+  picked.push(s); // views も残す（イベント用のデータで使う）
 };
 const years = [...byYear.keys()].sort();
 const idx = Object.fromEntries(years.map((y) => [y, 0]));
@@ -202,7 +204,7 @@ while (picked.length < GOAL) {
   }
   if (!any) break;
 }
-writeFileSync(new URL('../data/candidates5.json', import.meta.url), JSON.stringify(picked, null, 1) + '\n');
+writeFileSync(new URL(`../data/${OUT}`, import.meta.url), JSON.stringify(picked, null, 1) + '\n');
 const ey = {};
 for (const s of picked) ey[s.year] = (ey[s.year] || 0) + 1;
 console.log(`選んだ ${picked.length} 曲・P ${new Set(picked.map((s) => s.producer)).size} 人・YouTube ${units} 単位`);

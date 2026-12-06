@@ -19,7 +19,7 @@ const read = (f) => {
     return [];
   }
 };
-const list = [...read('sample_songs.json'), ...read('candidates.json'), ...read('candidates2.json'), ...read('candidates3.json'), ...read('candidates4.json'), ...read('candidates5.json')];
+const list = [...read('sample_songs.json'), ...read('candidates.json'), ...read('candidates2.json'), ...read('candidates3.json'), ...read('candidates4.json'), ...read('candidates5.json'), ...read('candidates6.json')]; // candidates6 はイベント達成後にできる
 const manual = (() => {
   try {
     return JSON.parse(readFileSync(new URL('../data/vocals_manual.json', import.meta.url), 'utf8'));

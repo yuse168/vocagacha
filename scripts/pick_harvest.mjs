@@ -107,6 +107,19 @@ for (const s of [...existing]) {
 }
 const haveIds = new Set(existing.map((s) => s.id));
 
+// イベント用（追加待ちの曲）：EVENT_EXTRA=event_pool_vocadb.json OUT=event_pool_channels.json
+// いま入っている曲（src/data/songs.json）と、先に選んだ追加待ちの曲を、重なりと P の上限の数に入れる
+const EVENT_EXTRA = process.env.EVENT_EXTRA ? read(process.env.EVENT_EXTRA) : null;
+if (EVENT_EXTRA) {
+  seen.clear();
+  for (const k of Object.keys(count)) delete count[k];
+  for (const s of [...songsNow.filter((x) => x.views >= 100_000), ...EVENT_EXTRA]) {
+    seen.add(`${norm(s.title)}|${pNorm(s.producer)}`);
+    count[s.producer] = (count[s.producer] || 0) + 1;
+  }
+  for (const s of [...songsNow, ...EVENT_EXTRA]) haveIds.add(s.id);
+}
+
 const picked = [];
 const skipped = {};
 const skip = (why) => (skipped[why] = (skipped[why] || 0) + 1);
@@ -115,7 +128,7 @@ function tryAdd(s) {
   const k = `${norm(s.title)}|${pNorm(s.producer)}`;
   if (!norm(s.title)) return skip('曲名が取れない');
   if (seen.has(k)) return skip('同じ曲が既にある');
-  if ((count[s.producer] || 0) >= CAP) return skip('P の上限 8 曲');
+  if ((count[s.producer] || 0) >= CAP) return skip(`P の上限 ${CAP} 曲`);
   seen.add(k);
   haveIds.add(s.id);
   count[s.producer] = (count[s.producer] || 0) + 1;
@@ -190,7 +203,7 @@ while (picked.length < GOAL) {
     if (round < list.length) {
       any = true;
       const { views, ...s } = list[round];
-      tryAdd(s);
+      tryAdd(EVENT_EXTRA ? { ...s, views } : s); // 追加待ちの曲は再生数も持っておく
       if (picked.length >= GOAL) break;
     }
   }
@@ -198,7 +211,7 @@ while (picked.length < GOAL) {
   round++;
 }
 
-writeFileSync(new URL('../data/candidates4.json', import.meta.url), JSON.stringify(picked, null, 1) + '\n');
+writeFileSync(new URL(`../data/${process.env.OUT || 'candidates4.json'}`, import.meta.url), JSON.stringify(picked, null, 1) + '\n');
 const ps = new Set(picked.map((s) => s.producer));
 console.log(`選んだ ${picked.length} 曲（手 ${picked.filter((s) => s.source === 'hand').length}・チャンネル ${picked.filter((s) => s.found === 'channel').length}）、P ${ps.size} 人、曲名要確認 ${picked.filter((s) => s.titleCheck).length}`);
 console.log('外した', skipped);

@@ -119,6 +119,27 @@ npm run deploy:cf        # --mode cloudflare でビルドし、vocagacha に出�
   3. 提案フォームの KV と一緒に `npm run deploy:cf`。
   - 今の合計を見る：`npx wrangler@4 d1 execute vocagacha --remote --command "SELECT * FROM event_total"`
 
+### イベントの追加待ちの曲（`data/event_pool.json`、3,000 曲）
+
+- 達成まで公開しない。サイトが読むのは `public/songs.json` だけで、このファイルは読まない（`build_data.mjs` も使わない）。
+- 基準は本編と同じ（公式の動画、人の歌い手と合作を除く、1 人の P は本編と合わせて 12 曲まで）で、**再生回数の下限だけ 5 万回**。
+- 作り方（2026-12-06）：
+  1. `MIN_VIEWS=50000 OUT=event_pool_vocadb.json node scripts/harvest_vocadb.mjs 99999 12`（VocaDB、videos.list 約 385 単位）
+  2. `MIN_VIEWS=50000 REUSE_RAW=1 node scripts/harvest_channels.mjs`（前に取った公式チャンネルの一覧を使い、API は使わない）
+  3. `EVENT_EXTRA=event_pool_vocadb.json OUT=event_pool_channels.json node scripts/pick_harvest.mjs 99999 12`
+  4. `node scripts/build_event_pool.mjs 3000`（年ごとに均して 3,000 曲。製品のデモ動画などは外す）
+- 中身：3,000 曲・P 1,196 人。ランクは N（5 万〜10 万回）1,006・N 1,092・R 627・HR 208・SR 52・SSR 12・UR 3。年代は 2007-10：51・2011-14：293・2015-18：579・2019-22：917・2023-26：1,160。不確かなボーカル 796 曲。
+
+### イベントの曲を公開する（達成したら、人が確かめてから。自動ではつながない）
+
+自動でつなぐと、確かめていない 3,000 曲がそのまま出る・いたずらで合計が増えたときに止められないので、**手で公開する**。
+
+1. 達成を確かめる：`npx wrangler@4 d1 execute vocagacha --remote --command "SELECT * FROM event_total"`（画面のメーターが金色になり「追加準備中」と出ている）。Leica からゆせさんに知らせ、公開してよいか返事をもらう。
+2. `node scripts/release_event.mjs` → `data/candidates6.json` ができる（もうあれば止まる）。
+3. `src/rarity.js` の N の `min` を `50_000`、`label` を `'5万回〜'` にする（いまの曲のランクは変わらない。5 万〜10 万回の曲が N の下に入る）。
+4. `npm run data:fetch`（再生数を取り直す。約 120 単位）→ ランクの割合と新しいボーカル別パックを確かめる（新しいパックは `src/game.js` の FIXED の後ろに足す）。
+5. `npm run build` → 確かめて push（pages.dev なら `npm run deploy:cf`）。メーターの文言を「追加しました」にする。
+
 ## 当たった曲の自動再生（`src/player.js`）
 
 - YouTube 公式の埋め込み（IFrame Player API、youtube-nocookie）だけを使う。音源はダウンロードしない。プレイヤーは画面に見える大きさ（高さ 200px 以上）で出す。

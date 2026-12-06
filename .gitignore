@@ -12,3 +12,5 @@ public/songs.json
 data/harvest_raw.json
 data/harvest.json
 data/vocadb_raw.json
+data/event_pool_vocadb.json
+data/event_pool_channels.json

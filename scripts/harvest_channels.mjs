@@ -5,7 +5,7 @@
 // 3) 動画の詳細（再生数・長さ・タイトル・説明文）を videos.list でまとめて取る
 // 4) 歌ってみた・ライブ・Shorts・告知・カラオケなどを外し、ボーカルのクレジットがある 10 万回以上の曲だけ残す
 // 出力：data/harvest.json（候補と、外した理由の数）。ここではまだ採用しない（pick_harvest.mjs で選ぶ）。
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { readVocals } from './vocals.mjs';
 
 const key = process.env.YOUTUBE_API_KEY;
@@ -42,10 +42,16 @@ const existing = [
   ...read('cand_2007_2010.json'), ...read('cand_2011_2014.json'), ...read('cand_2015_2018.json'), ...read('cand_2019_2022.json'), ...read('cand_2023_2026.json'),
 ];
 const haveIds = new Set(existing.map((s) => s.id));
+// イベント用：MIN_VIEWS=50000 で下限を変える。REUSE_RAW=1 なら、前に取った data/harvest_raw.json を使い API を呼ばない
+const MIN_VIEWS = Number(process.env.MIN_VIEWS || 100_000);
+const RAWF = new URL('../data/harvest_raw.json', import.meta.url);
+const reuse = process.env.REUSE_RAW === '1' && existsSync(RAWF);
+const cached = reuse ? JSON.parse(readFileSync(RAWF, 'utf8')) : null;
 
 // 1) チャンネル → P 名
 const chan = new Map(); // channelId → { title, producers: Map(name→count) }
-for (let i = 0; i < existing.length; i += 50) {
+if (cached) for (const [k, title, prods] of cached.chan) chan.set(k, { title, producers: new Map(prods) });
+for (let i = 0; !cached && i < existing.length; i += 50) {
   const ids = existing.slice(i, i + 50).map((s) => s.id);
   const j = await api('videos', { part: 'snippet', id: ids.join(','), maxResults: 50 });
   for (const v of j.items || []) {
@@ -58,8 +64,8 @@ for (let i = 0; i < existing.length; i += 50) {
 console.log(`チャンネル ${chan.size} 個（${units} 単位）`);
 
 // 2) アップロード一覧
-const uploads = []; // { id, channelId }
-for (const [cid] of chan) {
+const uploads = cached ? cached.uploads : []; // { id, channelId }
+for (const [cid] of cached ? [] : chan) {
   let token = '';
   let pages = 0;
   do {
@@ -73,8 +79,8 @@ console.log(`投稿 ${uploads.length} 本（${units} 単位）`);
 
 // 3) 詳細
 const fresh = uploads.filter((u) => !haveIds.has(u.id));
-const vids = [];
-for (let i = 0; i < fresh.length; i += 50) {
+const vids = cached ? cached.vids : [];
+for (let i = 0; !cached && i < fresh.length; i += 50) {
   const part = fresh.slice(i, i + 50);
   const j = await api('videos', { part: 'snippet,statistics,contentDetails,status', id: part.map((u) => u.id).join(','), maxResults: 50 });
   for (const v of j.items || []) vids.push(v);
@@ -82,7 +88,7 @@ for (let i = 0; i < fresh.length; i += 50) {
 console.log(`詳細 ${vids.length} 本（${units} 単位）`);
 
 const upOwner = new Map(uploads.map((u) => [u.id, u.channelId]));
-writeFileSync(new URL('../data/harvest_raw.json', import.meta.url), JSON.stringify({ chan: [...chan].map(([k, v]) => [k, v.title, [...v.producers]]), uploads, vids }));
+if (!cached) writeFileSync(RAWF, JSON.stringify({ chan: [...chan].map(([k, v]) => [k, v.title, [...v.producers]]), uploads, vids }));
 // 4) 絞り込み
 const NG = /歌ってみた|歌わせて|cover|カバー|ライブ|live\b|生放送|配信|shorts?\b|#shorts|teaser|ティザー|告知|予告|trailer|xfd|クロスフェード|crossfade|試聴|digest|ダイジェスト|off ?vocal|instrumental|inst\.|karaoke|カラオケ|本人歌唱|self ?cover|歌いました|sung by|メドレー|medley|remix|リミックス|弾いてみた|叩いてみた|踊ってみた|piano ver|acoustic|アコースティック|english ver|英語版|lyric video|リリックビデオ|making|メイキング|interview|インタビュー|コメント|トーク|talk|お知らせ|発売|アルバム|album|ep\b|full ?album|作業用|耐久|loop|ループ|\b1 ?hour|chorus ver|合唱/i;
 const reasons = {};
@@ -97,7 +103,7 @@ for (const v of vids) {
   const views = Number(v.statistics.viewCount || 0);
   let why = null;
   if (!v.status.embeddable) why = '埋め込み不可';
-  else if (views < 100_000) why = '10万回未満';
+  else if (views < MIN_VIEWS) why = `${MIN_VIEWS / 10000}万回未満`;
   else if (sec < 90) why = '短い（Shorts・告知）';
   else if (sec > 600) why = '長い（ライブ・まとめ）';
   else if (NG.test(t)) why = 'タイトルが歌ってみた・ライブ・告知など';
