@@ -13,6 +13,7 @@ import { buzz, BUZZ, confetti, flyTo, holo, wait } from './fx.js';
 import { equalizer, waveform, pulse } from './viz.js';
 import { loadYT, mountPlayer, pauseCurrent } from './player.js';
 import './vocalo.css';
+import './desktop.css';
 import { saveResultImage, saveProfileImage } from './shareImage.js';
 
 const SITE_NAME = 'ボカロ曲ガチャ';
@@ -164,13 +165,50 @@ function packInner(pack = packOf(S.pack)) {
     </span>`;
 }
 
+/** PC の右の欄：かけら・次の解放・最近引いた曲（スマホでは隠す。中身はスマホの下の帯や図鑑にもある） */
+function sidePanelHTML() {
+  const u = nextUnlock();
+  const recent = (S.recent || []).map((id) => byId.get(id)).filter(Boolean).slice(0, 8);
+  return `
+    <aside class="side-r">
+      <div class="side-box">
+        <p class="pc-h">かけら</p>
+        <p class="side-shards num">${S.shards.toLocaleString('ja-JP')}</p>
+        ${
+          u
+            ? `<p class="side-next">次の解放 <b>${esc(u.name)}</b><span class="num">${Math.min(S.shards, u.cost)} / ${u.cost}</span></p>
+               <div class="gauge ${S.shards >= u.cost ? 'full' : ''}"><span style="width:${Math.min(100, (S.shards / u.cost) * 100)}%"></span></div>
+               <button class="btn btn-unlock side-unlock" type="button" ${S.shards >= u.cost ? '' : 'disabled'}>${S.shards >= u.cost ? '解放する' : `あと ${u.cost - S.shards}`}</button>`
+            : '<p class="side-next">すべて解放しました</p>'
+        }
+      </div>
+      <div class="side-box">
+        <p class="pc-h">最近引いた曲</p>
+        ${
+          recent.length
+            ? `<ol class="recent">${recent
+                .map(
+                  (s) => `<li><button type="button" class="recent-item" data-id="${s.id}">
+                    <img src="${thumb(s.id, 'mqdefault')}" alt="" loading="lazy" width="96" height="54" />
+                    <span class="recent-main"><b>${esc(s.title)}</b><small>${esc(s.producer)}</small></span>
+                    <span class="rar r-${s.rarity}">${s.rarity}</span>
+                  </button></li>`
+                )
+                .join('')}</ol>`
+            : '<p class="side-empty">まだありません</p>'
+        }
+      </div>
+    </aside>`;
+}
+
 function renderGacha() {
   const pack = packOf(S.pack);
   const pu = game.pickup;
   const puN = pu ? pack.songs.filter((s) => s.producer === pu).length : 0;
   const next = nextUnlock();
   $('#v-gacha').innerHTML = `
-    <canvas class="eq eq-home" aria-hidden="true"></canvas>
+    <div class="col c-eq"><canvas class="eq eq-home" aria-hidden="true"></canvas></div>
+    <div class="col c-left"><p class="pc-h">ガチャを選ぶ</p>
     <div class="banners" role="tablist" aria-label="ガチャを選ぶ">
       ${packs
         .map((p, i) => {
@@ -186,7 +224,8 @@ function renderGacha() {
           </button>`;
         })
         .join('')}
-    </div>
+    </div></div>
+    <div class="col c-main">
     <button class="pack" id="pack" type="button" aria-label="1曲引く" style="${packStyle(pack.key)}">${packInner(pack)}</button>
     <p class="pack-hint">引いたら、<b>帯を指で右へなぞって</b>開ける</p>
 
@@ -195,7 +234,11 @@ function renderGacha() {
         ? `<p class="pickup"><span class="pickup-tag">今日のピックアップ</span><b>${esc(pu)}</b><span class="pickup-note">${puN ? `このパックに ${puN} 曲・3 倍出やすい` : 'このパックには入っていません'}</span></p>`
         : ''
     }
+    <p class="kbd-hint"><kbd>Space</kbd> 1曲引く　<kbd>Enter</kbd> 10連　<kbd>Esc</kbd> とじる</p>
+    </div>
 
+    <div class="col c-right">
+    ${sidePanelHTML()}
     <section class="meters">
       <div class="meter-row"><span>${PITY_TIER} 以上確定まで</span><b class="num">あと ${PITY - S.pity} 回</b></div>
       <div class="bar" role="img" aria-label="天井まで ${S.pity} / ${PITY}"><span style="width:${(S.pity / PITY) * 100}%"></span></div>
@@ -216,6 +259,7 @@ function renderGacha() {
     </details>
     <p class="asof">YouTube 再生数・${asOf}時点${isSample ? '（見本データ：再生数は推定を含む）' : ''}</p>
     <p class="legal-short">非公式ファンサイトです。曲・MV・サムネイルの権利は各作者と権利者にあります。ボーカル名は文字だけで表示しています。<button type="button" class="link" id="about-link">このサイトについて</button></p>
+    </div>
   `;
   $('#pack').addEventListener('click', () => startDraw('single'));
   equalizer($('.eq-home'), { bars: 32 });
@@ -226,6 +270,9 @@ function renderGacha() {
 }
 
 $('#v-gacha').addEventListener('click', (e) => {
+  if (e.target.closest('.side-unlock')) return doUnlock();
+  const ri = e.target.closest('.recent-item');
+  if (ri) return openDetail(byId.get(ri.dataset.id));
   const c = e.target.closest('[data-pack]');
   if (!c) return;
   const key = c.dataset.pack;
@@ -447,6 +494,9 @@ async function startDraw(kind) {
   const results = game.draw(kind, pack); // 図鑑の NEW の数は、開封を見せ終わってから更新する
   if (!results) return;
   if (S.music !== false) loadYT().catch(() => {}); // このタップを起点にプレイヤーを読み込み始める
+  // 最近引いた曲（PC の右の欄）
+  S.recent = [...new Set([...results.map((r) => r.song.id).reverse(), ...(S.recent || [])])].slice(0, 12);
+  save();
   busy = true;
   sfx.tap();
   try {
@@ -1280,6 +1330,40 @@ function openAbout() {
     </div>
     <div class="sheet-actions"><button class="btn btn-quiet" data-close type="button">とじる</button></div>`);
 }
+
+/* ---------- キーボード（PC）：Space 1曲／進める、Enter 10連、Esc とじる ---------- */
+document.addEventListener('keydown', (e) => {
+  if (e.target.closest?.('input, textarea, select') || e.ctrlKey || e.metaKey || e.altKey) return;
+  const stage = $('#stage');
+  const sheet = $('#sheet');
+  if (e.key === 'Escape') {
+    if (!sheet.hidden) closeSheet();
+    else if (!stage.hidden && $('[data-act="close"]', stage)) closeStage();
+    else if (!stage.hidden && $('#unlock-close', stage)) $('#unlock-close', stage).click();
+    return;
+  }
+  if (e.key !== ' ' && e.key !== 'Enter') return;
+  if (e.target.closest?.('button, a') && e.key === 'Enter') return; // フォーカス中のボタンは、そのボタンの動きに任せる
+  if (!sheet.hidden) return;
+  e.preventDefault();
+  if (!stage.hidden) {
+    // 開封中は、スペースでも Enter でも「先へ進める」
+    const step = $('.counter', stage) || $('.big-reveal', stage) || $('#skip', stage);
+    if (step) return step.click();
+    if ($('.stage-hint', stage)) {
+      const o = { clientX: 100, clientY: 300, bubbles: true };
+      stage.dispatchEvent(new PointerEvent('pointerdown', o));
+      stage.dispatchEvent(new PointerEvent('pointerup', o));
+      return;
+    }
+    const again = $('[data-act="again"]', stage);
+    if (again && e.key === ' ') return again.click();
+    return;
+  }
+  if (tab !== 'gacha') return;
+  if (e.key === ' ') startDraw('single');
+  else $('#btn-ten').click();
+});
 
 /* ---------- 起動 ---------- */
 function boot() {

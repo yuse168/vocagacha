@@ -1,0 +1,198 @@
+/* PC（横長の画面）用。スマホの見た目は変えない：ここの規則は 1024px 以上だけ。
+ * スマホでは .col は「無いもの」として扱い（display: contents）、PC だけ 3 列の格子にする。 */
+.col { display: contents; }
+.side-r, .kbd-hint, .pc-h { display: none; }
+
+@media (min-width: 1024px) {
+  :root:root:root:root { --tab-h: 0px; }
+
+  /* ---------- 背景：横長でも途切れない（ぼかした同じ絵を後ろに敷く） ---------- */
+  html::before {
+    content: ''; position: fixed; inset: -60px; z-index: -2; pointer-events: none;
+    background: var(--img-bg, none) center / cover no-repeat; filter: blur(32px) brightness(0.45) saturate(1.2);
+  }
+  .skin-pack body {
+    background:
+      linear-gradient(90deg, #05060d 0, transparent 18%, transparent 82%, #05060d 100%) center / min(100vw, 1400px) 100% no-repeat fixed,
+      radial-gradient(70% 60% at 50% 45%, rgb(5 6 13 / 0.6), rgb(5 6 13 / 0.2) 75%) fixed,
+      var(--img-bg) center top / auto 100vh no-repeat fixed;
+    background-color: transparent;
+  }
+  html { background: #05060d; }
+
+  /* ---------- 上の帯とタブ：タブは上の中央へ ---------- */
+  .top { padding: 10px 24px; }
+  .logo { font-size: 22px; }
+  .tabbar {
+    top: 0; bottom: auto; left: 50%; right: auto; transform: translateX(-50%); z-index: 31;
+    width: 420px; height: 54px; padding: 0; border: 0; background: transparent;
+  }
+  .tabbar button { flex-direction: row; gap: 8px; font-size: 14px; }
+  .tabbar button[aria-current]::before { top: auto; bottom: 0; }
+  .badge { top: 6px; left: auto; right: 12px; }
+  .toasts { top: 70px; }
+
+  /* ---------- ホーム：左にガチャの一覧、中央にパックとボタン、右にかけら・解放・最近の曲 ---------- */
+  .view { max-width: 1440px; padding: 24px 32px 40px; }
+  #v-gacha {
+    display: grid; gap: 0 32px; align-items: start; text-align: left;
+    grid-template-columns: 320px minmax(400px, 1fr) 320px;
+    grid-template-areas: 'left eq right' 'left main right';
+    padding-bottom: calc(var(--dock-h) + 32px);
+  }
+  #v-gacha .col { display: block; }
+  .c-left { grid-area: left; }
+  .c-eq { grid-area: eq; }
+  .c-main { grid-area: main; text-align: center; }
+  .c-right { grid-area: right; }
+  .pc-h { display: block; margin: 0 0 10px; font-family: var(--f-num); font-size: 12px; letter-spacing: 0.16em; color: var(--cyan); }
+  .side-box .pc-h { margin-bottom: 6px; }
+
+  .c-left .banners { display: flex; flex-direction: column; gap: 10px; overflow: visible; margin: 0; padding: 0; scroll-snap-type: none; }
+  .c-left .banner { min-height: 92px; }
+  .c-left .banner-title { font-size: 20px; }
+
+  .eq-home { height: 56px; margin: 0 0 8px; }
+  .skin-pack .pack { width: 460px; height: 286px; margin-top: 24px; }
+  .skin-pack .pack .pack-name { font-size: 18px; margin-bottom: -26px; }
+  .pack-hint { margin-top: 40px; }
+  .kbd-hint { display: block; margin: 14px 0 0; font-size: 13px; color: var(--ink-3); }
+  kbd {
+    display: inline-block; min-width: 2em; padding: 0 6px; margin: 0 2px; border: 1px solid var(--line); border-radius: 4px;
+    background: #0b1020; font-family: var(--f-num); font-size: 11px; line-height: 20px; color: var(--cyan); text-align: center;
+  }
+
+  .side-r { display: grid; gap: 16px; margin-bottom: 16px; }
+  .side-box { padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: rgb(11 16 32 / 0.92); }
+  .side-shards { margin: 0; font-size: 40px; line-height: 1.1; color: var(--cyan); text-shadow: var(--glow-c); }
+  .side-next { display: flex; align-items: baseline; gap: 8px; margin: 10px 0 6px; font-size: 13px; color: var(--ink-2); }
+  .side-next b { color: var(--ink); font-size: 15px; }
+  .side-next .num { margin-left: auto; }
+  .side-unlock { width: 100%; margin-top: 10px; }
+  .recent { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .recent-item {
+    display: flex; align-items: center; gap: 10px; width: 100%; padding: 4px; border: 1px solid transparent; border-radius: 8px;
+    background: transparent; text-align: left; color: var(--ink);
+  }
+  .recent-item img { flex: none; width: 80px; height: 45px; object-fit: cover; border-radius: 4px; }
+  .recent-main { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3; }
+  .recent-main b { font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .recent-main small { font-size: 11px; color: var(--ink-2); }
+  .recent-item .rar { flex: none; min-width: 40px; font-size: 10px; line-height: 18px; }
+  .side-empty { margin: 0; font-size: 13px; color: var(--ink-3); }
+  .c-right .meters { margin-top: 0; }
+  .c-right .asof, .c-right .legal-short { text-align: left; }
+
+  /* 下の帯：中央の列の下に固定。次の解放は右の欄にあるので隠す */
+  .dock { max-width: 560px; padding: 12px 0 20px; background: linear-gradient(180deg, rgb(5 6 13 / 0), rgb(5 6 13 / 0.9) 30%); }
+  .dock .goal { display: none; }
+  .dock .btn { min-height: 68px; font-size: 20px; }
+
+  /* ---------- 開封の画面 ---------- */
+  .stage { bottom: 0; }
+  .skin-pack .stage-pack { width: 620px; height: 385px; }
+  .stage-hint { top: calc(42% + 240px); font-size: 20px; }
+  .stage-wave { height: 120px; top: calc(42% - 60px); }
+  .eq-stage { height: 90px; left: 10%; right: 10%; width: 80%; }
+  .stamp { top: calc(42% - 260px); font-size: 40px; }
+  .god-slam { font-size: 200px; }
+  .stage.counting .god-slam { font-size: 140px; top: 7%; }
+  .cnt-k { font-size: 16px; }
+  .cnt-n b { font-size: 140px; }
+  .cnt-n span { font-size: 40px; }
+  .cnt-bar { width: 50%; height: 16px; }
+  .cnt-tier .rar { min-width: 140px; font-size: 34px; line-height: 56px; }
+  .cnt-tier small { font-size: 16px; }
+  .fx-light { width: 100vw; height: 35vw; margin: -17.5vw 0 0 -50vw; }
+
+  /* 単発の結果：左に大きなカード、右にプレイヤーとボタン */
+  .result { max-width: 1180px; padding: 28px 32px 32px; }
+  .result-one {
+    display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 16px 32px; align-items: start;
+    grid-template-areas: 'label label' 'card player' 'card gain' 'card actions';
+  }
+  .result-one > .result-label { grid-area: label; font-size: 26px; }
+  .result-one > .card { grid-area: card; max-width: none !important; width: 100%; margin: 0; }
+  .result-one > .player { grid-area: player; margin: 0; }
+  .result-one > .gain { grid-area: gain; margin: 0; }
+  .result-one > .stage-actions { grid-area: actions; margin: 0; padding: 0; }
+  .result-one .card .jacket { width: 90% !important; }
+  .card .obi-views b { font-size: 54px; }
+  .card .obi-views { font-size: 22px; }
+  .card .rar-text { font-size: 28px; }
+  .card .song, .skin-frames .result-one .song { font-size: 38px; }
+  .card .producer, .skin-frames .card .producer { font-size: 26px; }
+  .card .asof-s { font-size: 13px; }
+  .yt-box { min-height: 0; }
+
+  /* 10 連：5×2 の格子で一度に。下は左にプレイヤー、右に一覧 */
+  .result-ten { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 32px; align-items: start; }
+  .result-ten > .result-label, .result-ten > .grid10, .result-ten > .ten-bottom { grid-column: 1 / -1; }
+  .result-ten > .gain { grid-column: 1; grid-row: 3; margin: 0; }
+  .result-ten > .ten-now { grid-column: 1; grid-row: 4; margin: 0; }
+  .result-ten > .player { grid-column: 1; grid-row: 5; margin: 0; }
+  .result-ten > .stage-actions { grid-column: 1; grid-row: 6; margin: 0; padding: 0; }
+  .result-ten > .ten-list { grid-column: 2; grid-row: 3 / span 5; margin: 0; }
+  .grid10 { grid-template-columns: repeat(5, 1fr); gap: 14px; }
+  .slot-rar { font-size: 14px !important; line-height: 22px !important; }
+  .big-reveal .card { width: min(100%, 640px); }
+
+  /* 解放の演出 */
+  .unlock-box { width: 480px; padding: 32px 24px; }
+  .unlock-name { font-size: 44px; }
+
+  /* ---------- 図鑑・プロフィール ---------- */
+  #v-zukan { max-width: 1280px; }
+  .zgrid { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+  .zhead { display: grid; grid-template-columns: 1fr 360px; gap: 4px 24px; align-items: end; }
+  .zhead .seg { grid-column: 2; grid-row: 1 / span 3; }
+  #v-me { max-width: 900px; }
+  .badges { grid-template-columns: repeat(2, 1fr); }
+
+  /* シート：下から出す代わりに中央のパネル */
+  .sheet-body { top: 50%; bottom: auto; left: 50%; right: auto; width: 560px; max-width: none; max-height: 86vh; transform: translate(-50%, -50%); border-radius: 16px; border-bottom: 1px solid var(--line); animation: none; }
+}
+
+/* マウスで指したときに少し光る（タッチの端末では出さない） */
+@media (hover: hover) and (pointer: fine) {
+  .btn, .banner, .pack, .zcell, .row, .recent-item, .slot, .set, .chip, .tabbar button { transition: filter 0.15s ease-out, box-shadow 0.15s ease-out, border-color 0.15s ease-out; }
+  .btn:hover:not(:disabled), .pack:hover, .slot:hover { filter: brightness(1.15) drop-shadow(0 0 10px rgb(57 243 255 / 0.5)); }
+  .banner:hover, .zcell:hover, .row:hover, .recent-item:hover, .set:hover { border-color: var(--cyan); box-shadow: 0 0 14px rgb(57 243 255 / 0.35); }
+  .tabbar button:hover { color: var(--ink); }
+  button, .banner, .pack, .zcell { cursor: pointer; }
+}
+
+@media (min-width: 1024px) {
+  /* 背景は横いっぱいに（縦長の絵を横に広げて、上下は暗く落とす） */
+  .skin-pack body {
+    background:
+      linear-gradient(180deg, rgb(5 6 13 / 0.35), rgb(5 6 13 / 0.6) 60%, rgb(5 6 13 / 0.85)) fixed,
+      radial-gradient(60% 70% at 50% 45%, rgb(5 6 13 / 0.55), transparent 80%) fixed,
+      var(--img-bg) center 30% / cover no-repeat fixed,
+      #05060d;
+  }
+  html::before { display: none; }
+  body { overflow-x: hidden; }
+  #v-gacha { grid-template-columns: 300px minmax(0, 1fr) 300px; }
+  /* パックは画面の高さに合わせる */
+  .skin-pack .pack { width: min(460px, 100%, calc((100vh - 330px) * 1.6)); height: auto; aspect-ratio: 480 / 298; margin-top: 8px; }
+  .eq-home { height: 44px; }
+  .pack-hint { margin-top: 34px; }
+}
+@media (min-width: 1024px) {
+  /* 開封の画面は上の帯ごと覆う（タブが透けないように） */
+  .stage { z-index: 40; }
+  .toasts { z-index: 50; }
+}
+@media (min-width: 1024px) {
+  /* 結果は画面の大きさに合わせて広げ、縦の真ん中に */
+  .stage:has(.result-one) { display: flex; flex-direction: column; justify-content: center; }
+  .result { max-width: min(1600px, 92vw, calc(100vh * 1.7)); width: 100%; }
+  .result-one .card .song, .skin-frames .result-one .song { font-size: clamp(30px, 2.6vw, 52px); }
+  .result-one .card .producer { font-size: clamp(22px, 1.7vw, 34px); }
+  .result-one .card .obi-views b { font-size: clamp(46px, 3.6vw, 76px); }
+  .cnt-n b { font-size: clamp(120px, 10vw, 220px); }
+  .cnt-tier .rar { font-size: clamp(30px, 2.4vw, 48px); line-height: 1.6; min-width: 10vw; }
+  .cnt-k { font-size: clamp(14px, 1vw, 22px); }
+  .cnt-bar { height: 20px; }
+}
