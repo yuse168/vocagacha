@@ -3,16 +3,35 @@
 // null にすると、その部分は CSS のグラデーションで代わりに描く。
 // いまの見た目は「ボカロらしさ」（src/vocalo.css）。金・宝石の素材（art_src/socage）は使わない。
 // art_src/vocalo/ の素材が届いたら、整えて public/skin/vocalo/ に置き、下の VOCALO に書く。
+const V = 'skin/vocalo/';
 const VOCALO = {
-  bg: null,
-  stage: null,
-  btnPrimary: null,
-  btnGold: null,
-  shard: null,
-  gem: null,
-  light: null,
-  packs: {},
-  frames: {},
+  bg: `${V}bg-wave.webp`, // ホームの背景（シンセ・波形）
+  stage: `${V}bg-piano.webp`, // 開封の背景（ピアノロール）
+  btnPrimary: `${V}btn-single.webp`, // 「1曲引く」
+  btnGold: `${V}btn-ten.webp`, // 「10連」
+  shard: `${V}note-cyan.webp`, // かけら（音符）
+  gem: `${V}note-magenta.webp`, // 解放の飾り
+  light: `${V}fx-wave.webp`, // 開封の光（波形）
+  packs: {
+    all: `${V}pack-normal.webp`,
+    'v:初音ミク': `${V}pack-miku.webp`,
+    'v:v flower': `${V}pack-flower.webp`,
+    'v:重音テト': `${V}pack-teto.webp`,
+    'v:GUMI': `${V}pack-gumi.webp`,
+    'v:鏡音リン・レン': `${V}pack-kagamine.webp`,
+    'v:IA': `${V}pack-ia.webp`,
+    'v:歌愛ユキ': `${V}pack-yuki.webp`,
+  },
+  frames: {
+    N: `${V}frame-n.webp`,
+    R: `${V}frame-r.webp`,
+    HR: `${V}frame-hr.webp`,
+    SR: `${V}frame-sr.webp`,
+    SSR: `${V}frame-ssr.webp`,
+    UR: `${V}frame-ur.webp`,
+    LR: `${V}frame-lr.webp`,
+    GOD: `${V}frame-god.webp`,
+  },
 };
 export const SKIN = VOCALO;
 // 前のソシャゲ風（金・宝石）の素材。戻すときは SKIN = SOCAGE

@@ -305,3 +305,84 @@ body::after { /* 走査線 */
   .pack .knobs i { width: 20px; height: 20px; }
   .pack .knobs i::after { height: 7px; transform-origin: 50% 7px; }
 }
+
+/* =========================================================
+ * 画像素材（art_src/vocalo → public/skin/vocalo）が入ったとき
+ * ========================================================= */
+/* 背景：シンセの画面。中央は暗く落として文字を読みやすく */
+.skin-pack body {
+  background:
+    radial-gradient(80% 55% at 50% 45%, rgb(5 6 13 / 0.78), rgb(5 6 13 / 0.35) 75%),
+    var(--img-bg) center top / cover no-repeat,
+    #05060d;
+  background-attachment: fixed;
+}
+.skin-pack .stage {
+  background:
+    radial-gradient(70% 45% at 50% 42%, rgb(5 6 13 / 0.55), rgb(5 6 13 / 0.2) 75%),
+    var(--img-stage) center / cover no-repeat,
+    #03040a;
+}
+
+/* パック：カセット。名前の札は下に、波形とつまみは絵にあるので隠す */
+.skin-pack .pack, .skin-pack .stage-pack {
+  width: 300px; height: 186px; border-radius: 0;
+  background: var(--pack-img) center / contain no-repeat;
+  filter: drop-shadow(0 10px 18px rgb(0 0 0 / 0.6)) drop-shadow(0 0 16px rgb(57 243 255 / 0.35));
+}
+.skin-pack .stage-pack { width: 330px; height: 205px; }
+.skin-pack .pack-wave, .skin-pack .knobs, .skin-pack .pack-kind, .skin-pack .pack-count { display: none; }
+.skin-pack .pack-body { justify-content: flex-end; padding: 0; }
+.skin-pack .pack-name {
+  margin-bottom: -22px; padding: 1px 16px; border-radius: 4px;
+  border: 1px solid var(--cyan); background: #05060d; font-size: 15px;
+  box-shadow: var(--glow-c); text-shadow: -1px 0 var(--magenta), 1px 0 var(--cyan);
+}
+.skin-pack .pack-strip {
+  left: 18%; right: 18%; top: 2%; height: 14px; border-radius: 3px;
+  background: linear-gradient(90deg, var(--cyan), #7a6bff, var(--magenta)); box-shadow: 0 0 10px rgb(57 243 255 / 0.7);
+}
+.skin-pack .pack::after, .skin-pack .stage-pack::after { /* 再生位置の線は、カセットの形の中だけ */
+  -webkit-mask: var(--pack-img) center / contain no-repeat; mask: var(--pack-img) center / contain no-repeat;
+  background: linear-gradient(90deg, transparent calc(50% - 1px), rgb(255 47 168 / 0.9) 50%, transparent calc(50% + 1px));
+  background-size: 100% 100%; animation: scan-x 2.8s linear infinite;
+}
+@media (max-height: 760px) {
+  .skin-pack .pack { width: 260px; height: 161px; }
+}
+
+/* バナー：ピアノロールの右にカセット */
+.skin-pack .banner {
+  background:
+    var(--pack-img) right -10px center / 46% auto no-repeat,
+    repeating-linear-gradient(180deg, rgb(255 255 255 / 0.85) 0 9px, rgb(0 0 0 / 0.9) 9px 11px) 0 0 / 14px 100% no-repeat,
+    linear-gradient(rgb(255 255 255 / 0.06) 1px, transparent 1px) 0 0 / 100% 11px,
+    linear-gradient(90deg, rgb(255 255 255 / 0.06) 1px, transparent 1px) 0 0 / 22px 100%,
+    linear-gradient(135deg, hsl(var(--h) 70% 14%), #070a16 70%);
+}
+
+/* カード：画像の枠（中央は透明）を、サムネイルのまわりに */
+.skin-frames .card { border: 1px solid var(--line); background: radial-gradient(120% 70% at 50% 25%, color-mix(in srgb, var(--c) 28%, #070b18), #05060d 75%); }
+.skin-frames .card .jacket { aspect-ratio: 400 / 560; --fin: 9%; }
+.skin-frames .card.r-SSR .jacket, .skin-frames .card.r-UR .jacket, .skin-frames .card.r-LR .jacket { --fin: 10%; }
+.skin-frames .card.r-GOD .jacket { --fin: 12%; aspect-ratio: 371 / 560; }
+.skin-frames .card .jacket::after { inset: var(--fin) calc(var(--fin) + 1%); }
+.skin-frames .card .frame-img { filter: drop-shadow(0 0 6px color-mix(in srgb, var(--c) 70%, transparent)); }
+.skin-frames .slot-front { background: #05060d; padding: 10%; }
+
+/* ボタン：ネオンのガラス板。文字は白 */
+.skin-btn #btn-one, .skin-btn .btn-primary, .skin-btn #btn-ten:not(.is-locked) {
+  border: 0; color: #fff; min-height: 60px; padding: 8px 24px;
+  text-shadow: 0 0 8px rgb(57 243 255 / 0.9), 0 1px 0 #000; filter: drop-shadow(0 0 10px rgb(57 243 255 / 0.35));
+}
+.skin-btn #btn-ten:not(.is-locked) { text-shadow: 0 0 8px rgb(255 47 168 / 0.9), 0 1px 0 #000; filter: drop-shadow(0 0 10px rgb(255 47 168 / 0.35)); }
+.skin-btn .btn small { color: var(--ink-2); }
+
+/* 開封の光：波形の絵が横に走る */
+.fx-light { width: 140vw; height: 50vw; left: 50%; top: 42%; margin: -25vw 0 0 -70vw; }
+@keyframes fx-light { 0% { opacity: 0; transform: scaleX(0.1); } 25% { opacity: 1; } 100% { opacity: 0; transform: scaleX(1.4); } }
+.skin-shard .shards::before { width: 18px; height: 22px; }
+.unlock-gem { display: block; height: 72px; margin: -52px auto 0; }
+.unlock-pack { height: 110px; margin-top: -64px; }
+.unlock-box { margin-top: 40px; }
+.skin-pack .pack-hint { margin-top: 30px; }
