@@ -10,6 +10,8 @@ const fresh = () => ({
   haptics: true,
   shards: 0, // かけら
   pity: 0, // SSR 以上が出ていない連続回数
+  mylist: [], // マイリスト [{ id, at }]
+  oshiLv: {}, // 推しレベル（曲 ID → 1〜10）。マイリストから外しても残る
   unlocked: [], // かけらで解放したもの（'ten'、'v:初音ミク' など）
   pack: 'all', // いま選んでいるパック
   login: { last: '', streak: 0, days: 0 },

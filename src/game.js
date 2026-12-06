@@ -2,6 +2,11 @@
 import { S, save } from './store.js';
 import { makePools, pickTier, pickSong, rank } from './rarity.js';
 
+// 推しレベル：再生回数ランクとは別の、自分だけの評価。どの曲でも Lv10 まで育てられる。
+// Lv→Lv+1 のかけら：20, 29, 42, 61, 88, 128, 185, 269, 390（計 1,212。1 日 300 前後たまるので、数日で 1 曲が最大）
+export const OSHI_MAX = 10;
+export const oshiCost = (lv) => Math.round(20 * 1.45 ** (lv - 1));
+
 export const PITY = 60; // この回数 UR 以上が出なければ、次は UR 以上
 export const PITY_TIER = 'UR';
 export const TEN_TIER = 'SR'; // 10 連の 10 枚目はこの段以上

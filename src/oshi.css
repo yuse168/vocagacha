@@ -1,0 +1,147 @@
+/* マイリストと推しレベル。再生回数ランクとは別の「自分だけの評価」なので、ピンク〜虹の飾りで分ける。
+ * ot-1（Lv1-2）→ ot-2（3-4）→ ot-3（5-6）→ ot-4（7-9）→ ot-max（10）の順に豪華に。 */
+.tabbar { grid-template-columns: repeat(4, 1fr); }
+.rank-note { margin: 10px 0 0; font-size: 12px; line-height: 1.6; color: var(--ink-3); }
+.rank-note::before { content: 'ℹ\FE0E  '; color: var(--cyan); }
+
+/* ♡ ボタン */
+.heart {
+  display: inline-grid; place-items: center; flex: none; width: 36px; height: 36px; padding: 0;
+  border: 1px solid var(--line); border-radius: 50%; background: rgb(5 6 13 / 0.75);
+  color: var(--ink-2); font-size: 20px; line-height: 1;
+}
+.heart[aria-pressed='true'] { border-color: var(--magenta); color: #ff5fbf; box-shadow: var(--glow-m); }
+.card .obi { gap: 10px; }
+.card .card-heart { margin-right: auto; width: 40px; height: 40px; font-size: 22px; }
+.zcell { position: relative; }
+.zopen { position: absolute; inset: 0; z-index: 1; border: 0; background: none; padding: 0; }
+.zcell .zheart { position: absolute; right: 4px; bottom: 4px; z-index: 2; width: 34px; height: 34px; font-size: 18px; }
+.zcell .zv { padding-right: 40px; }
+.zlv { position: absolute; left: 4px; top: 4px; z-index: 2; padding: 0 6px; border-radius: 999px; background: #ff2fa8; color: #fff; font-size: 11px; line-height: 18px; }
+.zcell.oshi { border-color: rgb(255 47 168 / 0.6); }
+.zcell.ot-4 { box-shadow: 0 0 14px rgb(255 47 168 / 0.45); }
+.zcell.ot-max { border: 2px solid transparent; background: linear-gradient(#0b1020, #0b1020) padding-box, var(--fr-GOD) border-box; box-shadow: 0 0 18px rgb(255 255 255 / 0.4), 0 0 26px rgb(255 47 168 / 0.5); }
+
+/* 推しのしるし */
+.oshi-badge-wrap { margin: 0; min-height: 0; }
+.oshi-badge {
+  display: inline-flex; align-items: center; gap: 4px; margin-bottom: 4px; padding: 0 12px; border-radius: 999px;
+  background: linear-gradient(90deg, #ff2fa8, #ff7ccb); color: #fff; font-size: 12px; font-weight: 800; line-height: 22px;
+  box-shadow: 0 0 10px rgb(255 47 168 / 0.6);
+}
+.card.ot-max .oshi-badge { background: linear-gradient(90deg, #ff2fa8, #ffe14d, #39f3ff, #c25bff, #ff2fa8); background-size: 300% 100%; animation: oshi-flow 3s linear infinite; color: #05060d; font-size: 14px; }
+
+/* カードの段階 */
+.oshi-aura, .oshi-bg { display: none; }
+.card.ot-2 .song { text-shadow: 0 0 12px rgb(255 47 168 / 0.8); }
+.card.ot-2, .card.ot-3 { box-shadow: 0 0 0 1px rgb(255 47 168 / 0.5), 0 0 22px rgb(255 47 168 / 0.45), 0 12px 30px rgb(0 0 0 / 0.6); }
+.card.ot-3 .meta { background: radial-gradient(60% 120% at 50% 0%, rgb(255 47 168 / 0.22), transparent 70%); }
+.card.ot-3 .song, .card.ot-4 .song { color: #ffe3f3; text-shadow: 0 0 10px #ff2fa8, 0 0 22px rgb(255 47 168 / 0.6); }
+/* Lv7〜：まわりを回る光の輪 */
+.card.ot-4 .oshi-aura, .card.ot-max .oshi-aura {
+  display: block; position: absolute; inset: -5px; z-index: 9; pointer-events: none; border-radius: 16px; padding: 3px;
+  background: conic-gradient(from var(--oa, 0deg), #ff2fa8, #ffb3e0, #ff2fa8 30%, transparent 45%, #ff2fa8 60%, #ffe14d 80%, #ff2fa8);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  animation: oshi-spin 4s linear infinite;
+}
+@property --oa { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+@keyframes oshi-spin { to { --oa: 360deg; } }
+.card.ot-4 { box-shadow: 0 0 30px rgb(255 47 168 / 0.6), 0 12px 30px rgb(0 0 0 / 0.6); }
+/* MAX：GOD 以上に。虹の輪・星の背景・虹の曲名・王冠 */
+.card.ot-max { box-shadow: 0 0 40px rgb(255 255 255 / 0.45), 0 0 60px rgb(255 47 168 / 0.6), 0 0 90px rgb(57 243 255 / 0.4) !important; }
+.card.ot-max .oshi-aura { inset: -8px; padding: 5px; border-radius: 18px; background: conic-gradient(from var(--oa, 0deg), #39f3ff, #7a6bff, #ff2fa8, #ffe14d, #ffffff, #39f3ff); animation-duration: 2.4s; filter: drop-shadow(0 0 8px #fff); }
+.card.ot-max .oshi-bg {
+  display: block; position: absolute; inset: 0; z-index: 0; pointer-events: none; border-radius: inherit; opacity: 0.9;
+  background:
+    radial-gradient(2px 2px at 12% 20%, #fff, transparent 60%), radial-gradient(2px 2px at 78% 14%, #fff, transparent 60%),
+    radial-gradient(1.5px 1.5px at 30% 70%, #ffe14d, transparent 60%), radial-gradient(2px 2px at 88% 66%, #39f3ff, transparent 60%),
+    radial-gradient(1.5px 1.5px at 55% 40%, #ff7ccb, transparent 60%), radial-gradient(2px 2px at 20% 88%, #fff, transparent 60%),
+    linear-gradient(135deg, rgb(255 47 168 / 0.25), rgb(57 243 255 / 0.2) 50%, rgb(255 225 77 / 0.2));
+  background-size: 100% 100%; animation: oshi-twinkle 2s ease-in-out infinite alternate;
+}
+.card.ot-max > :not(.oshi-bg):not(.oshi-aura) { position: relative; z-index: 1; }
+.card.ot-max .song {
+  background: linear-gradient(90deg, #39f3ff, #ffffff, #ff7ccb, #ffe14d, #39f3ff); background-size: 300% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none;
+  filter: drop-shadow(0 0 10px rgb(255 47 168 / 0.8)); animation: oshi-flow 4s linear infinite;
+}
+.card.ot-max .meta::before { content: '♛\FE0E  最推し'; display: block; margin-bottom: 2px; font-family: var(--f-num); font-size: 13px; letter-spacing: 0.2em; color: #ffe14d; text-shadow: 0 0 10px #ffe14d; }
+@keyframes oshi-flow { to { background-position: 300% 0; } }
+@keyframes oshi-twinkle { from { opacity: 0.55; } to { opacity: 1; } }
+
+/* 詳しく（シート）の推しレベル */
+.oshi-panel { margin-top: 14px; padding: 12px 14px; border: 1px solid rgb(255 47 168 / 0.5); border-radius: 12px; background: rgb(255 47 168 / 0.07); display: grid; gap: 8px; }
+.op-h { margin: 0; font-size: 15px; font-weight: 800; }
+.op-h b { font-size: 22px; color: #ff7ccb; }
+.op-max { padding: 0 8px; border-radius: 4px; background: var(--fr-GOD); color: #05060d; font-family: var(--f-num); font-size: 12px; }
+.op-note { margin: 0; font-size: 12px; color: var(--ink-2); }
+.pips { display: inline-flex; gap: 3px; }
+.pips i { width: 14px; height: 8px; border-radius: 2px; background: rgb(255 255 255 / 0.1); }
+.pips i.on { background: #ff2fa8; box-shadow: 0 0 6px #ff2fa8; }
+.ot-max .pips i.on { background: linear-gradient(90deg, #39f3ff, #ff2fa8, #ffe14d); }
+
+/* マイリストの画面 */
+.ml-head .seg { margin-top: 12px; }
+.ml-list { margin: 16px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.ml-row {
+  display: grid; grid-template-columns: 1fr auto; gap: 8px 10px; padding: 10px; align-items: center;
+  border: 1px solid var(--line); border-radius: 12px; background: rgb(11 16 32 / 0.92);
+}
+.ml-row.ot-2, .ml-row.ot-3 { border-color: rgb(255 47 168 / 0.5); }
+.ml-row.ot-4 { border-color: #ff2fa8; box-shadow: 0 0 16px rgb(255 47 168 / 0.4); }
+.ml-row.ot-max { border: 2px solid transparent; background: linear-gradient(#0b1020, #0b1020) padding-box, var(--fr-GOD) border-box; box-shadow: 0 0 22px rgb(255 47 168 / 0.5); }
+.ml-open { grid-column: 1 / -1; display: flex; gap: 10px; align-items: center; padding: 0; border: 0; background: none; color: var(--ink); text-align: left; min-width: 0; }
+.ml-open img { flex: none; width: 112px; aspect-ratio: 16 / 9; height: auto; object-fit: cover; border-radius: 6px; }
+.ml-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; line-height: 1.3; }
+.ml-title { font-size: 16px; color: #fff; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ml-row.ot-max .ml-title { background: linear-gradient(90deg, #39f3ff, #fff, #ff7ccb, #ffe14d); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ml-p { font-size: 13px; font-weight: 700; color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ml-v { display: flex; align-items: baseline; gap: 6px; font-size: 12px; color: var(--ink-2); }
+.ml-v .rar { min-width: 36px; font-size: 10px; line-height: 16px; }
+.ml-v b { font-size: 16px; color: var(--cyan); }
+.ml-oshi { display: flex; align-items: center; gap: 8px; }
+.ml-lv { font-size: 14px; color: #ff7ccb; white-space: nowrap; }
+.ml-acts { display: flex; align-items: center; gap: 6px; justify-self: end; }
+.ml-btn.btn { min-height: 40px; padding: 4px 10px; font-size: 13px; flex-direction: row; gap: 4px; }
+.ml-btn svg { width: 14px; height: 14px; }
+.ml-heart { width: 40px; height: 40px; }
+
+/* 強化の演出 */
+.oshi-up {
+  position: fixed; inset: 0; z-index: 70; pointer-events: none;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  background: radial-gradient(50% 40% at 50% 50%, rgb(255 47 168 / 0.35), rgb(3 4 10 / 0.55) 70%);
+  animation: ou-in 0.25s ease-out both; text-align: center;
+}
+.oshi-up.out { opacity: 0; transition: opacity 0.4s; }
+.ou-k { margin: 0; font-family: var(--f-num); font-size: 14px; letter-spacing: 0.24em; color: #ff7ccb; }
+.ou-lv { margin: 0; font-family: var(--f-num); font-size: 96px; font-weight: 900; line-height: 1; color: #fff; text-shadow: -3px 0 #ff2fa8, 3px 0 #39f3ff, 0 0 30px #ff2fa8; animation: ou-pop 0.5s cubic-bezier(.2,.8,.3,1.5) both; }
+.ou-lv span { font-size: 36px; }
+.ou-max { margin: 0; font-family: var(--f-num); font-size: 54px; font-weight: 900; letter-spacing: 0.1em; background: linear-gradient(90deg, #39f3ff, #fff, #ff2fa8, #ffe14d, #39f3ff); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: oshi-flow 1.5s linear infinite, ou-pop 0.6s 0.2s cubic-bezier(.2,.8,.3,1.5) both; filter: drop-shadow(0 0 14px #fff); }
+.ou-song { margin: 8px 0 0; max-width: 90vw; font-size: 18px; font-weight: 800; color: #fff; }
+.oshi-up.ot-max { background: radial-gradient(60% 50% at 50% 50%, rgb(255 255 255 / 0.35), rgb(255 47 168 / 0.3) 40%, rgb(3 4 10 / 0.7) 80%); }
+@keyframes ou-in { from { opacity: 0; } }
+@keyframes ou-pop { from { transform: scale(2.4); opacity: 0; } }
+
+@media (min-width: 1024px) {
+  .tabbar { width: 540px; }
+  #v-list { max-width: 1100px; }
+  .ml-list { grid-template-columns: repeat(2, 1fr); }
+  .ou-lv { font-size: 160px; }
+  .ou-max { font-size: 90px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card.ot-4 .oshi-aura, .card.ot-max .oshi-aura, .card.ot-max .oshi-bg, .card.ot-max .song { animation: none; }
+}
+/* マイリストの行：1 段目に曲、2 段目に推しレベルとボタン（はみ出さないように） */
+.ml-row { grid-template-columns: minmax(0, 1fr) auto; }
+.ml-oshi { min-width: 0; }
+.ml-acts { min-width: 0; }
+.ml-btn.btn { white-space: nowrap; min-width: 0; }
+.skin-btn .ml-btn.btn-primary { padding: 4px 14px; min-height: 40px; }
+@media (max-width: 420px) {
+  .ml-row { grid-template-columns: minmax(0, 1fr); }
+  .ml-acts { justify-self: stretch; display: grid; grid-template-columns: 1fr 1.3fr auto; }
+  .pips i { width: 12px; }
+}

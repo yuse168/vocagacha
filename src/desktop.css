@@ -155,8 +155,8 @@
 
 /* マウスで指したときに少し光る（タッチの端末では出さない） */
 @media (hover: hover) and (pointer: fine) {
-  .btn, .banner, .pack, .zcell, .row, .recent-item, .slot, .set, .chip, .tabbar button { transition: filter 0.15s ease-out, box-shadow 0.15s ease-out, border-color 0.15s ease-out; }
-  .btn:hover:not(:disabled), .pack:hover, .slot:hover { filter: brightness(1.15) drop-shadow(0 0 10px rgb(57 243 255 / 0.5)); }
+  .btn, .banner, .pack, .zcell, .row, .recent-item, .set, .chip, .tabbar button, .slot-front { transition: filter 0.15s ease-out, box-shadow 0.15s ease-out, border-color 0.15s ease-out; }
+  .btn:hover:not(:disabled), .pack:hover { filter: brightness(1.15) drop-shadow(0 0 10px rgb(57 243 255 / 0.5)); }
   .banner:hover, .zcell:hover, .row:hover, .recent-item:hover, .set:hover { border-color: var(--cyan); box-shadow: 0 0 14px rgb(57 243 255 / 0.35); }
   .tabbar button:hover { color: var(--ink); }
   button, .banner, .pack, .zcell { cursor: pointer; }
@@ -195,4 +195,10 @@
   .cnt-tier .rar { font-size: clamp(30px, 2.4vw, 48px); line-height: 1.6; min-width: 10vw; }
   .cnt-k { font-size: clamp(14px, 1vw, 22px); }
   .cnt-bar { height: 20px; }
+}
+
+/* 10 連のカード：filter は 3D の裏返しを壊す（裏面が見えてしまう）ので使わない。光らせるのは表の面の影だけ */
+@media (hover: hover) and (pointer: fine) {
+  .slot:hover .slot-front { box-shadow: 0 0 0 2px var(--cyan), 0 0 18px rgb(57 243 255 / 0.6); }
+  .slot:hover:not(.flipped) .slot-back { box-shadow: 0 0 0 2px var(--magenta), 0 0 18px rgb(255 47 168 / 0.6); }
 }

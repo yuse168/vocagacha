@@ -499,3 +499,16 @@ body::after { /* 走査線 */
 .row-sub .row-p { flex: 1; min-width: 0; }
 .row-views { flex: none; font-size: 13px; color: var(--ink-2); text-shadow: none; }
 .row-views b { font-size: 19px; color: var(--cyan); text-shadow: 0 0 8px rgb(57 243 255 / 0.5); margin-right: 1px; }
+
+/* 10 連のカードに曲名・作曲者・再生回数 */
+.slot { aspect-ratio: 1 / 1; }
+.slot-front { justify-content: flex-start !important; }
+.slot-front img { flex: none; }
+.slot-info { display: flex; flex-direction: column; gap: 1px; padding: 4px 6px 2px; min-width: 0; text-align: left; line-height: 1.25; background: #05060d; flex: 1; }
+.slot-title { font-size: 13px; color: #fff; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.slot-sub { display: flex; justify-content: space-between; gap: 6px; min-width: 0; font-size: 11px; }
+.slot-p { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-2); font-weight: 700; }
+.slot-v { flex: none; color: var(--cyan); font-weight: 900; }
+.slot-back { display: flex; align-items: flex-end; justify-content: center; }
+.slot-tap { margin-bottom: 8px; font-size: 10px; color: var(--ink-3); }
+@media (min-width: 1024px) { .slot { aspect-ratio: 1 / 0.92; } .slot-title { font-size: 14px; } .slot-sub { font-size: 12px; } }

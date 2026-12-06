@@ -4,7 +4,7 @@ import { applySkin, packStyle } from './skin.js';
 import data from './data/songs.json';
 import { RARITIES, ORDER, rank, best, rarityOf, rarityLabel, formatViews, formatDate, activeRates } from './rarity.js';
 import { S, save, owns, ownedCount } from './store.js';
-import { createGame, checkIn, makePacks, makeUnlocks, isUnlocked, PITY, PITY_TIER, TEN_TIER, BASE_SHARDS, SHARD_COST, LOGIN_GIFT } from './game.js';
+import { createGame, checkIn, makePacks, makeUnlocks, isUnlocked, OSHI_MAX, oshiCost, PITY, PITY_TIER, TEN_TIER, BASE_SHARDS, SHARD_COST, LOGIN_GIFT } from './game.js';
 // 演出の段の目安
 const [R_SR, R_SSR, R_UR, R_LR] = ['SR', 'SSR', 'UR', 'LR'].map(rank);
 import { achievementList, checkAchievements, FRAMES, frameUnlocked } from './achievements.js';
@@ -14,6 +14,7 @@ import { equalizer, waveform, pulse } from './viz.js';
 import { loadYT, mountPlayer, pauseCurrent } from './player.js';
 import './vocalo.css';
 import './desktop.css';
+import './oshi.css';
 import { saveResultImage, saveProfileImage } from './shareImage.js';
 
 const SITE_NAME = 'ボカロ曲ガチャ';
@@ -55,6 +56,7 @@ const ICON = {
   pack: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="3"/><path d="M5 7h14"/><circle cx="12" cy="14" r="3.5"/></svg>',
   book: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h6.5a2 2 0 0 1 2 2V20a2 2 0 0 0-2-2H4z"/><path d="M20 4.5h-6.5a2 2 0 0 0-2 2V20a2 2 0 0 1 2-2H20z"/></svg>',
   me: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.3-6 8-6s6.8 2 8 6"/></svg>',
+  heart: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.3a4.2 4.2 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/></svg>',
   shard: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 19 9l-7 12.5L5 9z"/><path d="M5 9h14M12 2.5 9.5 9l2.5 12.5L14.5 9z"/></svg>',
   lock: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
 };
@@ -69,6 +71,7 @@ app.innerHTML = `
 
   <main class="view" id="v-gacha"></main>
   <main class="view" id="v-zukan" hidden></main>
+  <main class="view" id="v-list" hidden></main>
   <main class="view" id="v-me" hidden></main>
 
   <div class="dock" id="dock">
@@ -81,6 +84,7 @@ app.innerHTML = `
   <nav class="tabbar" aria-label="画面の切り替え">
     <button type="button" data-tab="gacha" aria-current="page">${ICON.pack}<span>ガチャ</span></button>
     <button type="button" data-tab="zukan" id="tab-zukan">${ICON.book}<span>図鑑</span><i class="badge" id="new-badge" hidden></i></button>
+    <button type="button" data-tab="list">${ICON.heart}<span>マイリスト</span></button>
     <button type="button" data-tab="me">${ICON.me}<span>プロフィール</span></button>
   </nav>
 
@@ -135,10 +139,11 @@ function showTab(name) {
   }
   tab = name;
   for (const b of $$('.tabbar button')) b.toggleAttribute('aria-current', b.dataset.tab === name);
-  for (const v of ['gacha', 'zukan', 'me']) $(`#v-${v}`).hidden = v !== name;
+  for (const v of ['gacha', 'zukan', 'list', 'me']) $(`#v-${v}`).hidden = v !== name;
   if (name === 'gacha') renderGacha();
   if (name === 'zukan') renderZukan();
   if (name === 'me') renderMe();
+  if (name === 'list') renderMylist();
   refreshChrome();
   window.scrollTo(0, 0);
 }
@@ -228,6 +233,7 @@ function renderGacha() {
     <div class="col c-main">
     <button class="pack" id="pack" type="button" aria-label="1曲引く" style="${packStyle(pack.key)}">${packInner(pack)}</button>
     <p class="pack-hint">引いたら、<b>帯を指で右へなぞって</b>開ける</p>
+    <p class="rank-note">${RANK_NOTE}</p>
 
     ${
       pu
@@ -246,7 +252,7 @@ function renderGacha() {
     </section>
 
     <details class="rates">
-      <summary>このパックのレア度と確率</summary>
+      <summary>このパックの再生回数ランクと確率</summary>
       <table><tbody>
         ${activeRates(game.poolsOf(pack))
           .map(
@@ -350,12 +356,115 @@ function viewsHTML(n) {
   const m = formatViews(n).match(/^([\d.,]+)(.*)$/);
   return m ? `<b>${m[1]}</b><span class="unit">${m[2]}</span>` : formatViews(n);
 }
+/* ---------- マイリストと推しレベル（再生回数ランクとは別の、自分だけの評価） ---------- */
+const RANK_NOTE = 'ランクは YouTube の再生回数の目安で、曲の良し悪しではありません。好きな曲は ♡ でマイリストに入れて、推しレベルで育てよう。';
+const HEART_ON = '♥︎';
+const HEART_OFF = '♡︎';
+const inList = (id) => (S.mylist || []).some((m) => m.id === id);
+const oshiLv = (id) => (inList(id) ? (S.oshiLv || {})[id] || 1 : 0);
+const oshiTier = (lv) => (lv >= OSHI_MAX ? 'max' : lv >= 7 ? 4 : lv >= 5 ? 3 : lv >= 3 ? 2 : 1);
+const oshiClass = (id) => (oshiLv(id) ? `oshi ot-${oshiTier(oshiLv(id))}` : '');
+const oshiBadge = (id) => {
+  const lv = oshiLv(id);
+  return lv ? `<span class="oshi-badge">${HEART_ON} 推し Lv.${lv}${lv >= OSHI_MAX ? ' MAX' : ''}</span>` : '';
+};
+const pips = (lv) => `<span class="pips" aria-label="推しレベル ${lv} / ${OSHI_MAX}">${Array.from({ length: OSHI_MAX }, (_, i) => `<i class="${i < lv ? 'on' : ''}"></i>`).join('')}</span>`;
+function heartBtn(id, cls) {
+  const on = inList(id);
+  return `<button type="button" class="heart ${cls}" data-heart="${id}" aria-pressed="${on}" aria-label="${on ? 'マイリストから外す' : 'マイリストに入れる'}">${on ? HEART_ON : HEART_OFF}</button>`;
+}
+function toggleList(id) {
+  const s = byId.get(id);
+  if (!s) return;
+  S.mylist ||= [];
+  S.oshiLv ||= {};
+  if (inList(id)) {
+    S.mylist = S.mylist.filter((m) => m.id !== id);
+    toast(`「${esc(s.title)}」をマイリストから外しました<br><small>推しレベルは残ります（入れ直すと戻ります）</small>`);
+    sfx.tap();
+  } else {
+    S.mylist.push({ id, at: Date.now() });
+    S.oshiLv[id] ||= 1;
+    toast(`「${esc(s.title)}」をマイリストに入れました<br><small>かけらで推しレベルを育てられます</small>`);
+    sfx.coin();
+    buzz(BUZZ.R);
+  }
+  save();
+  const on = inList(id);
+  for (const b of $$(`[data-heart="${id}"]`)) {
+    b.setAttribute('aria-pressed', String(on));
+    b.setAttribute('aria-label', on ? 'マイリストから外す' : 'マイリストに入れる');
+    if (b.classList.contains('heart')) b.textContent = on ? HEART_ON : HEART_OFF;
+  }
+  for (const c of $$(`.card[data-id="${id}"]`)) refreshCardOshi(c, id);
+  const sheet = $('#sheet');
+  if (!sheet.hidden && sheet._detailId === id) openDetail(s);
+  if (tab === 'list') renderMylist();
+  if (tab === 'zukan') renderZukan();
+  checkAchievements(songs);
+}
+function refreshCardOshi(c, id) {
+  c.classList.remove('oshi', 'ot-1', 'ot-2', 'ot-3', 'ot-4', 'ot-max');
+  const cls = oshiClass(id);
+  if (cls) c.classList.add(...cls.split(' '));
+  const w = $('.oshi-badge-wrap', c);
+  if (w) w.innerHTML = oshiBadge(id);
+}
+function oshiUp(id) {
+  const lv = oshiLv(id);
+  if (!lv || lv >= OSHI_MAX) return false;
+  const cost = oshiCost(lv);
+  if (S.shards < cost) {
+    sfx.tap();
+    toast(`かけらがあと <b class="num">${cost - S.shards}</b> 足りません`);
+    return false;
+  }
+  S.shards -= cost;
+  S.oshiLv[id] = lv + 1;
+  save();
+  oshiFx(byId.get(id), lv + 1);
+  for (const c of $$(`.card[data-id="${id}"]`)) refreshCardOshi(c, id);
+  refreshChrome();
+  checkAchievements(songs);
+  return true;
+}
+function oshiFx(s, lv) {
+  const max = lv >= OSHI_MAX;
+  const el = document.createElement('div');
+  el.className = `oshi-up ot-${oshiTier(lv)}`;
+  el.innerHTML = `<p class="ou-k">推しレベル UP</p><p class="ou-lv"><span>Lv.</span>${lv}</p>${max ? '<p class="ou-max">MAX</p>' : ''}<p class="ou-song">${esc(s.title)}</p>`;
+  document.body.append(el);
+  sfx.tier(lv);
+  if (max) sfx.reveal('GOD');
+  else if (lv >= 7) sfx.unlock();
+  else setTimeout(() => sfx.coin(), 120);
+  buzz(max ? BUZZ.GOD : lv >= 7 ? BUZZ.SSR : BUZZ.SR);
+  confetti(max ? 'GOD' : lv >= 7 ? 'LR' : lv >= 5 ? 'UR' : 'SR');
+  pulse(0.3 + lv * 0.05);
+  setTimeout(() => el.classList.add('out'), max ? 2200 : 1100);
+  setTimeout(() => el.remove(), max ? 2700 : 1500);
+}
+// ♡ はどこにあっても、ほかのクリックより先に受ける（カードを開く・演出を進める などに渡さない）
+document.addEventListener(
+  'click',
+  (e) => {
+    const h = e.target.closest?.('[data-heart]');
+    if (!h) return;
+    e.stopPropagation();
+    e.preventDefault();
+    toggleList(h.dataset.heart);
+  },
+  true
+);
+
 function cardHTML(s, { big = false, fresh = false, frame = '' } = {}) {
-  const shiny = rank(s.rarity) >= R_UR ? 'holo' : '';
+  const shiny = rank(s.rarity) >= R_UR || oshiLv(s.id) >= 7 ? 'holo' : '';
   return `
-    <article class="card r-${s.rarity} ${big ? 'card-big' : ''} ${shiny} ${frame ? 'frame-' + frame : ''}" data-id="${s.id}">
+    <article class="card r-${s.rarity} ${big ? 'card-big' : ''} ${shiny} ${oshiClass(s.id)} ${frame ? 'frame-' + frame : ''}" data-id="${s.id}">
+      <i class="oshi-aura" aria-hidden="true"></i><i class="oshi-bg" aria-hidden="true"></i>
       <div class="obi">
-        <span class="rar-text">${s.rarity}</span>
+        <span class="rar-text" title="再生回数ランク">${s.rarity}</span>
+        ${heartBtn(s.id, 'card-heart')}
         <span class="obi-views num">${viewsHTML(s.views)}</span>
       </div>
       <div class="jacket">
@@ -364,6 +473,7 @@ function cardHTML(s, { big = false, fresh = false, frame = '' } = {}) {
         ${fresh ? '<span class="new">NEW</span>' : ''}
       </div>
       <div class="meta">
+        <p class="oshi-badge-wrap">${oshiBadge(s.id)}</p>
         <h3 class="song">${esc(s.title)}</h3>
         <p class="producer"><span class="by">作曲</span>${esc(s.producer)}</p>
         <p class="asof-s">歌：${esc(vocalText(s))}${big ? `・${asOf}時点${isSample ? '（推定を含む見本）' : ''}` : ''}</p>
@@ -839,11 +949,15 @@ async function showTen(stage, results, kind) {
       ${order
         .map(
           (r, i) => `
-        <button class="slot" type="button" data-i="${i}" aria-label="${i + 1}枚目">
-          <span class="slot-back"></span>
+        <button class="slot" type="button" data-i="${i}" aria-label="${i + 1}枚目：${esc(r.song.title)} / ${esc(r.song.producer)}">
+          <span class="slot-back"><span class="slot-tap">タップで開く</span></span>
           <span class="slot-front r-${r.song.rarity}">
             <img src="${thumb(r.song.id, 'mqdefault')}" alt="" />
             <span class="slot-rar">${r.song.rarity}</span>
+            <span class="slot-info">
+              <b class="slot-title">${esc(r.song.title)}</b>
+              <span class="slot-sub"><span class="slot-p">${esc(r.song.producer)}</span><span class="slot-v num">${formatViews(r.song.views)}</span></span>
+            </span>
             ${r.fresh ? '<i class="slot-new">NEW</i>' : ''}
           </span>
         </button>`
@@ -857,6 +971,13 @@ async function showTen(stage, results, kind) {
   let skip = false;
   $('#skip', wrap).addEventListener('click', () => {
     skip = true;
+  });
+  // 格子のカード：まだ裏のカードを押したら全部めくる、表のカードを押したら詳しく（聴ける）
+  $('.grid10', wrap).addEventListener('click', (e) => {
+    const sl = e.target.closest('.slot');
+    if (!sl) return;
+    if (!sl.classList.contains('flipped')) skip = true;
+    else if ($('.ten-list:not([hidden])', wrap)) openDetail(order[+sl.dataset.i].song);
   });
 
   for (let i = 0; i < slots.length; i++) {
@@ -975,15 +1096,38 @@ function closeSheet() {
   if ($('#stage').hidden) document.body.classList.remove('lock');
 }
 
-function openDetail(s) {
+function oshiPanel(s) {
+  if (!inList(s.id)) {
+    return `<div class="oshi-panel">
+      <p class="op-note">好きな曲はマイリストに入れて、かけらで「推しレベル」を育てられます（再生回数ランクとは別。どの曲でも Lv${OSHI_MAX} まで）。</p>
+      <button class="btn btn-primary" data-heart="${s.id}" type="button">${HEART_OFF} マイリストに入れる</button>
+    </div>`;
+  }
+  const lv = oshiLv(s.id);
+  const max = lv >= OSHI_MAX;
+  const cost = max ? 0 : oshiCost(lv);
+  return `<div class="oshi-panel ot-${oshiTier(lv)}">
+    <p class="op-h">推しレベル <b class="num">Lv.${lv}</b>${max ? ' <span class="op-max">MAX</span>' : ''}</p>
+    ${pips(lv)}
+    ${
+      max
+        ? '<p class="op-note">最大まで育てました。</p>'
+        : `<button class="btn btn-primary" data-up="${s.id}" type="button" ${S.shards >= cost ? '' : 'disabled'}>かけら ${cost} で Lv.${lv + 1} へ</button>
+           <p class="op-note">手持ちのかけら <b class="num">${S.shards}</b></p>`
+    }
+  </div>`;
+}
+
+function openDetail(s, { play = false } = {}) {
   const isFav = S.fav === s.id;
   const sheet = openSheet(
     `
     ${cardHTML(s, { big: true })}
+    ${oshiPanel(s)}
     ${playerHTML(s)}
     <p class="owned-n">引いた回数 <b class="num">${S.owned[s.id] || 0}</b></p>
     <div class="sheet-actions">
-      <button class="btn ${isFav ? '' : 'btn-primary'}" data-act="fav" type="button">${isFav ? '推しにしています' : '推しにする'}</button>
+      <button class="btn" data-act="fav" type="button">${isFav ? 'プロフィールに飾っています' : 'プロフィールに飾る'}</button>
       <button class="btn" data-act="share" type="button">X に投稿</button>
       <button class="btn btn-quiet" data-close type="button">とじる</button>
     </div>`,
@@ -993,15 +1137,85 @@ function openDetail(s) {
         S.fav = s.id;
         save();
         sfx.unlock();
-        toast(`「${esc(s.title)}」を推しカードにしました`);
+        toast(`「${esc(s.title)}」をプロフィールに飾りました`);
         closeSheet();
         if (tab === 'me') renderMe();
       } else if (act === 'share') shareToX([s]);
+      else if (e.target.closest('[data-up]')) {
+        if (oshiUp(s.id)) {
+          openDetail(s);
+          if (tab === 'list') renderMylist();
+        }
+      }
     }
   );
+  sheet._detailId = s.id;
   holo($('.card', sheet));
   bindPlayer(sheet);
+  if (play) $('[data-play]', sheet)?.click();
 }
+
+/* ---------- マイリストの画面 ---------- */
+let listSort = 'added';
+function renderMylist() {
+  const items = (S.mylist || [])
+    .map((m) => ({ ...m, s: byId.get(m.id), lv: (S.oshiLv || {})[m.id] || 1 }))
+    .filter((x) => x.s);
+  if (listSort === 'lv') items.sort((a, b) => b.lv - a.lv || b.at - a.at);
+  else items.sort((a, b) => b.at - a.at);
+  $('#v-list').innerHTML = `
+    <section class="zhead ml-head">
+      <h1 class="zukan-title">マイリスト</h1>
+      <p class="zukan-n"><b class="num">${items.length}</b> 曲<span class="num">かけら ${S.shards.toLocaleString('ja-JP')}</span></p>
+      <p class="rank-note">${RANK_NOTE}</p>
+      <div class="seg" role="tablist">
+        <button type="button" role="tab" data-sort="added" aria-selected="${listSort === 'added'}">追加順</button>
+        <button type="button" role="tab" data-sort="lv" aria-selected="${listSort === 'lv'}">推しレベル順</button>
+      </div>
+    </section>
+    ${
+      items.length
+        ? `<ol class="ml-list">${items.map(mlRow).join('')}</ol>`
+        : `<div class="showcase-empty">まだ曲がありません<br><small>結果のカードや図鑑の ${HEART_OFF} で、好きな曲を入れよう</small></div>`
+    }`;
+}
+function mlRow({ s, lv }) {
+  const max = lv >= OSHI_MAX;
+  const cost = max ? 0 : oshiCost(lv);
+  return `<li class="ml-row ot-${oshiTier(lv)}">
+    <button class="ml-open" type="button" data-id="${s.id}">
+      <img src="${thumb(s.id, 'mqdefault')}" alt="" loading="lazy" width="320" height="180" />
+      <span class="ml-main">
+        <b class="ml-title">${esc(s.title)}</b>
+        <span class="ml-p">${esc(s.producer)}</span>
+        <span class="ml-v"><span class="rar r-${s.rarity}" title="再生回数ランク">${s.rarity}</span><span class="num">${viewsHTML(s.views)}</span></span>
+      </span>
+    </button>
+    <div class="ml-oshi"><span class="ml-lv num">${HEART_ON} Lv.${lv}${max ? ' MAX' : ''}</span>${pips(lv)}</div>
+    <div class="ml-acts">
+      <button class="btn btn-quiet ml-btn" type="button" data-listen-ml="${s.id}">▶ 聴く</button>
+      <button class="btn ${max ? '' : 'btn-primary'} ml-btn" type="button" data-up="${s.id}" ${max || S.shards < cost ? 'disabled' : ''}>${max ? 'MAX' : `強化 ${ICON.shard}<span class="num">${cost}</span>`}</button>
+      ${heartBtn(s.id, 'ml-heart')}
+    </div>
+  </li>`;
+}
+$('#v-list').addEventListener('click', (e) => {
+  const so = e.target.closest('[data-sort]');
+  if (so) {
+    listSort = so.dataset.sort;
+    sfx.tap();
+    return renderMylist();
+  }
+  const up = e.target.closest('[data-up]');
+  if (up) {
+    if (oshiUp(up.dataset.up)) renderMylist();
+    return;
+  }
+  const li = e.target.closest('[data-listen-ml]');
+  if (li) return openDetail(byId.get(li.dataset.listenMl), { play: true });
+  const op = e.target.closest('.ml-open');
+  if (op) openDetail(byId.get(op.dataset.id));
+});
 
 function openExchange(s) {
   const cost = SHARD_COST[s.rarity];
@@ -1040,15 +1254,17 @@ function openExchange(s) {
 let zukanMode = 'rarity';
 function zcell(s) {
   if (owns(s.id)) {
-    return `<button class="zcell r-${s.rarity}" type="button" data-id="${s.id}">
+    return `<div class="zcell r-${s.rarity} ${oshiClass(s.id)}" data-id="${s.id}">
+      <button class="zopen" type="button" aria-label="${esc(s.title)} を開く"></button>
       <img src="${thumb(s.id, 'mqdefault')}" alt="" loading="lazy" decoding="async" width="320" height="180" />
       <span class="zname">${esc(s.title)}</span>
       <span class="zp">${esc(s.producer)}</span>
       <span class="zv num">${formatViews(s.views)}</span>
       ${S.newIds.includes(s.id) ? '<i class="znew">NEW</i>' : ''}
       ${S.owned[s.id] > 1 ? `<span class="zx num">×${S.owned[s.id]}</span>` : ''}
-      ${S.fav === s.id ? '<span class="zfav">推し</span>' : ''}
-    </button>`;
+      ${oshiLv(s.id) ? `<span class="zlv num">${HEART_ON}Lv.${oshiLv(s.id)}</span>` : ''}
+      ${heartBtn(s.id, 'zheart')}
+    </div>`;
   }
   return `<button class="zcell zlock r-${s.rarity}" type="button" data-lock="${s.id}">
     <span class="zq">？</span>
@@ -1094,8 +1310,9 @@ function renderZukan() {
       <p class="zukan-n"><b class="num">${own}</b> / ${songs.length} 曲<span class="num">${pct()}%</span></p>
       <div class="bar bar-thick"><span style="width:${(own / songs.length) * 100}%"></span></div>
       <p class="zhelp">？のカードは、かけらで交換できます（手持ち <b class="num">${S.shards}</b>）</p>
+      <p class="rank-note">${RANK_NOTE}</p>
       <div class="seg seg3" role="tablist">
-        <button type="button" role="tab" data-mode="rarity" aria-selected="${zukanMode === 'rarity'}">レア度</button>
+        <button type="button" role="tab" data-mode="rarity" aria-selected="${zukanMode === 'rarity'}">ランク</button>
         <button type="button" role="tab" data-mode="vocal" aria-selected="${zukanMode === 'vocal'}">ボーカル</button>
         <button type="button" role="tab" data-mode="p" aria-selected="${zukanMode === 'p'}">P 別</button>
       </div>
@@ -1129,7 +1346,7 @@ function renderMe() {
       ${
         fav
           ? `<div class="showcase">${cardHTML(fav, { big: true, frame: S.frame })}</div>`
-          : `<div class="showcase-empty">推しカードを 1 枚飾れます<br><small>図鑑でカードを開き「推しにする」</small></div>`
+          : `<div class="showcase-empty">カードを 1 枚飾れます<br><small>図鑑でカードを開き「プロフィールに飾る」</small></div>`
       }
     </section>
     <section class="stats">
@@ -1262,7 +1479,7 @@ function shareProfile() {
 function openTutorial(then) {
   const pages = [
     ['パックを開ける', '「1曲引く」で何回でも引けます。開いたら<b>帯を指で右へなぞる</b>と破れます（タップでも開きます）。中からもれる光の色が、レア度の予感。虹色なら UR 確定。'],
-    ['再生数がレア度', `YouTube の再生数が多い曲ほどレア。${[...RARITIES].reverse().map((r) => `${r.key} ${r.label}`).join('、')}。開けた曲は、その場で公式の埋め込みプレイヤーで聴けます。`],
+    ['再生回数ランク', `YouTube の再生回数が多い曲ほど出にくい「再生回数ランク」（曲の良し悪しではなく、再生回数の目安です）。好きな曲は ♡ でマイリストに入れて、かけらで推しレベルを育てられます。${[...RARITIES].reverse().map((r) => `${r.key} ${r.label}`).join('、')}。開けた曲は、その場で公式の埋め込みプレイヤーで聴けます。`],
     ['かけらで解放', `引くたびに<b>かけら</b>が貯まります（ダブりはさらに多め）。かけら ${UNLOCKS[0].cost} で<b>10連</b>、その先は<b>ボーカル別パック</b>（${packs
       .filter((p) => p.key !== 'all')
       .map((p) => p.label)
