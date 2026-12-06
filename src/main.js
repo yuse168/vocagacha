@@ -1145,6 +1145,7 @@ function openDetail(s, { play = false } = {}) {
     ${oshiPanel(s)}
     ${playerHTML(s)}
     <p class="owned-n">引いた回数 <b class="num">${S.owned[s.id] || 0}</b></p>
+    ${SUGGEST_ON ? `<div class="vfix"><button type="button" class="link vfix-open" data-act="vfix">ボーカルが違う？${s.vocalSource === 'none' || s.vocalCheck ? '（この曲は不確か）' : ''}</button></div>` : ''}
     <div class="sheet-actions">
       <button class="btn" data-act="fav" type="button">${isFav ? 'プロフィールに飾っています' : 'プロフィールに飾る'}</button>
       <button class="btn" data-act="share" type="button">X に投稿</button>
@@ -1160,6 +1161,7 @@ function openDetail(s, { play = false } = {}) {
         closeSheet();
         if (tab === 'me') renderMe();
       } else if (act === 'share') shareToX([s]);
+      else if (act === 'vfix') openVocalFix(s);
       else if (e.target.closest('[data-up]')) {
         if (oshiUp(s.id)) {
           openDetail(s);
@@ -1172,6 +1174,52 @@ function openDetail(s, { play = false } = {}) {
   holo($('.card', sheet));
   bindPlayer(sheet);
   if (play) $('[data-play]', sheet)?.click();
+}
+
+/* ---------- ボーカルの修正提案（Cloudflare Pages Functions に送る。個人情報は集めない） ---------- */
+const SUGGEST_ON = /\.pages\.dev$/.test(location.hostname) || (import.meta.env.DEV && location.search.includes('suggest'));
+const FIX_VOICES = ['初音ミク', '鏡音リン', '鏡音レン', '巡音ルカ', 'GUMI', 'IA', '可不', '重音テト', '結月ゆかり', 'KAITO', 'MEIKO', 'v flower', '星界', '裏命', '歌愛ユキ', '音街ウナ', 'ONE', '小春六花', '知声', '足立レイ', 'その他'];
+function openVocalFix(s) {
+  const cur = new Set(s.vocals);
+  openSheet(
+    `
+    <h2 class="sheet-title">ボーカルの修正を提案</h2>
+    <p class="vf-song"><b>${esc(s.title)}</b>／${esc(s.producer)}<br><small>いまの表示：${esc(vocalText(s))}</small></p>
+    <p class="vf-q">正しいボーカルを選んでください（複数可）</p>
+    <div class="vf-chips">${FIX_VOICES.map((v) => `<label class="vf-chip"><input type="checkbox" value="${esc(v)}" ${cur.has(v) ? 'checked' : ''}><span>${esc(v)}</span></label>`).join('')}</div>
+    <label class="vf-note-l">一覧に無いとき・ひとこと（任意・80 字まで）<input class="vf-note" maxlength="80" placeholder="例：重音テト SV"></label>
+    <p class="ex-note">名前やメールは送りません。いただいた提案は、管理人が確かめてからまとめて直します（すぐには反映されません）。</p>
+    <div class="sheet-actions">
+      <button class="btn btn-primary" data-act="send" type="button">送る</button>
+      <button class="btn btn-quiet" data-close type="button">やめる</button>
+    </div>`,
+    async (e) => {
+      const btn = e.target.closest('[data-act="send"]');
+      if (!btn) return;
+      const sheet = $('#sheet');
+      const vocals = $$('.vf-chip input:checked', sheet).map((i) => i.value);
+      const note = $('.vf-note', sheet).value.trim();
+      if (!vocals.length && !note) return toast('ボーカルを選ぶか、ひとこと書いてください');
+      btn.disabled = true;
+      btn.textContent = '送っています…';
+      try {
+        const res = await fetch(`${import.meta.env.BASE_URL}api/suggest`, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ id: s.id, vocals, note }),
+        });
+        if (res.status === 429) throw new Error('多すぎ');
+        if (!res.ok) throw new Error(String(res.status));
+        closeSheet();
+        sfx.coin();
+        toast('提案を受け取りました。ありがとうございます');
+      } catch (err) {
+        btn.disabled = false;
+        btn.textContent = '送る';
+        toast(err.message === '多すぎ' ? '短い時間に送りすぎです。しばらくしてからどうぞ' : '送れませんでした。時間をおいて試してください');
+      }
+    }
+  );
 }
 
 /* ---------- マイリストの画面 ---------- */

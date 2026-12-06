@@ -162,3 +162,17 @@
   /* 10 連から開いた詳しくは、開封の画面より手前に */
   .sheet { z-index: 45; }
 }
+
+/* ボーカルの修正提案 */
+.vfix { margin-top: 6px; text-align: center; }
+.vfix-open { font-size: 13px; color: var(--ink-2); }
+.vf-song { margin: 0 0 10px; font-size: 14px; }
+.vf-song small { color: var(--ink-3); }
+.vf-q { margin: 0 0 6px; font-size: 13px; color: var(--cyan); font-weight: 800; }
+.vf-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.vf-chip input { position: absolute; opacity: 0; pointer-events: none; }
+.vf-chip span { display: inline-block; min-height: 36px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; line-height: 34px; color: var(--ink-2); background: rgb(255 255 255 / 0.03); cursor: pointer; }
+.vf-chip input:checked + span { border-color: var(--magenta); color: #fff; background: rgb(255 47 168 / 0.25); box-shadow: var(--glow-m); }
+.vf-chip input:focus-visible + span { outline: 2px solid var(--cyan); }
+.vf-note-l { display: block; margin-top: 12px; font-size: 12px; color: var(--ink-2); }
+.vf-note { display: block; width: 100%; margin-top: 4px; min-height: 42px; padding: 0 10px; border: 1px solid var(--line); border-radius: 8px; background: #05060d; color: var(--ink); font: inherit; font-size: 16px; }

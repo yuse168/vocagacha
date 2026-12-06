@@ -1,0 +1,9 @@
+# Cloudflare Pages（vocagacha.pages.dev）。ビルドは `npm run build:cf`、出力は dist。
+# KV の id は `npx wrangler@4 kv namespace create SUGGEST` で作って、下に書く（ログイン後）。
+name = "vocagacha"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "SUGGEST"
+id = "REPLACE_AFTER_LOGIN"
