@@ -386,3 +386,42 @@ body::after { /* 走査線 */
 .unlock-pack { height: 110px; margin-top: -64px; }
 .unlock-box { margin-top: 40px; }
 .skin-pack .pack-hint { margin-top: 30px; }
+
+/* =========================================================
+ * サムネイルは 16:9 のまま全部見せる。ネオン枠は border-image で 9 分割して伸ばす（角の飾りは崩さない）
+ * ========================================================= */
+.skin-frames .card .frame-img { display: none; }
+.skin-frames .card .jacket,
+.skin-frames .result-one .card .jacket,
+.skin-frames .big-reveal .card .jacket {
+  width: 92%; aspect-ratio: auto; margin: 10px auto 0; box-sizing: border-box;
+  border: 16px solid transparent; border-image: var(--frame-img) 64 / 16px stretch;
+  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--c) 70%, transparent));
+}
+.skin-frames .card.r-GOD .jacket { border-width: 20px; border-image: var(--frame-img) 80 / 20px stretch; aspect-ratio: auto; }
+.skin-frames .card .art { position: relative; inset: auto; display: block; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 2px; }
+.skin-frames .card .art img { width: 100%; height: 100%; object-fit: cover; transform: none; }
+.skin-frames .card .jacket::after { inset: 0; }
+.skin-frames .new { top: 6px; right: 6px; }
+.skin-frames .result-one .card, .skin-frames .big-reveal .card { max-width: 380px; }
+
+/* 10 連：2 列、サムネイルは 16:9 */
+.grid10 { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.slot { aspect-ratio: 7 / 5; }
+.slot-front img { flex: none; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.skin-frames .slot-front { padding: 0; border: 8px solid transparent; border-image: var(--frame-img) 64 / 8px stretch; background: #05060d; justify-content: space-between; }
+.skin-frames .slot-front::after { display: none; }
+.skin-frames .slot-rar { margin: 0; font-size: 12px; line-height: 18px; }
+.slot-new { top: 10px; right: 10px; font-size: 11px; }
+.ten-now { margin: 16px 0 0; font-size: 14px; color: var(--ink-2); }
+.ten-now b { color: var(--ink); }
+
+/* 当たった曲のプレイヤー */
+.player.auto { margin-top: 14px; }
+.yt-box { width: 100%; aspect-ratio: 16 / 9; min-height: 200px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #000; box-shadow: var(--glow-c); }
+.yt-box iframe { display: block; width: 100%; height: 100%; border: 0; }
+.yt-ctrl { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+.yt-status { flex: 1; font-size: 12px; color: var(--ink-2); line-height: 1.4; }
+.yt-btn { flex: none; min-height: 40px; padding: 0 12px; border: 1px solid var(--cyan); border-radius: 8px; background: rgb(57 243 255 / 0.08); color: var(--cyan); font-weight: 800; font-size: 13px; }
+.yt-btn[data-listen] { border-color: var(--magenta); color: #fff; background: var(--magenta); box-shadow: var(--glow-m); }
+.yt-btn[aria-pressed='true'] { border-color: var(--ink-3); color: var(--ink-3); }

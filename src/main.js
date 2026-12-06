@@ -11,6 +11,7 @@ import { achievementList, checkAchievements, FRAMES, frameUnlocked } from './ach
 import { sfx, setSound, soundCredits } from './sound.js';
 import { buzz, BUZZ, confetti, flyTo, holo, wait } from './fx.js';
 import { equalizer, waveform, pulse } from './viz.js';
+import { loadYT, mountPlayer, pauseCurrent } from './player.js';
 import './vocalo.css';
 import { saveResultImage, saveProfileImage } from './shareImage.js';
 
@@ -328,10 +329,89 @@ function playerHTML(s) {
     </div>`;
 }
 
+/* 当たった曲の自動再生（開封の演出が終わってから） */
+const REVEAL_MS = { N: 900, R: 1000, HR: 1300, SR: 1700, SSR: 2100, UR: 2700, LR: 3500, GOD: 4300 };
+function autoPlayerHTML(s) {
+  const off = S.music === false;
+  return `
+    <div class="player auto">
+      <div class="yt-box"></div>
+      <div class="yt-ctrl">
+        <span class="yt-status">${off ? '自動再生はオフ（プロフィールの設定）' : '開封が終わったら、この曲が流れます'}</span>
+        <button type="button" class="yt-btn" data-listen ${off ? '' : 'hidden'}>▶ 聴く</button>
+        <button type="button" class="yt-btn" data-mute aria-pressed="${Boolean(S.musicMuted)}">${S.musicMuted ? 'ミュート中' : '音あり'}</button>
+      </div>
+      <a class="yt-link" href="${watchUrl(s.id)}" target="_blank" rel="noopener">YouTube で開く・${esc(s.channel || s.producer)}</a>
+    </div>`;
+}
+async function startAuto(root, s, delay) {
+  const box = $('.player.auto', root);
+  if (!box) return;
+  const status = $('.yt-status', box);
+  const listen = $('[data-listen]', box);
+  const muteBtn = $('[data-mute]', box);
+  let p = null;
+  const label = () => {
+    muteBtn.textContent = S.musicMuted ? 'ミュート中' : '音あり';
+    muteBtn.setAttribute('aria-pressed', String(Boolean(S.musicMuted)));
+  };
+  muteBtn.addEventListener('click', () => {
+    if (p && p.isMuted() && !S.musicMuted) {
+      // 自動再生のために音なしになっていたものを、このタップで音ありに
+      p.unMute();
+      if (p.getPlayerState() !== 1) p.playVideo();
+      status.textContent = '再生中';
+      label();
+      return;
+    }
+    S.musicMuted = !S.musicMuted;
+    save();
+    label();
+    if (!p) return;
+    if (S.musicMuted) p.mute();
+    else {
+      p.unMute();
+      if (p.getPlayerState() !== 1) p.playVideo();
+    }
+  });
+  listen.addEventListener('click', () => {
+    if (!p) return;
+    if (!S.musicMuted) p.unMute();
+    p.playVideo();
+    listen.hidden = true;
+    status.textContent = '始まらないときは、動画の ▶ をタップしてください';
+  });
+  try {
+    p = await mountPlayer($('.yt-box', box), s.id, {
+      delay,
+      muted: Boolean(S.musicMuted),
+      autoplay: S.music !== false,
+      onState: (st) => {
+        if (st === 'playing') {
+          status.textContent = '再生中';
+          listen.hidden = true;
+        } else if (st === 'muted') {
+          status.textContent = S.musicMuted ? 'ミュートで再生中' : '音なしで再生中。「音を出す」で音が出ます';
+          if (!S.musicMuted) muteBtn.textContent = '音を出す';
+          listen.hidden = true;
+        } else if (st === 'blocked') {
+          status.textContent = 'この端末では自動再生が止められました';
+          listen.hidden = false;
+        } else if (st === 'error') {
+          status.textContent = 'この動画は埋め込みで再生できません';
+        }
+      },
+    });
+  } catch {
+    status.textContent = 'プレイヤーを読み込めませんでした';
+  }
+}
+
 function bindPlayer(root) {
   root.addEventListener('click', (e) => {
     const btn = e.target.closest('[data-play]');
     if (!btn) return;
+    pauseCurrent();
     const s = byId.get(btn.dataset.play);
     const frame = document.createElement('iframe');
     frame.className = 'yt';
@@ -361,6 +441,7 @@ async function startDraw(kind) {
   const pack = packOf(S.pack);
   const results = game.draw(kind, pack); // 図鑑の NEW の数は、開封を見せ終わってから更新する
   if (!results) return;
+  if (S.music !== false) loadYT().catch(() => {}); // このタップを起点にプレイヤーを読み込み始める
   busy = true;
   sfx.tap();
   try {
@@ -601,9 +682,10 @@ function showSingle(stage, r, kind) {
     <p class="result-label r-text-${s.rarity}">${rarityLine(s.rarity)}</p>
     ${cardHTML(s, { big: true, fresh: r.fresh })}
     ${shardLine([r])}
-    ${playerHTML(s)}
+    ${autoPlayerHTML(s)}
     ${actionsHTML(kind)}`;
   stage.append(wrap);
+  startAuto(wrap, s, REVEAL_MS[s.rarity]);
   holo($('.card', wrap));
   bindPlayer(wrap);
   bindActions(wrap, [r], kind);
@@ -701,6 +783,10 @@ async function showTen(stage, results, kind) {
     .join('');
   list.hidden = false;
   list.insertAdjacentHTML('beforebegin', shardLine(order));
+  // 10 連は、最後に出た最高レアの曲を流す
+  const top = order[order.length - 1].song;
+  list.insertAdjacentHTML('beforebegin', `<p class="ten-now">いちばん上の曲：<b>${esc(top.title)}</b>（${top.rarity}）</p>${autoPlayerHTML(top)}`);
+  startAuto(wrap, top, 500);
   wrap.insertAdjacentHTML('beforeend', actionsHTML(kind));
   list.addEventListener('click', (e) => {
     const row = e.target.closest('[data-row]');
@@ -952,6 +1038,8 @@ function renderMe() {
     <div class="settings">
       <button type="button" class="set" id="set-sound" aria-pressed="${S.sound}">効果音<b>${S.sound ? 'ON' : 'OFF'}</b></button>
       <button type="button" class="set" id="set-haptics" aria-pressed="${S.haptics}">振動<b>${S.haptics ? 'ON' : 'OFF'}</b></button>
+      <button type="button" class="set" id="set-music" aria-pressed="${S.music !== false}">当たった曲を流す<b>${S.music !== false ? 'ON' : 'OFF'}</b></button>
+      <button type="button" class="set" id="set-mute" aria-pressed="${Boolean(S.musicMuted)}">曲の音<b>${S.musicMuted ? 'ミュート' : 'あり'}</b></button>
       <button type="button" class="set" id="set-tutorial">遊び方<b>見る</b></button>
       <button type="button" class="set" id="set-about">このサイトについて<b>見る</b></button>
     </div>
@@ -984,6 +1072,12 @@ $('#v-me').addEventListener('click', (e) => {
     S.haptics = !S.haptics;
     save();
     buzz(BUZZ.R);
+    renderMe();
+  } else if (id === 'set-music' || id === 'set-mute') {
+    if (id === 'set-music') S.music = S.music === false;
+    else S.musicMuted = !S.musicMuted;
+    save();
+    sfx.tap();
     renderMe();
   } else if (id === 'set-tutorial') openTutorial();
   else if (id === 'set-about') openAbout();
