@@ -22,10 +22,10 @@ API キーはサイトに入れない（データは取得済みの JSON を静�
 
 ```
 npx wrangler@4 login     # ゆせさんがブラウザーで承認（期限切れのときも）
-npm run deploy:cf        # --mode cloudflare でビルドし、vocagacha に出す
+npm run deploy:cf        # --mode cloudflare でビルド → scripts/check_dist.mjs で検査 → vocagacha に出す
 ```
 
-- 出す前に dist を検査し、YOUTUBE_API_KEY の値・`AIza…` の形・追加待ちの曲（event_pool.json・その videoId）が 0 件のときだけ deploy する。
+- `deploy:cf` は build のあと、deploy の前に `scripts/check_dist.mjs` を必ず通す。dist に YOUTUBE_API_KEY（環境変数）の値・`AIza…` の形の文字列・追加待ちの曲（event_pool.json などのファイル、event_pool にだけある曲の videoId 8 件）が 1 件でもあれば、または環境変数にキーが無くて検査できなければ、止まって deploy しない。キーの値は出力しない。キーがユーザーの環境変数にしか無く、いまのシェルに入っていないときは、PowerShell で先に `$env:YOUTUBE_API_KEY=[Environment]::GetEnvironmentVariable('YOUTUBE_API_KEY','User')` を実行する。
 - OGP・X カードの URL は、どちらでビルドしても pages.dev（`vite.config.js` の site-url）。
 
 ### 前のアドレス：GitHub Pages（https://yuse168.github.io/vocagacha/）
