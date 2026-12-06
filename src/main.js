@@ -10,6 +10,8 @@ const [R_SR, R_SSR, R_UR, R_LR] = ['SR', 'SSR', 'UR', 'LR'].map(rank);
 import { achievementList, checkAchievements, FRAMES, frameUnlocked } from './achievements.js';
 import { sfx, setSound, soundCredits } from './sound.js';
 import { buzz, BUZZ, confetti, flyTo, holo, wait } from './fx.js';
+import { equalizer, waveform, pulse } from './viz.js';
+import './vocalo.css';
 import { saveResultImage, saveProfileImage } from './shareImage.js';
 
 const SITE_NAME = 'ボカロ曲ガチャ';
@@ -155,7 +157,9 @@ function packInner(pack = packOf(S.pack)) {
       <span class="pack-kind">${pack.key === 'all' ? '全曲' : 'ボーカル別'}</span>
       <span class="pack-name">${esc(name)}</span>
       <span class="disc" aria-hidden="true"><span></span></span>
-      <span class="pack-count num">${pack.songs.length} 曲</span>
+      <canvas class="pack-wave" aria-hidden="true"></canvas>
+      <span class="knobs" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span class="pack-count num">${pack.songs.length} SONGS</span>
     </span>`;
 }
 
@@ -165,6 +169,7 @@ function renderGacha() {
   const puN = pu ? pack.songs.filter((s) => s.producer === pu).length : 0;
   const next = nextUnlock();
   $('#v-gacha').innerHTML = `
+    <canvas class="eq eq-home" aria-hidden="true"></canvas>
     <div class="banners" role="tablist" aria-label="ガチャを選ぶ">
       ${packs
         .map((p, i) => {
@@ -212,6 +217,8 @@ function renderGacha() {
     <p class="legal-short">非公式ファンサイトです。曲・MV・サムネイルの権利は各作者と権利者にあります。ボーカル名は文字だけで表示しています。<button type="button" class="link" id="about-link">このサイトについて</button></p>
   `;
   $('#pack').addEventListener('click', () => startDraw('single'));
+  equalizer($('.eq-home'), { bars: 32 });
+  waveform($('#pack .pack-wave'));
   $('#about-link').addEventListener('click', openAbout);
   const sel = $('.banner[aria-selected="true"]');
   if (sel) sel.parentElement.scrollLeft = sel.offsetLeft - (sel.parentElement.clientWidth - sel.clientWidth) / 2;
@@ -436,6 +443,8 @@ async function opening(results, kind) {
     <div class="flash" aria-hidden="true"></div>
     <div class="rays" aria-hidden="true"></div>
     <div class="fx-light" aria-hidden="true"></div>
+    <canvas class="stage-wave" aria-hidden="true"></canvas>
+    <canvas class="eq eq-stage" aria-hidden="true"></canvas>
     <div class="stage-pack" style="${packStyle(S.pack)}">${packInner()}</div>
     <p class="stamp" aria-hidden="true">${stampText(shown)}</p>
     <p class="god-slam" aria-hidden="true">GOD<small>1.5億回再生〜</small></p>
@@ -444,6 +453,9 @@ async function opening(results, kind) {
   document.body.classList.add('lock');
   await wait(20);
   stage.classList.add('in');
+  waveform($('.stage-wave', stage), { width: 3 });
+  equalizer($('.eq-stage', stage), { bars: 24 });
+  waveform($('.stage-pack .pack-wave', stage));
 
   let stamped = false;
   await tearInteraction(stage, (p) => {
@@ -490,6 +502,7 @@ async function opening(results, kind) {
   }
 
   stage.classList.add('burst', `burst-${top}`);
+  pulse(0.4 + rank(top) * 0.08); // 開封で波形が走る（上の段ほど大きく）
   if (rank(top) >= R_SR) sfx.burst();
   if (results.length === 1) {
     if (top !== 'GOD') sfx.reveal(top);

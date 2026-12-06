@@ -25,6 +25,23 @@ function ac() {
   }
 }
 
+/* すべての音をここに通す（画面の波形・イコライザーが音に合わせて動くように） */
+let master = null;
+let analyser = null;
+function out(c) {
+  if (!master) {
+    master = c.createGain();
+    analyser = c.createAnalyser();
+    analyser.fftSize = 256;
+    analyser.smoothingTimeConstant = 0.75;
+    master.connect(analyser);
+    master.connect(c.destination);
+  }
+  return master;
+}
+/** 画面の波形用。まだ音が鳴っていなければ null */
+export const getAnalyser = () => analyser;
+
 function tone(c, { freq, start = 0, dur = 0.2, type = 'triangle', gain = 0.18, glideTo }) {
   const t = c.currentTime + start;
   const o = c.createOscillator();
@@ -35,7 +52,7 @@ function tone(c, { freq, start = 0, dur = 0.2, type = 'triangle', gain = 0.18, g
   g.gain.setValueAtTime(0.0001, t);
   g.gain.exponentialRampToValueAtTime(gain, t + 0.012);
   g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
-  o.connect(g).connect(c.destination);
+  o.connect(g).connect(out(c));
   o.start(t);
   o.stop(t + dur + 0.05);
 }
@@ -55,7 +72,7 @@ function noise(c, { start = 0, dur = 0.25, gain = 0.25, from = 1800, to = 5200 }
   f.frequency.exponentialRampToValueAtTime(to, t + dur);
   const g = c.createGain();
   g.gain.value = gain;
-  src.connect(f).connect(g).connect(c.destination);
+  src.connect(f).connect(g).connect(out(c));
   src.start(t);
 }
 
@@ -215,7 +232,7 @@ function playFile(key) {
   const g = c.createGain();
   g.gain.value = SOUND_FILES[key].volume ?? 0.8;
   src.buffer = buf;
-  src.connect(g).connect(c.destination);
+  src.connect(g).connect(out(c));
   src.start();
   if (key === 'tension') playing.tension = { src, g };
   return true;

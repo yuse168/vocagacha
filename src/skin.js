@@ -1,7 +1,22 @@
 // 見た目の画像素材の置き場所（ここ 1 か所）。
 // 元素材は art_src/socage/（Codex 作）。整えて WebP にしたものを public/skin/ に置き、ここにパスを書く。
 // null にすると、その部分は CSS のグラデーションで代わりに描く。
-export const SKIN = {
+// いまの見た目は「ボカロらしさ」（src/vocalo.css）。金・宝石の素材（art_src/socage）は使わない。
+// art_src/vocalo/ の素材が届いたら、整えて public/skin/vocalo/ に置き、下の VOCALO に書く。
+const VOCALO = {
+  bg: null,
+  stage: null,
+  btnPrimary: null,
+  btnGold: null,
+  shard: null,
+  gem: null,
+  light: null,
+  packs: {},
+  frames: {},
+};
+export const SKIN = VOCALO;
+// 前のソシャゲ風（金・宝石）の素材。戻すときは SKIN = SOCAGE
+export const SOCAGE = {
   bg: 'skin/bg-blue.webp', // 画面全体の背景
   stage: 'skin/bg-pink.webp', // 開封の画面の背景
   btnPrimary: 'skin/btn-red.webp', // 「1回引く」などのボタン土台
