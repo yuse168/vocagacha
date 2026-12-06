@@ -12,6 +12,7 @@ export default defineConfig(({ command, mode }) => {
   const siteUrl = URLS[mode] || URLS.production;
   return {
     base: command === 'build' ? new URL(siteUrl).pathname : '/',
+    build: { target: 'es2022' }, // 曲のデータを await で読むため
     plugins: [
       {
         name: 'site-url',

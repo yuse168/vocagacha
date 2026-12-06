@@ -1,6 +1,6 @@
 // ホーム画面から開いたときに速く出すための最小の Service Worker。
 // 自分のサイトのファイルだけを扱う（YouTube のサムネイル・動画・フォントは触らない）。
-const CACHE = 'vocagacha-v2';
+const CACHE = 'vocagacha-v3';
 const SCOPE = self.registration.scope;
 
 self.addEventListener('install', (e) => {
@@ -32,6 +32,17 @@ self.addEventListener('fetch', (e) => {
             return res;
           })
       )
+    );
+  } else if (req.url.startsWith(`${SCOPE}songs.json`)) {
+    // 曲のデータ：ネットから新しいものを取り、つながらないときだけ保存分
+    e.respondWith(
+      fetch(req)
+        .then((res) => {
+          const copy = res.clone();
+          if (res.ok) caches.open(CACHE).then((c) => c.put(`${SCOPE}songs.json`, copy));
+          return res;
+        })
+        .catch(() => caches.match(`${SCOPE}songs.json`))
     );
   } else if (req.mode === 'navigate') {
     // ページはまずネットから（更新がすぐ届くように）。つながらないときだけ保存分

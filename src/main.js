@@ -1,7 +1,15 @@
 import './style.css';
 import './theme.css';
 import { applySkin, packStyle } from './skin.js';
-import data from './data/songs.json';
+// 曲のデータは JS に入れず、public/songs.json を別に読む（JS を軽く、データだけ差し替えられるように）
+const data = await fetch(`${import.meta.env.BASE_URL}songs.json`, { cache: 'no-cache' })
+  .then((r) => r.json())
+  .then((d) => ({
+    ...d,
+    songs: d.rows.map(([id, title, producer, views, vocals, channel, check]) => ({
+      id, title, producer, views, channel, vocals: vocals ? vocals.split('|') : [], vocalCheck: Boolean(check),
+    })),
+  }));
 import { RARITIES, ORDER, rank, best, rarityOf, rarityLabel, formatViews, formatDate, activeRates } from './rarity.js';
 import { S, save, owns, ownedCount } from './store.js';
 import { createGame, checkIn, makePacks, makeUnlocks, isUnlocked, OSHI_MAX, oshiCost, PITY, PITY_TIER, TEN_TIER, BASE_SHARDS, SHARD_COST, LOGIN_GIFT } from './game.js';
@@ -1145,7 +1153,7 @@ function openDetail(s, { play = false } = {}) {
     ${oshiPanel(s)}
     ${playerHTML(s)}
     <p class="owned-n">引いた回数 <b class="num">${S.owned[s.id] || 0}</b></p>
-    ${SUGGEST_ON ? `<div class="vfix"><button type="button" class="link vfix-open" data-act="vfix">ボーカルが違う？${s.vocalSource === 'none' || s.vocalCheck ? '（この曲は不確か）' : ''}</button></div>` : ''}
+    ${SUGGEST_ON ? `<div class="vfix"><button type="button" class="link vfix-open" data-act="vfix">ボーカルが違う？${s.vocalCheck ? '（この曲は不確か）' : ''}</button></div>` : ''}
     <div class="sheet-actions">
       <button class="btn" data-act="fav" type="button">${isFav ? 'プロフィールに飾っています' : 'プロフィールに飾る'}</button>
       <button class="btn" data-act="share" type="button">X に投稿</button>

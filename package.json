@@ -4,13 +4,13 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --host",
-    "build": "vite build",
+    "dev": "node scripts/build_data.mjs && vite --host",
+    "build": "node scripts/build_data.mjs && vite build",
     "preview": "vite preview --host",
-    "build:cf": "vite build --mode cloudflare",
-    "deploy:cf": "vite build --mode cloudflare && npx wrangler@4 pages deploy dist --project-name vocagacha --branch main",
-    "data:sample":"node scripts/build_sample.mjs",
-    "data:fetch": "node scripts/fetch_stats.mjs"
+    "build:cf": "node scripts/build_data.mjs && vite build --mode cloudflare",
+    "deploy:cf": "npm run build:cf && npx wrangler@4 pages deploy dist --project-name vocagacha --branch main",
+    "data:sample": "node scripts/build_sample.mjs && node scripts/build_data.mjs",
+    "data:fetch": "node scripts/fetch_stats.mjs && node scripts/build_data.mjs"
   },
   "devDependencies": {
     "vite": "6.3.5"
