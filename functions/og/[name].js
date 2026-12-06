@@ -23,3 +23,9 @@ export async function onRequestGet({ params, env, request, waitUntil }) {
   waitUntil(cache.put(key, res.clone()));
   return res;
 }
+
+// HEAD で先に確かめに来る取得ボットがあるので、同じ見出し（中身なし）を返す。無いとサイトの index.html が返ってしまう
+export async function onRequestHead(ctx) {
+  const res = await onRequestGet(ctx);
+  return new Response(null, { status: res.status, headers: res.headers });
+}

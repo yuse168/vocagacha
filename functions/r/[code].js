@@ -109,3 +109,9 @@ ${sorted
     headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300' },
   });
 }
+
+// HEAD で先に確かめに来る取得ボット向け（無い共有は 404 のまま）
+export async function onRequestHead(ctx) {
+  const res = await onRequestGet(ctx);
+  return new Response(null, { status: res.status, headers: res.headers });
+}
