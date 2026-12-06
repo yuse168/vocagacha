@@ -11,3 +11,4 @@ data/suggestions/
 public/songs.json
 data/harvest_raw.json
 data/harvest.json
+data/vocadb_raw.json

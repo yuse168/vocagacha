@@ -184,6 +184,7 @@ function sidePanelHTML() {
   const recent = (S.recent || []).map((id) => byId.get(id)).filter(Boolean).slice(0, 8);
   return `
     <aside class="side-r">
+      ${meterHTML('side')}
       <div class="side-box">
         <p class="pc-h">かけら</p>
         <p class="side-shards num">${S.shards.toLocaleString('ja-JP')}</p>
@@ -220,7 +221,7 @@ function renderGacha() {
   const puN = pu ? pack.songs.filter((s) => s.producer === pu).length : 0;
   const next = nextUnlock();
   $('#v-gacha').innerHTML = `
-    <div class="col c-eq"><canvas class="eq eq-home" aria-hidden="true"></canvas></div>
+    <div class="col c-eq">${meterHTML('top')}<canvas class="eq eq-home" aria-hidden="true"></canvas></div>
     <div class="col c-left"><p class="pc-h">ガチャを選ぶ</p>
     <div class="banners" role="tablist" aria-label="ガチャを選ぶ">
       ${packs
@@ -615,6 +616,7 @@ async function startDraw(kind) {
   // 最近引いた曲（PC の右の欄）
   S.recent = [...new Set([...results.map((r) => r.song.id).reverse(), ...(S.recent || [])])].slice(0, 12);
   save();
+  sendSpins(results.map((r) => r.song.id)); // イベントメーター（待たない。失敗してもガチャは続く）
   busy = true;
   sfx.tap();
   try {
@@ -1184,6 +1186,75 @@ function openDetail(s, { play = false } = {}) {
   if (play) $('[data-play]', sheet)?.click();
 }
 
+/* ---------- イベントメーター「みんなで 10,000 回まわしたら 3,000 曲追加！」（pages.dev のときだけ） ---------- */
+// 合計はサーバー（Pages Functions + D1）。通信が失敗してもガチャは普通に遊べ、メーターは「集計中」になるだけ。
+const EVENT_ON = /\.pages\.dev$/.test(location.hostname) || (import.meta.env.DEV && location.search.includes('event'));
+let eventState = null; // { total, goal, done }
+function meterHTML(where) {
+  if (!EVENT_ON) return '';
+  const st = eventState;
+  const mine = S.eventMine || 0;
+  if (!st) {
+    return `<section class="ev ev-${where}"><p class="ev-h">みんなで 10,000 回まわしたら <b>3,000 曲追加！</b></p><p class="ev-wait">集計中…</p><p class="ev-mine">あなたの貢献 <b class="num">${mine.toLocaleString('ja-JP')}</b> 回</p></section>`;
+  }
+  const pctv = Math.min(100, (st.total / st.goal) * 100);
+  return `<section class="ev ev-${where} ${st.done ? 'done' : ''}">
+    <p class="ev-h">みんなで ${st.goal.toLocaleString('ja-JP')} 回まわしたら <b>3,000 曲追加！</b></p>
+    <p class="ev-n"><b class="num">${st.total.toLocaleString('ja-JP')}</b><span class="num"> / ${st.goal.toLocaleString('ja-JP')} 回</span><span class="ev-pct num">${pctv.toFixed(1)}%</span></p>
+    <div class="ev-bar"><span style="width:${pctv}%"></span></div>
+    <p class="ev-left">${st.done ? '<b>達成！ 3,000 曲を追加準備中</b>' : `あと <b class="num">${(st.goal - st.total).toLocaleString('ja-JP')}</b> 回`}<span class="ev-mine">あなたの貢献 <b class="num">${mine.toLocaleString('ja-JP')}</b> 回</span></p>
+  </section>`;
+}
+function refreshMeter() {
+  for (const el of $$('.ev')) {
+    const where = el.classList.contains('ev-side') ? 'side' : 'top';
+    el.outerHTML = meterHTML(where);
+  }
+}
+function applyEvent(st) {
+  if (!st || typeof st.total !== 'number') return;
+  const was = eventState?.done;
+  eventState = { total: st.total, goal: st.goal, done: st.done };
+  refreshMeter();
+  if (st.done && !was && !S.eventSeen) {
+    S.eventSeen = true;
+    save();
+    confetti('GOD');
+    sfx.reveal('LR');
+    toast('<span class="toast-k">イベント達成</span>みんなで 10,000 回！<br><small>3,000 曲を追加準備中です</small>', 'toast-ach');
+  }
+}
+async function fetchEvent() {
+  if (!EVENT_ON) return;
+  try {
+    const r = await fetch(`${import.meta.env.BASE_URL}api/spins`, { cache: 'no-store' });
+    if (r.ok) applyEvent(await r.json());
+  } catch {}
+}
+async function sendSpins(ids) {
+  if (!EVENT_ON) return;
+  // 送れなかった分は端末にためて、次に送る（たまるのは最大 50 回ぶん）
+  const queue = [...(S.eventPending || []), ...ids].slice(-50);
+  S.eventPending = queue;
+  save();
+  while (S.eventPending.length) {
+    const batch = S.eventPending.slice(0, 10);
+    try {
+      const r = await fetch(`${import.meta.env.BASE_URL}api/spins`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ results: batch }) });
+      const j = await r.json().catch(() => null);
+      if (!r.ok && r.status !== 429) break;
+      S.eventPending = S.eventPending.slice(batch.length);
+      if (j?.added) S.eventMine = (S.eventMine || 0) + j.added;
+      save();
+      applyEvent(j);
+      if (r.status === 429) break; // 1 分あたりの上限。残りは捨てる
+    } catch {
+      break; // 通信できない。次のガチャのときにもう一度
+    }
+  }
+  refreshMeter();
+}
+
 /* ---------- ボーカルの修正提案（Cloudflare Pages Functions に送る。個人情報は集めない） ---------- */
 const SUGGEST_ON = /\.pages\.dev$/.test(location.hostname) || (import.meta.env.DEV && location.search.includes('suggest'));
 const FIX_VOICES = ['初音ミク', '鏡音リン', '鏡音レン', '巡音ルカ', 'GUMI', 'IA', '可不', '重音テト', '結月ゆかり', 'KAITO', 'MEIKO', 'v flower', '星界', '裏命', '歌愛ユキ', '音街ウナ', 'ONE', '小春六花', '知声', '足立レイ', 'その他'];
@@ -1688,6 +1759,8 @@ document.addEventListener('keydown', (e) => {
 function boot() {
   const reward = checkIn();
   showTab('gacha');
+  fetchEvent();
+  if (EVENT_ON) setInterval(fetchEvent, 60_000);
   const showLogin = () => reward && openLogin(reward);
   if (!S.tutorial) openTutorial(showLogin);
   else showLogin();

@@ -19,7 +19,7 @@ const read = (f) => {
     return [];
   }
 };
-const list = [...read('sample_songs.json'), ...read('candidates.json'), ...read('candidates2.json'), ...read('candidates3.json'), ...read('candidates4.json')];
+const list = [...read('sample_songs.json'), ...read('candidates.json'), ...read('candidates2.json'), ...read('candidates3.json'), ...read('candidates4.json'), ...read('candidates5.json')];
 const manual = (() => {
   try {
     return JSON.parse(readFileSync(new URL('../data/vocals_manual.json', import.meta.url), 'utf8'));
@@ -55,6 +55,8 @@ for (let i = 0; i < ids.length; i += 50) {
     }
     let voc = readVocals(v.snippet.title, v.snippet.description);
     if (!voc.vocals.length && manual[v.id]) voc = { vocals: manual[v.id].vocals, source: 'manual', hint: '' };
+    // VocaDB（公開データベース）の歌声のクレジット。動画にクレジットが無いときだけ使う
+    if (!voc.vocals.length && src.vocadbVocals?.length) voc = { vocals: src.vocadbVocals, source: 'vocadb', hint: '' };
     out.push({
       id: v.id,
       title: src.title,
@@ -63,9 +65,10 @@ for (let i = 0; i < ids.length; i += 50) {
       views: Number(v.statistics.viewCount || 0),
       vocals: voc.vocals, // 空なら画面では「その他」
       // 取得元：youtube-title／youtube-description（API の snippet）、manual（data/vocals_manual.json）、none
-      vocalSource: !voc.source ? 'none' : voc.source === 'manual' ? 'manual' : `youtube-${voc.source}`,
+      vocalSource: !voc.source ? 'none' : ['manual', 'vocadb'].includes(voc.source) ? voc.source : `youtube-${voc.source}`,
       vocalHint: voc.hint.slice(0, 40),
       // タイトルのクレジットで決まらなかった曲は「不確か」。画面の「ボーカルが違う？」で提案を集める対象
+      // VocaDB の歌声クレジットも、動画で確かめていないので「不確か」に入れる
       vocalCheck: voc.source !== 'title' && voc.source !== 'manual',
     });
   }

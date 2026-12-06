@@ -176,3 +176,26 @@
 .vf-chip input:focus-visible + span { outline: 2px solid var(--cyan); }
 .vf-note-l { display: block; margin-top: 12px; font-size: 12px; color: var(--ink-2); }
 .vf-note { display: block; width: 100%; margin-top: 4px; min-height: 42px; padding: 0 10px; border: 1px solid var(--line); border-radius: 8px; background: #05060d; color: var(--ink); font: inherit; font-size: 16px; }
+
+/* イベントメーター（スマホは上、PC は右の欄） */
+.ev { margin: 0 0 12px; padding: 10px 14px; border: 1px solid rgb(255 47 168 / 0.6); border-radius: 12px; background: linear-gradient(135deg, rgb(255 47 168 / 0.14), rgb(57 243 255 / 0.1)), rgb(11 16 32 / 0.92); text-align: left; }
+.ev-h { margin: 0; font-size: 13px; font-weight: 800; color: var(--ink); }
+.ev-h b { color: #ff7ccb; }
+.ev-n { display: flex; align-items: baseline; gap: 2px; margin: 4px 0 0; }
+.ev-n > b { font-size: 26px; font-weight: 900; color: #fff; text-shadow: 0 0 10px rgb(57 243 255 / 0.6); }
+.ev-n span { font-size: 13px; color: var(--ink-2); }
+.ev-pct { margin-left: auto; font-size: 18px !important; font-weight: 900; color: var(--cyan) !important; }
+.ev-bar { height: 10px; margin: 4px 0; border-radius: 2px; background: repeating-linear-gradient(90deg, rgb(255 255 255 / 0.08) 0 6px, transparent 6px 8px), #02040a; overflow: hidden; }
+.ev-bar span { display: block; height: 100%; background: linear-gradient(90deg, var(--cyan), #ff2fa8); box-shadow: 0 0 10px rgb(255 47 168 / 0.6); }
+.ev-left { display: flex; align-items: baseline; gap: 8px; margin: 0; font-size: 12px; color: var(--ink-2); }
+.ev-left > b, .ev-left b.num { color: var(--ink); }
+.ev-mine { margin-left: auto; font-size: 11px; color: var(--ink-3); }
+.ev-wait { margin: 6px 0 0; font-size: 13px; color: var(--ink-3); }
+.ev.done { border-color: #ffe14d; box-shadow: 0 0 18px rgb(255 225 77 / 0.35); }
+.ev.done .ev-bar span { background: linear-gradient(90deg, #39f3ff, #ff2fa8, #ffe14d); }
+.ev.done .ev-left > b { color: #ffe14d; }
+.ev-side { display: none; }
+@media (min-width: 1024px) {
+  .ev-top { display: none; }
+  .ev-side { display: block; margin: 0; }
+}

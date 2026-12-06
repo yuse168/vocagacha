@@ -106,6 +106,19 @@ npm run deploy:cf        # --mode cloudflare でビルドし、vocagacha に出�
 - 強化の演出は音ズの効果音（tier・coin・unlock、MAX は GOD のファンファーレ）。マイリストから外しても推しレベルは残る。
 - 前の「推しにする」（プロフィールに 1 枚飾る）は「プロフィールに飾る」に言い換えた。
 
+## イベントメーター「みんなで 10,000 回まわしたら 3,000 曲追加！」（pages.dev のときだけ）
+
+- 画面：スマホはホームの上、PC は右の欄。合計・％・あと何回・自分の貢献（端末に保存）。10 連は 10 回。達成したら演出と「追加準備中」。
+- 仕組み：`functions/api/spins.js`（Cloudflare Pages Functions）＋ D1。合計は `UPDATE ... SET total = total + ?` の 1 文で足すので、同時に送られても数え漏れ・二重カウントが出ない（KV は使わない）。
+  - 送るのはガチャの結果の動画 ID（1〜10 個）だけ。IP はハッシュにして、1 分あたり 40 回まで数える。個人情報は集めない。
+  - 通信が失敗してもガチャは普通に遊べる（メーターは「集計中」、送れなかった分は最大 50 回ぶん端末にためて次に送る）。
+  - 試験：node:sqlite で D1 の代わりを作り、同時に 200 件（10 連）送って 2,000 回が漏れなく足されること、回数制限、目標到達を確かめた。開発中は `npm run dev` の `?event` で、偽の /api/spins（vite.config.js）を使ってメーターを見られる。
+- 公開の手順（Cloudflare にログインしたあと）：
+  1. `npx wrangler@4 d1 create vocagacha` → 出た id を wrangler.toml の `database_id` に書く。
+  2. `npx wrangler@4 d1 migrations apply vocagacha --remote`（`migrations/0001_event.sql`。合計 0・目標 10,000 を作る）。
+  3. 提案フォームの KV と一緒に `npm run deploy:cf`。
+  - 今の合計を見る：`npx wrangler@4 d1 execute vocagacha --remote --command "SELECT * FROM event_total"`
+
 ## 当たった曲の自動再生（`src/player.js`）
 
 - YouTube 公式の埋め込み（IFrame Player API、youtube-nocookie）だけを使う。音源はダウンロードしない。プレイヤーは画面に見える大きさ（高さ 200px 以上）で出す。

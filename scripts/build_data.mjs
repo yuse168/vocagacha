@@ -7,7 +7,7 @@ const src = JSON.parse(readFileSync(new URL('../src/data/songs.json', import.met
 const cols = ['id', 'title', 'producer', 'views', 'vocals', 'channel', 'check'];
 const rows = src.songs
   .filter((s) => s.views >= 100_000)
-  .map((s) => [s.id, s.title, s.producer, s.views, (s.vocals || []).join('|'), s.channel || '', s.vocalCheck || s.vocalSource === 'none' ? 1 : 0]);
+  .map((s) => [s.id, s.title.trim(), s.producer.trim(), s.views, (s.vocals || []).join('|'), s.channel || '', s.vocalCheck || s.vocalSource === 'none' ? 1 : 0]);
 const out = { source: src.source, fetchedAt: src.fetchedAt, cols, rows };
 const json = JSON.stringify(out);
 writeFileSync(new URL('../public/songs.json', import.meta.url), json + '\n');

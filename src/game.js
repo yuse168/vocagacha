@@ -46,7 +46,7 @@ export function makePacks(songs, minSongs = 8) {
   const rinlen = songs.filter((s) => s.vocals?.some((v) => v === '鏡音リン' || v === '鏡音レン'));
   // 解放の順番は、前からあるパックを固定（曲が増えても順番が入れ替わらないように）、新しく 8 曲を超えたボーカルは後ろへ曲数順
   // 2026-12-06：最初の 7 つ、そのあと 202 曲追加で増えた 4 つ。ここに無いボーカルは後ろに曲数順（次に増えたら、ここへ書き足す）
-  const FIXED = ['初音ミク', 'v flower', '重音テト', 'GUMI', '鏡音リン', 'IA', '歌愛ユキ', 'MEIKO', '巡音ルカ', '可不', 'KAITO'];
+  const FIXED = ['初音ミク', 'v flower', '重音テト', 'GUMI', '鏡音リン', 'IA', '歌愛ユキ', 'MEIKO', '巡音ルカ', '可不', 'KAITO', '音街ウナ', '結月ゆかり', '裏命', '星界'];
   const ordered = Object.entries(count).sort((a, b) => {
     const ia = FIXED.indexOf(a[0] === '鏡音レン' ? '鏡音リン' : a[0]);
     const ib = FIXED.indexOf(b[0] === '鏡音レン' ? '鏡音リン' : b[0]);

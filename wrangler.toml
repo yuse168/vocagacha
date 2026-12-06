@@ -4,6 +4,14 @@ name = "vocagacha"
 pages_build_output_dir = "dist"
 compatibility_date = "2026-12-01"
 
+# イベントメーターの合計（D1）。`npx wrangler@4 d1 create vocagacha` で作って id を書き、
+# `npx wrangler@4 d1 migrations apply vocagacha --remote` で migrations/0001_event.sql を当てる（ログイン後）。
+[[d1_databases]]
+binding = "DB"
+database_name = "vocagacha"
+database_id = "REPLACE_AFTER_LOGIN"
+migrations_dir = "migrations"
+
 [[kv_namespaces]]
 binding = "SUGGEST"
 id = "REPLACE_AFTER_LOGIN"

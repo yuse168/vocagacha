@@ -15,6 +15,25 @@ export default defineConfig(({ command, mode }) => {
     build: { target: 'es2022' }, // 曲のデータを await で読むため
     plugins: [
       {
+        // 開発のときだけ：/api/spins の代わり（本番は functions/api/spins.js + D1）。?event で画面にメーターが出る
+        name: 'dev-api-spins',
+        apply: 'serve',
+        configureServer(server) {
+          const st = { total: 9940, goal: 10000 };
+          server.middlewares.use('/api/spins', (req, res) => {
+            const send = (o) => (res.setHeader('content-type', 'application/json'), res.end(JSON.stringify(o)));
+            if (req.method !== 'POST') return send({ ok: true, ...st, done: st.total >= st.goal });
+            let b = '';
+            req.on('data', (c) => (b += c));
+            req.on('end', () => {
+              const n = Math.min(10, (JSON.parse(b || '{}').results || []).length);
+              st.total += n;
+              send({ ok: true, added: n, ...st, done: st.total >= st.goal });
+            });
+          });
+        },
+      },
+      {
         name: 'site-url',
         transformIndexHtml: (html) => html.replaceAll('__SITE_URL__', siteUrl),
       },
