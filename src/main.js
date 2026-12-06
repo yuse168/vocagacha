@@ -24,6 +24,7 @@ import './vocalo.css';
 import './desktop.css';
 import './oshi.css';
 import { saveResultImage, saveProfileImage } from './shareImage.js';
+import { drawShareCard, shareTexts } from './shareCard.js';
 
 const SITE_NAME = 'ボカロ曲ガチャ';
 const HASHTAG = 'ボカロ曲ガチャ';
@@ -907,8 +908,8 @@ function actionsHTML(kind) {
   return `
     <div class="stage-actions">
       <button class="btn btn-primary" data-act="again" type="button">${kind === 'ten' ? 'もう10連' : 'もう1曲'}<small>${esc(packOf(S.pack).label)}</small></button>
-      <button class="btn" data-act="share" type="button">X に投稿</button>
-      <button class="btn btn-quiet" data-act="image" type="button">画像で保存</button>
+      <button class="btn" data-act="share" type="button">${SHARE_ON ? '結果を共有' : 'X に投稿'}</button>
+      ${SHARE_ON ? '' : '<button class="btn btn-quiet" data-act="image" type="button">画像で保存</button>'}
       <button class="btn btn-quiet" data-act="close" type="button">とじる</button>
     </div>`;
 }
@@ -1627,7 +1628,82 @@ function openX(text) {
   const url = `${location.origin}${location.pathname}`;
   window.open(`https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`, '_blank', 'noopener');
 }
+/* ---------- 結果の共有（pages.dev）：カードを描いて /api/share に置き、/r/<code> を投稿する ---------- */
+const SHARE_ON = /\.pages\.dev$/.test(location.hostname) || (import.meta.env.DEV && location.search.includes('share'));
+const SHARE_TEXT = 0; // 投稿文の案（shareCard.js の shareTexts）。ゆせさんが選んだ案の番号
+async function openShareSheet(list) {
+  let blob = null;
+  let url = `${location.origin}/`;
+  let text = '';
+  const sheet = openSheet(
+    `<h2 class="sheet-title">結果を共有</h2>
+     <div class="sh-card"><p class="sh-wait">共有カードを作っています…</p></div>
+     <pre class="sh-text" hidden></pre>
+     <div class="sheet-actions sh-acts">
+       <button class="btn btn-primary" data-act="x" type="button" disabled>X に投稿</button>
+       <button class="btn" data-act="line" type="button" disabled>LINE で送る</button>
+       <button class="btn btn-quiet" data-act="copy" type="button" disabled>リンクをコピー</button>
+       <button class="btn btn-quiet" data-act="save" type="button" disabled>画像で保存</button>
+     </div>
+     <p class="ex-note">カードには当てた曲の YouTube サムネイルが入ります。共有ページは 90 日で消えます。</p>`,
+    async (e) => {
+      const act = e.target.closest('[data-act]')?.dataset.act;
+      if (!act || !text) return;
+      if (act === 'x') window.open(`https://x.com/intent/post?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+      else if (act === 'line') window.open(`https://line.me/R/share?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+      else if (act === 'copy') {
+        try {
+          await navigator.clipboard.writeText(url);
+          toast('リンクをコピーしました');
+        } catch {
+          toast(url);
+        }
+      } else if (act === 'save' && blob) saveBlob(blob);
+    }
+  );
+  try {
+    const c = await drawShareCard(list, { asOf });
+    blob = await new Promise((r) => c.toBlob(r, 'image/jpeg', 0.86));
+    const img = new Image();
+    img.className = 'sh-img';
+    img.alt = '共有カード';
+    img.src = URL.createObjectURL(blob);
+    $('.sh-card', sheet).replaceChildren(img);
+    const fd = new FormData();
+    fd.append('ids', list.map((s) => s.id).join(','));
+    fd.append('image', blob, 'card.jpg');
+    const res = await fetch(`${import.meta.env.BASE_URL}api/share`, { method: 'POST', body: fd });
+    if (res.ok) url = (await res.json()).url;
+    else if (res.status === 429) toast('短い時間に共有しすぎです。サイトの URL で投稿します');
+    else toast('共有ページを作れなかったので、サイトの URL で投稿します');
+  } catch {
+    toast('共有ページを作れなかったので、サイトの URL で投稿します');
+  }
+  if ($('#sheet').hidden) return; // 待つあいだに閉じた
+  const opts = shareTexts(list, { url, tenBest: S.tenBest || 0 });
+  text = (opts[SHARE_TEXT] || opts[0]).text;
+  const pre = $('.sh-text', sheet);
+  pre.textContent = text;
+  pre.hidden = false;
+  for (const b of $$('.sh-acts button', sheet)) b.disabled = (b.dataset.act === 'save' && !blob) ? true : false;
+}
+function saveBlob(blob) {
+  const file = new File([blob], 'vocaloid-gacha.jpg', { type: 'image/jpeg' });
+  if (navigator.canShare?.({ files: [file] })) {
+    navigator.share({ files: [file] }).catch(() => {});
+    return;
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'vocaloid-gacha.jpg';
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
+
 function shareToX(list) {
+  if (SHARE_ON) return openShareSheet(list);
   const b = best(list);
   let text;
   if (list.length === 1) {

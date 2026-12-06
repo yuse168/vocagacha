@@ -141,6 +141,17 @@ npm run deploy:cf        # --mode cloudflare でビルド → scripts/check_dist
 4. `npm run data:fetch`（再生数を取り直す。約 120 単位）→ ランクの割合と新しいボーカル別パックを確かめる（新しいパックは `src/game.js` の FIXED の後ろに足す）。
 5. `npm run build` → 確かめて push（pages.dev なら `npm run deploy:cf`）。メーターの文言を「追加しました」にする。
 
+## 結果の共有（pages.dev のときだけ。準備中・まだ公開していない）
+
+- 結果画面の「結果を共有」→ ブラウザーで共有カード（`src/shareCard.js`、JPEG 1200×630）を描き、`POST /api/share`（`functions/api/share.js`）に送る → `/r/<code>` の URL で投稿文を作る（X・LINE・リンクのコピー・画像で保存）。GitHub Pages では前のまま（X の投稿画面を開くだけ）。
+- カード：当てた曲の YouTube サムネイル（i.ytimg.com、黒帯を除いて枠いっぱい）、再生回数ランク、曲名、作曲者、再生回数（10 連は合計といちばん上の曲を大きく）。UR 以上は光・粒・光る文字。出典「サムネイルは YouTube」を入れる。
+- `/r/<code>`（`functions/r/[code].js`）：カード・何が当たったか・「自分も回す」・曲ごとの「YouTube で聴く」。og:title・og:description は、送られた文字でなく、サーバーが曲のデータから作る。`/og/<code>.jpg`（`functions/og/[name].js`）がカードの画像。
+- 置き場所：D1 の `share`（`migrations/0002_share.sql`）。90 日で消える（新しい共有のときに少しずつ）。
+- 検査：動画 ID が収録曲で 1 曲か 10 曲・JPEG・1200×630・300KB まで・IP のハッシュごとに 1 時間 20 回。
+- 消す：`node scripts/share_admin.mjs list`／`delete <code>`／`delete-ip <hash>`／`stats`（CLOUDFLARE_ACCOUNT_ID を入れてから）。
+- 無料枠の目安：1 枚 110〜200KB。D1 は 5GB まで（90 日で約 2.5 万〜4.5 万枚）、書き込みは 1 日 10 万行。サーバーで画像を描く形は、無料プランの CPU 上限（1 回 10ms）を超えるので使わない。
+- 公開するとき：`npx wrangler@4 d1 migrations apply vocagacha --remote`（0002 を当てる）→ `npm run deploy:cf`。
+
 ## 当たった曲の自動再生（`src/player.js`）
 
 - YouTube 公式の埋め込み（IFrame Player API、youtube-nocookie）だけを使う。音源はダウンロードしない。プレイヤーは画面に見える大きさ（高さ 200px 以上）で出す。
