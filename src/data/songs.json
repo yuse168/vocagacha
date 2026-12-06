@@ -7,1995 +7,2161 @@
    "title": "マトリョシカ",
    "producer": "ハチ",
    "channel": "Kenshi Yonezu  米津玄師",
-   "views": 86587177,
+   "views": 86605915,
    "vocals": [
     "初音ミク",
     "GUMI"
    ],
    "vocalSource": "youtube-description",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": true
   },
   {
    "id": "AS4q9yaWJkI",
    "title": "砂の惑星",
    "producer": "ハチ",
    "channel": "Kenshi Yonezu  米津玄師",
-   "views": 98756122,
+   "views": 98768374,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "0RU_05zpETo",
    "title": "パンダヒーロー",
    "producer": "ハチ",
    "channel": "Kenshi Yonezu  米津玄師",
-   "views": 34476850,
+   "views": 34480632,
    "vocals": [
     "GUMI"
    ],
    "vocalSource": "youtube-description",
-   "vocalHint": "GUMI"
+   "vocalHint": "GUMI",
+   "vocalCheck": true
   },
   {
    "id": "e1xCOsgWG0M",
    "title": "ヴァンパイア",
    "producer": "DECO*27",
    "channel": "DECO*27",
-   "views": 101055690,
+   "views": 101071409,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "eSW2LVbPThw",
    "title": "ラビットホール",
    "producer": "DECO*27",
    "channel": "DECO*27",
-   "views": 130277879,
+   "views": 130331839,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "KushW6zvazM",
    "title": "ゴーストルール",
    "producer": "DECO*27",
    "channel": "DECO*27",
-   "views": 58263095,
+   "views": 58272286,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "EHBFKhLUVig",
    "title": "神っぽいな",
    "producer": "ピノキオピー",
    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
-   "views": 95339390,
+   "views": 95357599,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "lw7pcm1W5tw",
    "title": "ノンブレス・オブリージュ",
    "producer": "ピノキオピー",
    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
-   "views": 38100898,
+   "views": 38115924,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "cm-l2h6GB8Q",
    "title": "KING",
    "producer": "Kanaria",
    "channel": "Kanaria",
-   "views": 108259364,
+   "views": 108276351,
    "vocals": [
     "GUMI"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "GUMI"
+   "vocalHint": "GUMI",
+   "vocalCheck": false
   },
   {
    "id": "dHXC_ahjtEE",
    "title": "グッバイ宣言",
    "producer": "Chinozo",
    "channel": "Chinozo",
-   "views": 162221591,
+   "views": 162251317,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "FloweR"
+   "vocalHint": "FloweR",
+   "vocalCheck": false
   },
   {
    "id": "T9t7TzJF_WI",
    "title": "あさが来る！",
    "producer": "Chinozo",
    "channel": "Chinozo",
-   "views": 511856,
+   "views": 512043,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "FloweR"
+   "vocalHint": "FloweR",
+   "vocalCheck": false
   },
   {
    "id": "IBtGcuvtD6s",
    "title": "八月のデザイア",
    "producer": "Chinozo",
    "channel": "Chinozo",
-   "views": 102668,
+   "views": 102687,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "flower"
+   "vocalHint": "flower",
+   "vocalCheck": false
   },
   {
    "id": "3aQiuYBaV6o",
    "title": "ハイシン創意",
    "producer": "Chinozo",
    "channel": "Chinozo",
-   "views": 391469,
+   "views": 391865,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "FloweR"
+   "vocalHint": "FloweR",
+   "vocalCheck": false
   },
   {
    "id": "vnw8zURAxkU",
    "title": "ローリンガール",
    "producer": "wowaka",
    "channel": "ヒトリエ / wowaka",
-   "views": 45731325,
+   "views": 45745183,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "P_CSdxSGfaA",
    "title": "アンノウン・マザーグース",
    "producer": "wowaka",
    "channel": "ヒトリエ / wowaka",
-   "views": 79005896,
+   "views": 79023265,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "shs0rAiwsGQ",
    "title": "千本桜",
    "producer": "黒うさP",
    "channel": "WhiteFlame official",
-   "views": 88384549,
+   "views": 88426412,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "LLjfal8jCYI",
    "title": "オーバーライド",
    "producer": "吉田夜世",
    "channel": "吉田夜世",
-   "views": 116435027,
+   "views": 116484581,
    "vocals": [
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "重音テト"
+   "vocalHint": "重音テト",
+   "vocalCheck": false
   },
   {
    "id": "9QLT1Aw_45s",
    "title": "フォニイ",
    "producer": "ツミキ",
    "channel": "ツミキ / NOMELON NOLEMON",
-   "views": 79886854,
+   "views": 79904007,
    "vocals": [
     "可不"
    ],
    "vocalSource": "youtube-description",
-   "vocalHint": "可不"
+   "vocalHint": "可不",
+   "vocalCheck": true
   },
   {
    "id": "XogSflwXgpw",
    "title": "アスノヨゾラ哨戒班",
    "producer": "Orangestar",
    "channel": "Orangestar",
-   "views": 71745336,
+   "views": 71758963,
    "vocals": [
     "IA"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "IA)"
+   "vocalHint": "IA)",
+   "vocalCheck": false
   },
   {
    "id": "wvlUWjqGQSA",
    "title": "霽れを待つ",
    "producer": "Orangestar",
    "channel": "Orangestar",
-   "views": 8208783,
+   "views": 8209957,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "EUMn-kJbNc0",
    "title": "Encounter",
    "producer": "Orangestar",
    "channel": "Orangestar",
-   "views": 4168573,
+   "views": 4170098,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "UnIhRpIT7nc",
    "title": "ラグトレイン",
    "producer": "稲葉曇",
    "channel": "稲葉曇",
-   "views": 109340625,
+   "views": 109390323,
    "vocals": [
     "歌愛ユキ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "歌愛ユキ"
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
   },
   {
    "id": "DeKLpgzh-qQ",
    "title": "ロストアンブレラ",
    "producer": "稲葉曇",
    "channel": "稲葉曇",
-   "views": 102157911,
+   "views": 102199148,
    "vocals": [
     "歌愛ユキ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "歌愛ユキ"
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
   },
   {
    "id": "Rkrm5foi188",
    "title": "ダーリンダンス",
    "producer": "かいりきベア",
    "channel": "かいりきベア／Kairiki bear",
-   "views": 50445032,
+   "views": 50453600,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "2b1IexhKPz4",
    "title": "きゅうくらりん",
    "producer": "いよわ",
    "channel": "いよわ/ iyowa",
-   "views": 125204170,
+   "views": 125268080,
    "vocals": [
     "可不"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "可不"
+   "vocalHint": "可不",
+   "vocalCheck": false
   },
   {
    "id": "OVwCr2MESfo",
    "title": "IMAWANOKIWA",
    "producer": "いよわ",
    "channel": "いよわ/ iyowa",
-   "views": 32552506,
+   "views": 32573253,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "HbS1T4d1P70",
    "title": "たびのまえ、たびのあと",
    "producer": "いよわ",
    "channel": "いよわ/ iyowa",
-   "views": 2159594,
+   "views": 2160710,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "i-DZukWFR64",
    "title": "テレキャスタービーボーイ",
    "producer": "すりぃ",
    "channel": "すりぃ",
-   "views": 67656065,
+   "views": 67672803,
    "vocals": [
     "鏡音レン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "鏡音レン"
+   "vocalHint": "鏡音レン",
+   "vocalCheck": false
   },
   {
    "id": "TA5OFS_xX0c",
    "title": "シャルル",
    "producer": "バルーン",
    "channel": "須田景凪 バルーン",
-   "views": 65150871,
+   "views": 65169038,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "flower"
+   "vocalHint": "flower",
+   "vocalCheck": false
   },
   {
    "id": "Ja9qmYjXk6U",
    "title": "太陽系デスコ",
    "producer": "ナユタン星人",
    "channel": "ナユタン星人Official / NayutalieN",
-   "views": 17053100,
+   "views": 17058296,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "3x9_LpnRtAk",
    "title": "ロケットサイダー",
    "producer": "ナユタン星人",
    "channel": "ナユタン星人Official / NayutalieN",
-   "views": 5243156,
+   "views": 5245288,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "EMGyiiTC7sg",
    "title": "カゲロウデイズ",
    "producer": "じん",
    "channel": "IA PROJECT",
-   "views": 25774111,
+   "views": 25777595,
    "vocals": [
     "IA"
    ],
    "vocalSource": "manual",
-   "vocalHint": ""
+   "vocalHint": "",
+   "vocalCheck": false
   },
   {
    "id": "Xg-qfsKN2_E",
    "title": "ロキ",
    "producer": "みきとP",
    "channel": "みきとP mikitoP OFFICIAL",
-   "views": 93093465,
+   "views": 93106087,
    "vocals": [
     "鏡音リン",
     "鏡音レン"
    ],
    "vocalSource": "manual",
-   "vocalHint": ""
+   "vocalHint": "",
+   "vocalCheck": false
   },
   {
    "id": "0HYm60Mjm0k",
    "title": "命に嫌われている。",
    "producer": "カンザキイオリ",
    "channel": "カンザキイオリ",
-   "views": 31159809,
+   "views": 31165505,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "3sEptl-psU0",
    "title": "ロウワー",
    "producer": "ぬゆり",
    "channel": "Lanndo / ぬゆり Official",
-   "views": 65173376,
+   "views": 65187893,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "Flower"
+   "vocalHint": "Flower",
+   "vocalCheck": false
   },
   {
    "id": "HTxwOxFt5d4",
    "title": "人マニア",
    "producer": "原口沙輔",
    "channel": "原口沙輔",
-   "views": 72872211,
+   "views": 72899917,
    "vocals": [
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "重音テト"
+   "vocalHint": "重音テト",
+   "vocalCheck": false
   },
   {
    "id": "F38EuG2dAyM",
    "title": "イガク",
    "producer": "原口沙輔",
    "channel": "原口沙輔",
-   "views": 69260810,
+   "views": 69298461,
    "vocals": [
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "重音テト"
+   "vocalHint": "重音テト",
+   "vocalCheck": false
   },
   {
    "id": "XCyKJD6uQyg",
    "title": "ビターチョコデコレーション",
    "producer": "syudou",
    "channel": "syudou",
-   "views": 60064955,
+   "views": 60076956,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "jMKPYg0uhCI",
    "title": "マーシャル・マキシマイザー",
    "producer": "柊マグネタイト",
    "channel": "柊マグネタイト",
-   "views": 52053731,
+   "views": 52067804,
    "vocals": [
     "可不"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "可不"
+   "vocalHint": "可不",
+   "vocalCheck": false
   },
   {
    "id": "TXzfQ0cP1P0",
    "title": "恋愛裁判",
    "producer": "40mP",
    "channel": "40meterP",
-   "views": 69151673,
+   "views": 69163831,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "7hYxU6Y5Xfg",
    "title": "シカバネーゼ",
    "producer": "jon-YAKITORY",
    "channel": "jon -YAKITORY",
-   "views": 283702,
+   "views": 283725,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "flower"
+   "vocalHint": "flower",
+   "vocalCheck": false
   },
   {
    "id": "19y8YTbvri8",
    "title": "メズマライザー",
    "producer": "サツキ",
    "channel": "サツキ",
-   "views": 236859409,
+   "views": 237077366,
    "vocals": [
     "初音ミク",
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "u5mHVUwDf_0",
    "title": "脱法ロック",
    "producer": "Neru",
    "channel": "Neru OFFICIAL",
-   "views": 37474293,
+   "views": 37478881,
    "vocals": [
     "鏡音レン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "Kagamine Len"
+   "vocalHint": "Kagamine Len",
+   "vocalCheck": false
   },
   {
    "id": "7JANm3jOb2k",
    "title": "ウミユリ海底譚",
    "producer": "n-buna",
    "channel": "ヨルシカ / n-buna Official",
-   "views": 38278617,
+   "views": 38289959,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "C7h6-jU1DCA",
    "title": "抜錨",
    "producer": "ナナホシ管弦楽団",
    "channel": "ナナホシ管弦楽団/岩見陸official",
-   "views": 19991391,
+   "views": 20004649,
    "vocals": [
     "巡音ルカ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "巡音ルカ"
+   "vocalHint": "巡音ルカ",
+   "vocalCheck": false
   },
   {
    "id": "h4gC10fHLmU",
    "title": "あぶく（VOCALOID ver.）",
    "producer": "和田たけあき",
    "channel": "和田たけあき",
-   "views": 160091,
+   "views": 160127,
    "vocals": [],
    "vocalSource": "none",
-   "vocalHint": ""
+   "vocalHint": "",
+   "vocalCheck": true
   },
   {
    "id": "ykqSbTvyUiw",
    "title": "グリングリン（VOCALOID ver.）",
    "producer": "和田たけあき",
    "channel": "和田たけあき",
-   "views": 284223,
+   "views": 284261,
    "vocals": [],
    "vocalSource": "none",
-   "vocalHint": ""
+   "vocalHint": "",
+   "vocalCheck": true
   },
   {
    "id": "9t3BywPorLg",
    "title": "バグってる（VOCALOID ver.）",
    "producer": "和田たけあき",
    "channel": "和田たけあき",
-   "views": 223240,
+   "views": 223280,
    "vocals": [],
    "vocalSource": "none",
-   "vocalHint": ""
+   "vocalHint": "",
+   "vocalCheck": true
   },
   {
    "id": "SiiMSar5Lwo",
    "title": "インヤンカンケイ（VOCALOID ver.）",
    "producer": "和田たけあき",
    "channel": "和田たけあき",
-   "views": 2352681,
+   "views": 2352934,
    "vocals": [],
    "vocalSource": "none",
-   "vocalHint": ""
+   "vocalHint": "",
+   "vocalCheck": true
   },
   {
    "id": "ZEy36W1xX8c",
    "title": "メルティランドナイトメア",
    "producer": "はるまきごはん",
    "channel": "はるまきごはん / Harumaki Gohan Official",
-   "views": 20671881,
+   "views": 20676046,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "2INYgH-Gcjk",
    "title": "ゼロトーキング",
    "producer": "はるまきごはん",
    "channel": "はるまきごはん / Harumaki Gohan Official",
-   "views": 4387515,
+   "views": 4389299,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "WPXDz834NEo",
    "title": "アタマモミ",
    "producer": "はるまきごはん",
    "channel": "はるまきごはん / Harumaki Gohan Official",
-   "views": 856079,
+   "views": 856685,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "BBCRBlHT_Go",
    "title": "マイバッド",
    "producer": "はるまきごはん",
    "channel": "はるまきごはん / Harumaki Gohan Official",
-   "views": 649829,
+   "views": 651953,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "sjGK_jWADRE",
    "title": "僕が夢を捨てて大人になるまで",
    "producer": "傘村トータ",
    "channel": "傘村トータ",
-   "views": 4223375,
+   "views": 4223897,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "bMWg0-dSP9s",
    "title": "人工呼吸",
    "producer": "傘村トータ",
    "channel": "傘村トータ",
-   "views": 2769266,
+   "views": 2769627,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "syD6riNwXcw",
    "title": "LIFE",
    "producer": "傘村トータ",
    "channel": "傘村トータ",
-   "views": 842139,
+   "views": 842254,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "p9FJXfGHtDA",
    "title": "ヴィラン",
    "producer": "てにをは",
    "channel": "てにをは",
-   "views": 55222964,
+   "views": 55235055,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "flower"
+   "vocalHint": "flower",
+   "vocalCheck": false
   },
   {
    "id": "q90SFMi8aUg",
    "title": "ザムザ",
    "producer": "てにをは",
    "channel": "てにをは",
-   "views": 21755142,
+   "views": 21759858,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "_-Vd0ZGB-lo",
    "title": "パノプティコン",
    "producer": "r-906",
    "channel": "r-906",
-   "views": 8906680,
+   "views": 8910538,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "mGN-tANhCdQ",
    "title": "ピプパペット",
    "producer": "r-906",
    "channel": "r-906",
-   "views": 495379,
+   "views": 495749,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "t5U0rrj0dio",
    "title": "ハローセカイ",
    "producer": "DECO*27",
    "channel": "DECO*27",
-   "views": 8657491,
+   "views": 8661751,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "hDz5oUodoTY",
    "title": "ジェスチャ",
    "producer": "DECO*27",
    "channel": "DECO*27",
-   "views": 1645278,
+   "views": 1700442,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "c56TpxfO9q0",
    "title": "テレパシ",
    "producer": "DECO*27",
    "channel": "DECO*27",
-   "views": 56558514,
+   "views": 56594402,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "nUzjJ1mNRRQ",
    "title": "毒林檎",
    "producer": "DECO*27",
    "channel": "DECO*27",
-   "views": 2590802,
+   "views": 2591591,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "RgVLBtRLX9k",
    "title": "ラブパラ",
    "producer": "DECO*27",
    "channel": "DECO*27",
-   "views": 2819817,
+   "views": 2823048,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "hEyvYm2YRXQ",
    "title": "clock lock works",
    "producer": "ハチ",
    "channel": "Kenshi Yonezu  米津玄師",
-   "views": 4993556,
+   "views": 4994097,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-description",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": true
   },
   {
    "id": "AKffZySqQts",
    "title": "結ンデ開イテ羅刹ト骸",
    "producer": "ハチ",
    "channel": "Kenshi Yonezu  米津玄師",
-   "views": 17320004,
+   "views": 17323030,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-description",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": true
   },
   {
    "id": "wjau2XZEH4A",
    "title": "ワンダーランドと羊の歌",
    "producer": "ハチ",
    "channel": "Kenshi Yonezu  米津玄師",
-   "views": 3792662,
+   "views": 3793035,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-description",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": true
   },
   {
    "id": "GlBWvRslL2c",
    "title": "WORLD'S END UMBRELLA",
    "producer": "ハチ",
    "channel": "Kenshi Yonezu  米津玄師",
-   "views": 3747641,
+   "views": 3748063,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-description",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": true
   },
   {
    "id": "EahYs-8tTjQ",
    "title": "リンネ",
    "producer": "ハチ",
    "channel": "Kenshi Yonezu  米津玄師",
-   "views": 8568207,
+   "views": 8568476,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-description",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": true
   },
   {
    "id": "8Z3TbMBfDM0",
    "title": "ありふれたせかいせいふく",
    "producer": "ピノキオピー",
    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
-   "views": 16358881,
+   "views": 16361184,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "LYWP8HtgeLQ",
    "title": "転生林檎",
    "producer": "ピノキオピー",
    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
-   "views": 62122808,
+   "views": 62139844,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "adE8jVLoLPo",
    "title": "歌姫失格",
    "producer": "ピノキオピー",
    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
-   "views": 8737736,
+   "views": 8750752,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "khnNHHGR8jw",
    "title": "アポカリプスなう",
    "producer": "ピノキオピー",
    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
-   "views": 3882456,
+   "views": 3883556,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "ARt2fVT33Lw",
    "title": "すろぉもぉしょん",
    "producer": "ピノキオピー",
    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
-   "views": 27456605,
+   "views": 27459223,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "A3oQOEUeQk4",
    "title": "化物宇宙",
    "producer": "ピノキオピー",
    "channel": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
-   "views": 390258,
+   "views": 390320,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "b_cuMcDWwsI",
    "title": "裏表ラバーズ",
    "producer": "wowaka",
    "channel": "ヒトリエ / wowaka",
-   "views": 27462411,
+   "views": 27470879,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "ZB75e7vzX0I",
    "title": "ワールズエンド・ダンスホール",
    "producer": "wowaka",
    "channel": "ヒトリエ / wowaka",
-   "views": 26846202,
+   "views": 26854915,
    "vocals": [
     "初音ミク",
     "巡音ルカ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "uMlv9VWAxko",
    "title": "アンハッピーリフレイン",
    "producer": "wowaka",
    "channel": "ヒトリエ / wowaka",
-   "views": 13820387,
+   "views": 13838099,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "e5JjR7XVtEo",
    "title": "ずれていく",
    "producer": "wowaka",
    "channel": "ヒトリエ / wowaka",
-   "views": 2092385,
+   "views": 2093085,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "6nrK6iTVkz4",
    "title": "積み木の人形",
    "producer": "wowaka",
    "channel": "ヒトリエ / wowaka",
-   "views": 1630529,
+   "views": 1631065,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "DXcY0HUURKw",
    "title": "ラインアート",
    "producer": "wowaka",
    "channel": "ヒトリエ / wowaka",
-   "views": 482765,
+   "views": 482859,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "OmHD11TOD08",
    "title": "瓦礫の塔",
    "producer": "kemu",
    "channel": "kemu",
-   "views": 612744,
+   "views": 612863,
    "vocals": [
     "GUMI"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "GUMI"
+   "vocalHint": "GUMI",
+   "vocalCheck": false
   },
   {
    "id": "2qla5phsDEQ",
    "title": "だんだん高くなる",
    "producer": "40mP",
    "channel": "40meterP",
-   "views": 1836571,
+   "views": 1836652,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "8uV_czuhdjc",
    "title": "悪役にキスシーンを",
    "producer": "40mP",
    "channel": "40meterP",
-   "views": 8080419,
+   "views": 8081528,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "3o1PMk6gYLY",
    "title": "夕暮れワンルーム",
    "producer": "40mP",
    "channel": "40meterP",
-   "views": 120388,
+   "views": 120394,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "zsTrukFHHYc",
    "title": "雨とアスファルト",
    "producer": "40mP",
    "channel": "40meterP",
-   "views": 349423,
+   "views": 349465,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "4DbM_WD0kl8",
    "title": "ハイスペックニート",
    "producer": "40mP",
    "channel": "40meterP",
-   "views": 4850061,
+   "views": 4850339,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "OFCc0_dlExc",
    "title": "雨音ノイズ",
    "producer": "40mP",
    "channel": "40meterP",
-   "views": 1260899,
+   "views": 1261055,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "LNX0GsjBP2w",
    "title": "惑星ループ",
    "producer": "ナユタン星人",
    "channel": "ナユタン星人Official / NayutalieN",
-   "views": 5741790,
+   "views": 5743845,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "2t1NMRse6aI",
    "title": "エイリアンエイリアン",
    "producer": "ナユタン星人",
    "channel": "ナユタン星人Official / NayutalieN",
-   "views": 15452203,
+   "views": 15458676,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "g7dvpD_zlIM",
    "title": "ダンスロボットダンス",
    "producer": "ナユタン星人",
    "channel": "ナユタン星人Official / NayutalieN",
-   "views": 13171547,
+   "views": 13175807,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "fd8uXlrr5is",
    "title": "金星のダンス",
    "producer": "ナユタン星人",
    "channel": "ナユタン星人Official / NayutalieN",
-   "views": 3251787,
+   "views": 3253058,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "wCj04kwAFX8",
    "title": "彗星ハネムーン",
    "producer": "ナユタン星人",
    "channel": "ナユタン星人Official / NayutalieN",
-   "views": 10135961,
+   "views": 10138597,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "ou-ZYF0WO20",
    "title": "パーフェクト生命",
    "producer": "ナユタン星人",
    "channel": "ナユタン星人Official / NayutalieN",
-   "views": 1221239,
+   "views": 1221540,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "nXNeufhq_nw",
    "title": "ニューダーリン",
    "producer": "MARETU",
    "channel": "MARETU",
-   "views": 26290701,
+   "views": 26308647,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "Yt5-aNnDvBE",
    "title": "エンゼル92",
    "producer": "MARETU",
    "channel": "MARETU",
-   "views": 8284948,
+   "views": 8290451,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "f0Y8Mo7nhC8",
    "title": "スヂ",
    "producer": "MARETU",
    "channel": "MARETU",
-   "views": 9087969,
+   "views": 9090915,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "siyb_Xo-p54",
    "title": "アイムハイ",
    "producer": "MARETU",
    "channel": "MARETU",
-   "views": 8472508,
+   "views": 8474926,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "j-cQ97A0OPM",
    "title": "始発とカフカ",
    "producer": "n-buna",
    "channel": "ヨルシカ / n-buna Official",
-   "views": 9093635,
+   "views": 9094691,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "MecJkEnEG9w",
    "title": "ご主人様、ロックのお時間にございます",
    "producer": "Neru",
    "channel": "Neru OFFICIAL",
-   "views": 1310627,
+   "views": 1314442,
    "vocals": [
     "鏡音リン",
     "鏡音レン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "鏡音リン"
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
   },
   {
    "id": "z8IpY_XeusQ",
    "title": "花降らし",
    "producer": "n-buna",
    "channel": "ヨルシカ / n-buna Official",
-   "views": 5120050,
+   "views": 5120961,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "L13gCEZJVRU",
    "title": "Henceforth",
    "producer": "Orangestar",
    "channel": "Orangestar",
-   "views": 30081904,
+   "views": 30086958,
    "vocals": [
     "IA"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "IA)"
+   "vocalHint": "IA)",
+   "vocalCheck": false
   },
   {
    "id": "emrt46SRyYs",
    "title": "DAYBREAK FRONTLINE",
    "producer": "Orangestar",
    "channel": "Orangestar",
-   "views": 65927414,
+   "views": 65937279,
    "vocals": [
     "IA"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "IA)"
+   "vocalHint": "IA)",
+   "vocalCheck": false
   },
   {
    "id": "rc8vrHd0T_4",
    "title": "濫觴生命",
    "producer": "Orangestar",
    "channel": "Orangestar",
-   "views": 5537283,
+   "views": 5538003,
    "vocals": [
     "IA"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "IA)"
+   "vocalHint": "IA)",
+   "vocalCheck": false
   },
   {
    "id": "jQmYZWjLwzw",
    "title": "Alice in 冷凍庫",
    "producer": "Orangestar",
    "channel": "Orangestar",
-   "views": 28981154,
+   "views": 28985099,
    "vocals": [
     "IA"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "IA)"
+   "vocalHint": "IA)",
+   "vocalCheck": false
   },
   {
    "id": "S6_zybtKN5k",
    "title": "夏色アンサー",
    "producer": "Orangestar",
    "channel": "Orangestar",
-   "views": 2647372,
+   "views": 2647678,
    "vocals": [
     "IA"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "IA)"
+   "vocalHint": "IA)",
+   "vocalCheck": false
   },
   {
    "id": "t4olLwsyWSg",
    "title": "文化になっていく",
    "producer": "カンザキイオリ",
    "channel": "カンザキイオリ",
-   "views": 333189,
+   "views": 333260,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "DMEmRL5YGTM",
    "title": "スーツ",
    "producer": "カンザキイオリ",
    "channel": "カンザキイオリ",
-   "views": 480533,
+   "views": 480646,
    "vocals": [
     "初音ミク",
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "7LHkz1gs5kI",
    "title": "自由に捕らわれる。",
    "producer": "カンザキイオリ",
    "channel": "カンザキイオリ",
-   "views": 5295046,
+   "views": 5295332,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "pfT4CQfQFsk",
    "title": "アンチサイノウ",
    "producer": "syudou",
    "channel": "syudou",
-   "views": 390746,
+   "views": 391361,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "0tvR79q69Jc",
    "title": "やっちゃったわね",
    "producer": "syudou",
    "channel": "syudou",
-   "views": 2317048,
+   "views": 2317697,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "GTgMgxtl0Eg",
    "title": "邪魔",
    "producer": "syudou",
    "channel": "syudou",
-   "views": 10017697,
+   "views": 10018765,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "B2llCEKbxwA",
    "title": "ジャックポットサッドガール",
    "producer": "syudou",
    "channel": "syudou",
-   "views": 9952285,
+   "views": 9953820,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "_FhgjDhBAWI",
    "title": "孤独毒毒",
    "producer": "syudou",
    "channel": "syudou",
-   "views": 9483957,
+   "views": 9485554,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "QiR07U_xpYo",
    "title": "キャラバン",
    "producer": "syudou",
    "channel": "syudou",
-   "views": 3712178,
+   "views": 3712557,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "FXnzOGTEcuc",
    "title": "コールボーイ",
    "producer": "syudou",
    "channel": "syudou",
-   "views": 5844167,
+   "views": 5844933,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "rpPqsJj2YwQ",
    "title": "ドキドキ！",
    "producer": "すりぃ",
    "channel": "すりぃ",
-   "views": 776168,
+   "views": 776763,
    "vocals": [
     "初音ミク",
     "鏡音レン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "UOcKAfS1x1o",
    "title": "バニー",
    "producer": "すりぃ",
    "channel": "すりぃ",
-   "views": 2108699,
+   "views": 2108919,
    "vocals": [
     "鏡音レン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "鏡音レン"
+   "vocalHint": "鏡音レン",
+   "vocalCheck": false
   },
   {
    "id": "6U-5xAh3cKg",
    "title": "カメレオン",
    "producer": "すりぃ",
    "channel": "すりぃ",
-   "views": 4501514,
+   "views": 4502017,
    "vocals": [
     "鏡音レン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "鏡音レン"
+   "vocalHint": "鏡音レン",
+   "vocalCheck": false
   },
   {
    "id": "cwLlHFMlBNQ",
    "title": "限りなく灰色へ",
    "producer": "すりぃ",
    "channel": "すりぃ",
-   "views": 19848496,
+   "views": 19851045,
    "vocals": [
     "鏡音レン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "鏡音レン"
+   "vocalHint": "鏡音レン",
+   "vocalCheck": false
   },
   {
    "id": "dby7Z3_N_3U",
    "title": "フクロウさん",
    "producer": "すりぃ",
    "channel": "すりぃ",
-   "views": 2728501,
+   "views": 2728764,
    "vocals": [
     "鏡音レン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "鏡音レン"
+   "vocalHint": "鏡音レン",
+   "vocalCheck": false
   },
   {
    "id": "Wr-2xcQkke4",
    "title": "あだぽしゃ",
    "producer": "いよわ",
    "channel": "いよわ/ iyowa",
-   "views": 15459996,
+   "views": 15468529,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "aBZqxfnvaVA",
    "title": "パジャミィ",
    "producer": "いよわ",
    "channel": "いよわ/ iyowa",
-   "views": 9448829,
+   "views": 9454648,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "IBDa5nHgQ74",
    "title": "クリエイトがある",
    "producer": "いよわ",
    "channel": "いよわ/ iyowa",
-   "views": 2442743,
+   "views": 2443833,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "eUDtDGh_XeM",
    "title": "最愛人生ランナー",
    "producer": "かいりきベア",
    "channel": "かいりきベア／Kairiki bear",
-   "views": 2309189,
+   "views": 2310917,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "ZaqryLW9ZV4",
    "title": "ダウンタイマー",
    "producer": "かいりきベア",
    "channel": "かいりきベア／Kairiki bear",
-   "views": 2530773,
+   "views": 2531788,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "FkO8ub83wss",
    "title": "バグ",
    "producer": "かいりきベア",
    "channel": "かいりきベア／Kairiki bear",
-   "views": 31564839,
+   "views": 31573679,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "GiMaQnRk8kw",
    "title": "ヤミカワトーキョー",
    "producer": "かいりきベア",
    "channel": "かいりきベア／Kairiki bear",
-   "views": 885368,
+   "views": 885810,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "mwnu2aP0Q8g",
    "title": "マオ",
    "producer": "かいりきベア",
    "channel": "かいりきベア／Kairiki bear",
-   "views": 10607394,
+   "views": 10608850,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "zLmopbS97aY",
    "title": "アルカリレットウセイ",
    "producer": "かいりきベア",
    "channel": "かいりきベア／Kairiki bear",
-   "views": 26590802,
+   "views": 26594501,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "_l4FsnJt0k4",
    "title": "イナイイナイ依存症",
    "producer": "かいりきベア",
    "channel": "かいりきベア／Kairiki bear",
-   "views": 10013550,
+   "views": 10014574,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "LFZK8GbCmQY",
    "title": "オーパーツ",
    "producer": "煮ル果実",
    "channel": "煮ル果実 / NILFRUITS",
-   "views": 5553816,
+   "views": 5558455,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "SAJCzFqHFEs",
    "title": "Neira",
    "producer": "煮ル果実",
    "channel": "煮ル果実 / NILFRUITS",
-   "views": 142826,
+   "views": 142850,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "MJa46AEGMb4",
    "title": "ヘイヴン",
    "producer": "煮ル果実",
    "channel": "煮ル果実 / NILFRUITS",
-   "views": 2002375,
+   "views": 2003805,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "Flower"
+   "vocalHint": "Flower",
+   "vocalCheck": false
   },
   {
    "id": "jfJHFh7uyNA",
    "title": "アンドリューがいったから",
    "producer": "煮ル果実",
    "channel": "煮ル果実 / NILFRUITS",
-   "views": 351978,
+   "views": 352040,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "sSHkXxADtaE",
    "title": "EYE",
    "producer": "Kanaria",
    "channel": "Kanaria",
-   "views": 14408293,
+   "views": 14410247,
    "vocals": [
     "GUMI"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "GUMI"
+   "vocalHint": "GUMI",
+   "vocalCheck": false
   },
   {
    "id": "Giy8DGNhXo0",
    "title": "ファファファ現象",
    "producer": "Chinozo",
    "channel": "Chinozo",
-   "views": 291152,
+   "views": 291637,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "FloweR"
+   "vocalHint": "FloweR",
+   "vocalCheck": false
   },
   {
    "id": "dH4b59syDYs",
    "title": "シェーマ",
    "producer": "Chinozo",
    "channel": "Chinozo",
-   "views": 16659731,
+   "views": 16662514,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "FloweR"
+   "vocalHint": "FloweR",
+   "vocalCheck": false
   },
   {
    "id": "g_COlOBAV7I",
    "title": "アワーオース",
    "producer": "Chinozo",
    "channel": "Chinozo",
-   "views": 1204148,
+   "views": 1204885,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "FloweR"
+   "vocalHint": "FloweR",
+   "vocalCheck": false
   },
   {
    "id": "H_WXMJ6dUGY",
    "title": "TAMAYA",
    "producer": "Chinozo",
    "channel": "Chinozo",
-   "views": 4352008,
+   "views": 4352878,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "FloweR"
+   "vocalHint": "FloweR",
+   "vocalCheck": false
   },
   {
    "id": "dA3LyKztYI0",
    "title": "ミザン",
    "producer": "バルーン",
    "channel": "須田景凪 バルーン",
-   "views": 10343171,
+   "views": 10346997,
    "vocals": [
     "v flower",
     "歌愛ユキ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "flower"
+   "vocalHint": "flower",
+   "vocalCheck": false
   },
   {
    "id": "mKfwzOgorXs",
    "title": "ノマド",
    "producer": "バルーン",
    "channel": "須田景凪 バルーン",
-   "views": 6873991,
+   "views": 6875148,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "flower"
+   "vocalHint": "flower",
+   "vocalCheck": false
   },
   {
    "id": "UPUb8UyWf3k",
    "title": "サラダボウル",
    "producer": "ぬゆり",
    "channel": "Lanndo / ぬゆり Official",
-   "views": 208746,
+   "views": 208761,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "Flower"
+   "vocalHint": "Flower",
+   "vocalCheck": false
   },
   {
    "id": "YDnZFwlZa1g",
    "title": "命ばっかり",
    "producer": "ぬゆり",
    "channel": "Lanndo / ぬゆり Official",
-   "views": 34777516,
+   "views": 34785339,
    "vocals": [
     "結月ゆかり",
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "結月ゆかり"
+   "vocalHint": "結月ゆかり",
+   "vocalCheck": false
   },
   {
    "id": "wdUCRDvFv3Q",
    "title": "ひみつの小学生",
    "producer": "稲葉曇",
    "channel": "稲葉曇",
-   "views": 5338302,
+   "views": 5339612,
    "vocals": [
     "歌愛ユキ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "歌愛ユキ"
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
   },
   {
    "id": "STBoCK69vVQ",
    "title": "スポットレイト",
    "producer": "稲葉曇",
    "channel": "稲葉曇",
-   "views": 2874107,
+   "views": 2877662,
    "vocals": [
     "歌愛ユキ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "歌愛ユキ"
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
   },
   {
    "id": "b56xjtP6Qac",
    "title": "リレイアウター",
    "producer": "稲葉曇",
    "channel": "稲葉曇",
-   "views": 12392133,
+   "views": 12396510,
    "vocals": [
     "歌愛ユキ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "歌愛ユキ"
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
   },
   {
    "id": "-5T-L0b43no",
    "title": "ノンユース",
    "producer": "稲葉曇",
    "channel": "稲葉曇",
-   "views": 4942764,
+   "views": 4943903,
    "vocals": [
     "初音ミク",
     "歌愛ユキ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "9x7t1s4xMw4",
    "title": "アイペース",
    "producer": "稲葉曇",
    "channel": "稲葉曇",
-   "views": 1470641,
+   "views": 1471336,
    "vocals": [
     "歌愛ユキ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "歌愛ユキ"
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
   },
   {
    "id": "sXc204xHj8g",
    "title": "秘密音楽",
    "producer": "稲葉曇",
    "channel": "稲葉曇",
-   "views": 1256776,
+   "views": 1257141,
    "vocals": [
     "歌愛ユキ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "歌愛ユキ"
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
   },
   {
    "id": "1Esz9ONM9X8",
    "title": "ラブカ？",
    "producer": "柊キライ",
    "channel": "柊キライ",
-   "views": 17074456,
+   "views": 17077416,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "flower"
+   "vocalHint": "flower",
+   "vocalCheck": false
   },
   {
    "id": "hKIDiRJpHmw",
    "title": "エウレカ",
    "producer": "柊キライ",
    "channel": "柊キライ",
-   "views": 2490061,
+   "views": 2490280,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "flower"
+   "vocalHint": "flower",
+   "vocalCheck": false
   },
   {
    "id": "zOmCdi_P954",
    "title": "ギャラリア",
    "producer": "柊キライ",
    "channel": "柊キライ",
-   "views": 4493965,
+   "views": 4494815,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "flower"
+   "vocalHint": "flower",
+   "vocalCheck": false
   },
   {
    "id": "pcguAehlybA",
    "title": "ヴィータ",
    "producer": "柊キライ",
    "channel": "柊キライ",
-   "views": 6511180,
+   "views": 6512019,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "flower"
+   "vocalHint": "flower",
+   "vocalCheck": false
   },
   {
    "id": "UwDAJGELocI",
    "title": "アガペーハッピー",
    "producer": "柊キライ",
    "channel": "柊キライ",
-   "views": 704077,
+   "views": 704213,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "flower"
+   "vocalHint": "flower",
+   "vocalCheck": false
   },
   {
    "id": "manhCKjYZ1g",
    "title": "ミテ・ミテ",
    "producer": "柊キライ",
    "channel": "柊キライ",
-   "views": 614444,
+   "views": 614534,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "flower"
+   "vocalHint": "flower",
+   "vocalCheck": false
   },
   {
    "id": "hunqo6DgjD8",
    "title": "メビウス",
    "producer": "柊キライ",
    "channel": "柊キライ",
-   "views": 14221936,
+   "views": 14223204,
    "vocals": [
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "flower"
+   "vocalHint": "flower",
+   "vocalCheck": false
   },
   {
    "id": "6eDhCz2vzVc",
    "title": "まにまに",
    "producer": "r-906",
    "channel": "r-906",
-   "views": 459290,
+   "views": 459613,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "pUH9vCsvq08",
    "title": "春嵐",
    "producer": "john",
    "channel": "john / TOOBOE",
-   "views": 66199620,
+   "views": 66223480,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "ejG2_B95DzY",
    "title": "オールセーブチャレンジ",
    "producer": "香椎モイミ",
    "channel": "香椎モイミ",
-   "views": 1927516,
+   "views": 1928732,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "IjrGuhL1_18",
    "title": "エリンジウム",
    "producer": "香椎モイミ",
    "channel": "香椎モイミ",
-   "views": 159737,
+   "views": 160075,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "kqmefn-0lnc",
    "title": "あくむのひかり",
    "producer": "香椎モイミ",
    "channel": "香椎モイミ",
-   "views": 137178,
+   "views": 137285,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "TSR7q2cIMwU",
    "title": "Immorality",
    "producer": "香椎モイミ",
    "channel": "香椎モイミ",
-   "views": 683890,
+   "views": 683978,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "lBs5_3DoOkY",
    "title": "Makeup",
    "producer": "香椎モイミ",
    "channel": "香椎モイミ",
-   "views": 533181,
+   "views": 533327,
    "vocals": [
     "初音ミク",
     "巡音ルカ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "x320pFJEy8g",
    "title": "モラトリアムの悪態",
    "producer": "香椎モイミ",
    "channel": "香椎モイミ",
-   "views": 174915,
+   "views": 174922,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "r-Hrngs7Skw",
@@ -2007,2099 +2173,5235 @@
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "hPoIEgy6yJ0",
    "title": "マスターキー",
    "producer": "ねじ式",
    "channel": "Ｐねじ式",
-   "views": 153263,
+   "views": 153264,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "LPQ7ufeBK2M",
    "title": "アカイト",
    "producer": "みきとP",
    "channel": "みきとP mikitoP OFFICIAL",
-   "views": 843589,
+   "views": 843833,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-description",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": true
   },
   {
    "id": "7BH8DFyg-Og",
    "title": "僕は初音ミクとキスをした",
    "producer": "みきとP",
    "channel": "みきとP mikitoP OFFICIAL",
-   "views": 302967,
+   "views": 303051,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "xZRXVJbR8pg",
    "title": "Sister",
    "producer": "みきとP",
    "channel": "みきとP mikitoP OFFICIAL",
-   "views": 125613,
+   "views": 125625,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-description",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": true
   },
   {
    "id": "S-o3MbJmYJc",
    "title": "刹那プラス",
    "producer": "みきとP",
    "channel": "みきとP mikitoP OFFICIAL",
-   "views": 732436,
+   "views": 732649,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-description",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": true
   },
   {
    "id": "VWVtIg5cdDU",
    "title": "初音ミクの消失",
    "producer": "cosMo@暴走P",
    "channel": "cosMo@暴走P",
-   "views": 27530576,
+   "views": 27543326,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "m_phuaZAsGk",
    "title": "終点",
    "producer": "cosMo@暴走P",
    "channel": "cosMo@暴走P",
-   "views": 1714362,
+   "views": 1714578,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "7xEkLsQXONQ",
    "title": "歌に形はないけれど",
    "producer": "doriko",
    "channel": "doriko",
-   "views": 369465,
+   "views": 369949,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "OQz8nEKzgZs",
    "title": "カンタレラ",
    "producer": "黒うさP",
    "channel": "WhiteFlame official",
-   "views": 5598303,
+   "views": 5600320,
    "vocals": [
     "初音ミク",
     "KAITO"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "MIKU"
+   "vocalHint": "MIKU",
+   "vocalCheck": false
   },
   {
    "id": "xgO-uGH7tho",
    "title": "暗殺プリンセス",
    "producer": "Mitchie M",
    "channel": "Mitchie M",
-   "views": 5503696,
+   "views": 5504254,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "UGG7tUMg77A",
    "title": "Carry Me Off",
    "producer": "八王子P",
    "channel": "八王子P",
-   "views": 4156214,
+   "views": 4156637,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "o1iz4L-5zkQ",
    "title": "気まぐれメルシィ",
    "producer": "八王子P",
    "channel": "八王子P",
-   "views": 38821098,
+   "views": 38825910,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "rQCPXcckCaQ",
    "title": "デスクトップ・シンデレラ",
    "producer": "八王子P",
    "channel": "八王子P",
-   "views": 999745,
+   "views": 999788,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "4jhjgoFv4D4",
    "title": "HORIZON",
    "producer": "八王子P",
    "channel": "八王子P",
-   "views": 919141,
+   "views": 919214,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "xSnuVnOZd1U",
    "title": "Blue Star",
    "producer": "八王子P",
    "channel": "八王子P",
-   "views": 1511516,
+   "views": 1511575,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "2L5oiwBSvWI",
    "title": "VIRTUAL COMPLEX",
    "producer": "八王子P",
    "channel": "八王子P",
-   "views": 853314,
+   "views": 853360,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "Z1VhvAIa3UA",
    "title": "fake doll",
    "producer": "八王子P",
    "channel": "八王子P",
-   "views": 733998,
+   "views": 734077,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "AENjIA-j7yo",
    "title": "Tomorrow",
    "producer": "八王子P",
    "channel": "八王子P",
-   "views": 1265239,
+   "views": 1265280,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "PqJNc9KVIZE",
    "title": "Tell Your World",
    "producer": "livetune",
    "channel": "kz-livetune",
-   "views": 30552701,
+   "views": 30556792,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "41wQdL3T05I",
    "title": "QUI",
    "producer": "sasakure.UK",
    "channel": "sasakure. UK",
-   "views": 626067,
+   "views": 626163,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "Bz69fDuM3OE",
    "title": "キマイラ",
    "producer": "sasakure.UK",
    "channel": "sasakure. UK",
-   "views": 962866,
+   "views": 963059,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "79LwIdheZts",
    "title": "エゴ",
    "producer": "sasakure.UK",
    "channel": "sasakure. UK",
-   "views": 1217746,
+   "views": 1217981,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "fl3tWO1v8RY",
    "title": "モンダイナイトリッパー！",
    "producer": "sasakure.UK",
    "channel": "sasakure. UK",
-   "views": 483632,
+   "views": 483764,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "76FXPXzEl7w",
    "title": "ディカダンス",
    "producer": "sasakure.UK",
    "channel": "sasakure. UK",
-   "views": 601609,
+   "views": 601734,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "btYMfaIyVao",
    "title": "マージナル",
    "producer": "OSTER project",
    "channel": "OSTER projectテスロ&ロゼット",
-   "views": 130708,
+   "views": 130788,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "QHa0_A5_dFA",
    "title": "フキゲンワルツ",
    "producer": "OSTER project",
    "channel": "OSTER projectテスロ&ロゼット",
-   "views": 289889,
+   "views": 290097,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "2-zPY0vrpjQ",
    "title": "天ノ弱",
    "producer": "164",
    "channel": "164",
-   "views": 64646342,
+   "views": 64660795,
    "vocals": [
     "GUMI"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "GUMI"
+   "vocalHint": "GUMI",
+   "vocalCheck": false
   },
   {
    "id": "gJqsFNNCIX0",
    "title": "演劇",
    "producer": "ナノウ",
    "channel": "Nanou Official",
-   "views": 5113683,
+   "views": 5114687,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "3iUgKH8c7p4",
    "title": "いますぐ輪廻",
    "producer": "なきそ",
    "channel": "なきそ",
-   "views": 90884663,
+   "views": 91017750,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "sja_sX0MXXg",
    "title": "ガ",
    "producer": "鬱P",
    "channel": "鬱P / Utsu-P",
-   "views": 1775069,
+   "views": 1775652,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "n9xeDxXE4Jc",
    "title": "フューエル",
    "producer": "鬱P",
    "channel": "鬱P / Utsu-P",
-   "views": 2321783,
+   "views": 2322927,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "8sGfkLkQx9M",
    "title": "ユニークパレード",
    "producer": "鬱P",
    "channel": "鬱P / Utsu-P",
-   "views": 1679637,
+   "views": 1680130,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "L2hzsXOT0Nc",
    "title": "オブソミート",
    "producer": "サツキ",
    "channel": "サツキ",
-   "views": 28619750,
+   "views": 28630761,
    "vocals": [
     "初音ミク",
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "p4Gbtcup0gM",
    "title": "サイマル的な、",
    "producer": "吉田夜世",
    "channel": "吉田夜世",
-   "views": 1131740,
+   "views": 1132269,
    "vocals": [
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "重音テト"
+   "vocalHint": "重音テト",
+   "vocalCheck": false
   },
   {
    "id": "Z3TMzWomOW0",
    "title": "サヨナラ風の？",
    "producer": "吉田夜世",
    "channel": "吉田夜世",
-   "views": 359007,
+   "views": 359380,
    "vocals": [
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "重音テト"
+   "vocalHint": "重音テト",
+   "vocalCheck": false
   },
   {
    "id": "2nk4KNjK9qQ",
    "title": "重ねトマト缶",
    "producer": "原口沙輔",
    "channel": "原口沙輔",
-   "views": 1430593,
+   "views": 1432009,
    "vocals": [
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "重音テト"
+   "vocalHint": "重音テト",
+   "vocalCheck": false
   },
   {
    "id": "4ztXhkdlKHg",
    "title": "ミニ偏",
    "producer": "原口沙輔",
    "channel": "原口沙輔",
-   "views": 3026490,
+   "views": 3027741,
    "vocals": [
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "重音テト"
+   "vocalHint": "重音テト",
+   "vocalCheck": false
   },
   {
    "id": "VkWhbmeeTXs",
    "title": "外のヒト",
    "producer": "原口沙輔",
    "channel": "原口沙輔",
-   "views": 4396108,
+   "views": 4399673,
    "vocals": [
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "重音テト"
+   "vocalHint": "重音テト",
+   "vocalCheck": false
   },
   {
    "id": "owAteX-4kcw",
    "title": "スーパー類",
    "producer": "原口沙輔",
    "channel": "原口沙輔",
-   "views": 597160,
+   "views": 597361,
    "vocals": [
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "重音テト"
+   "vocalHint": "重音テト",
+   "vocalCheck": false
   },
   {
    "id": "_yvA2OTqDzA",
    "title": "良い人",
    "producer": "原口沙輔",
    "channel": "原口沙輔",
-   "views": 821953,
+   "views": 822474,
    "vocals": [
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "重音テト"
+   "vocalHint": "重音テト",
+   "vocalCheck": false
   },
   {
    "id": "o1B8L2l-4dM",
    "title": "Heretic",
    "producer": "jon-YAKITORY",
    "channel": "jon -YAKITORY",
-   "views": 10608,
+   "views": 10611,
    "vocals": [
     "IA"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "IA"
+   "vocalHint": "IA",
+   "vocalCheck": false
   },
   {
    "id": "e-i2_WHxUBg",
    "title": "アンチシステム's",
    "producer": "jon-YAKITORY",
    "channel": "jon -YAKITORY",
-   "views": 251250,
+   "views": 251264,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "YHbr4iWvdSc",
    "title": "ヴィーナス",
    "producer": "ナナホシ管弦楽団",
    "channel": "ナナホシ管弦楽団/岩見陸official",
-   "views": 690766,
+   "views": 691271,
    "vocals": [
     "巡音ルカ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "巡音ルカ"
+   "vocalHint": "巡音ルカ",
+   "vocalCheck": false
   },
   {
    "id": "r4VyLWjDaZ8",
    "title": "藍時雨",
    "producer": "Aqu3ra",
    "channel": "Aqu3ra",
-   "views": 510449,
+   "views": 510808,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "Q7k_ZNjZS94",
    "title": "透明なパレット",
    "producer": "Aqu3ra",
    "channel": "Aqu3ra",
-   "views": 623329,
+   "views": 624248,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "WXvm5XfkXrk",
    "title": "アイスドロップ",
    "producer": "Aqu3ra",
    "channel": "Aqu3ra",
-   "views": 4815285,
+   "views": 4816347,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "oJlmclcLD74",
    "title": "ゴーストダンス",
    "producer": "Aqu3ra",
    "channel": "Aqu3ra",
-   "views": 1868172,
+   "views": 1868316,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "v2jLhjJ7E7s",
    "title": "リトルハートダイアリー",
    "producer": "Aqu3ra",
    "channel": "Aqu3ra",
-   "views": 1379954,
+   "views": 1380389,
    "vocals": [
     "初音ミク",
     "v flower"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "D6DVTLvOupE",
    "title": "強風オールバック",
    "producer": "ゆこぴ",
    "channel": "Yukopi",
-   "views": 120000431,
+   "views": 120019099,
    "vocals": [
     "歌愛ユキ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "歌愛ユキ"
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
   },
   {
    "id": "Td9YlfLfXzM",
    "title": "愛してランデブー",
    "producer": "MIMI",
    "channel": "MIMI",
-   "views": 649617,
+   "views": 650335,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "OQvIBUvto5U",
    "title": "ソラの議事録",
    "producer": "MIMI",
    "channel": "MIMI",
-   "views": 389238,
+   "views": 389892,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "N5YD6SEVwKs",
    "title": "シャボン",
    "producer": "MIMI",
    "channel": "MIMI",
-   "views": 516829,
+   "views": 516960,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "xgNeFTCzpgo",
    "title": "フィオーレ",
    "producer": "MIMI",
    "channel": "MIMI",
-   "views": 938344,
+   "views": 938709,
    "vocals": [
     "初音ミク",
     "可不"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "dgkP8RQw-sQ",
    "title": "茜の鼓動",
    "producer": "MIMI",
    "channel": "MIMI",
-   "views": 531226,
+   "views": 531835,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "bNPzF89addE",
    "title": "ぽい",
    "producer": "雨良",
    "channel": "雨良 Amala",
-   "views": 774864,
+   "views": 775990,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "7sygL13R0-c",
    "title": "ガム",
    "producer": "雨良",
    "channel": "雨良 Amala",
-   "views": 76626,
+   "views": 76709,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "44NOVAIBcnE",
    "title": "ぐるぐる",
    "producer": "雨良",
    "channel": "雨良 Amala",
-   "views": 209535,
+   "views": 209626,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "4thcMKIMBYE",
    "title": "アリフレーション",
    "producer": "雨良",
    "channel": "雨良 Amala",
-   "views": 487419,
+   "views": 487684,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "aDk9C41J5Cc",
    "title": "ユニークエンド",
    "producer": "雨良",
    "channel": "雨良 Amala",
-   "views": 192452,
+   "views": 192508,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "LaceJI6HjpI",
    "title": "明日、僕が消える前に",
    "producer": "雨良",
    "channel": "雨良 Amala",
-   "views": 36653,
+   "views": 36666,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "POy0RvJeaqM",
    "title": "シャンティ",
    "producer": "wotaku",
    "channel": "wotaku",
-   "views": 16889052,
+   "views": 16892323,
    "vocals": [
     "KAITO"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "KAITO"
+   "vocalHint": "KAITO",
+   "vocalCheck": false
   },
   {
    "id": "LU02-Z8_zBs",
    "title": "隠したボルケーノ",
    "producer": "獅子志司",
    "channel": "獅子志司",
-   "views": 47829,
+   "views": 47837,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "G6azqC91xqE",
    "title": "目に緋色",
    "producer": "獅子志司",
    "channel": "獅子志司",
-   "views": 115017,
+   "views": 115037,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "eu3yoLa3dgs",
    "title": "傀儡のうつつ",
    "producer": "獅子志司",
    "channel": "獅子志司",
-   "views": 464438,
+   "views": 464879,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "E6GimcGTCvk",
    "title": "半透明",
    "producer": "獅子志司",
    "channel": "獅子志司",
-   "views": 141369,
+   "views": 141378,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "cqj6B7crEOA",
    "title": "Chaotic Love Revolution",
    "producer": "ポリスピカデリー",
    "channel": "ポリスピカデリー / Police Piccadilly",
-   "views": 863812,
+   "views": 864074,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "gz_hUjcj1ww",
    "title": "セパレイト",
    "producer": "ポリスピカデリー",
    "channel": "ポリスピカデリー / Police Piccadilly",
-   "views": 1236403,
+   "views": 1236586,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "VeKyARRrCkc",
    "title": "ヨイヤミ",
    "producer": "一二三",
    "channel": "一二三",
-   "views": 435614,
+   "views": 435700,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "XPxepjejVmk",
    "title": "ちょこれいと",
    "producer": "一二三",
    "channel": "一二三",
-   "views": 122797,
+   "views": 122937,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "8Ouug7zCS2s",
    "title": "十七才",
    "producer": "一二三",
    "channel": "一二三",
-   "views": 416993,
+   "views": 417029,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "VXHu8PfkVVw",
    "title": "礼儀作法",
    "producer": "一二三",
    "channel": "一二三",
-   "views": 287858,
+   "views": 287903,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "wxjrvsBC9-M",
    "title": "さよなら微炭酸がぁる",
    "producer": "一二三",
    "channel": "一二三",
-   "views": 681291,
+   "views": 681342,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "1Les-FYXDzQ",
    "title": "君中毒",
    "producer": "一二三",
    "channel": "一二三",
-   "views": 187022,
+   "views": 187060,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "XAg1jDDG49Y",
    "title": "Ready Steady",
    "producer": "Giga",
    "channel": "Giga",
-   "views": 21881034,
+   "views": 21884252,
    "vocals": [
     "初音ミク",
     "鏡音リン",
     "鏡音レン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "n77fjnp_BxM",
    "title": "ストロボライト",
    "producer": "椎名もた",
    "channel": "U/M/A/A Inc.",
-   "views": 730236,
+   "views": 730647,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "sYwcA2bT-M0",
    "title": "それは、真昼の彗星",
    "producer": "椎名もた",
    "channel": "U/M/A/A Inc.",
-   "views": 101290,
+   "views": 101343,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "eSI7RsjZy1E",
    "title": "東京テディベア",
    "producer": "Neru",
    "channel": "Neru OFFICIAL",
-   "views": 29040925,
+   "views": 29050207,
    "vocals": [
     "鏡音リン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "Kagamine Rin"
+   "vocalHint": "Kagamine Rin",
+   "vocalCheck": false
   },
   {
    "id": "dgS6HvEohsw",
    "title": "エンヴィーベイビー",
    "producer": "Kanaria",
    "channel": "Kanaria",
-   "views": 44749139,
+   "views": 44759949,
    "vocals": [
     "GUMI"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "GUMI"
+   "vocalHint": "GUMI",
+   "vocalCheck": false
   },
   {
    "id": "InZ7GOU-CQ8",
    "title": "エンパープル",
    "producer": "はるまきごはん",
    "channel": "はるまきごはん / Harumaki Gohan Official",
-   "views": 4423382,
+   "views": 4424985,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "Tq49NR_HzfY",
    "title": "アスター",
    "producer": "はるまきごはん",
    "channel": "はるまきごはん / Harumaki Gohan Official",
-   "views": 3048837,
+   "views": 3049105,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "P6mpzUVVD2Q",
    "title": "みかげ日記",
    "producer": "はるまきごはん",
    "channel": "はるまきごはん / Harumaki Gohan Official",
-   "views": 588328,
+   "views": 588465,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "BEZ_oACkyKE",
    "title": "スチールワンダー",
    "producer": "はるまきごはん",
    "channel": "はるまきごはん / Harumaki Gohan Official",
-   "views": 656209,
+   "views": 656273,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "nAedpjeXI4s",
    "title": "もしも僕が傘になれたら",
    "producer": "傘村トータ",
    "channel": "傘村トータのサブチャンネル",
-   "views": 69328,
+   "views": 69335,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "JDR5UY4HNXA",
    "title": "オフトゥン",
    "producer": "傘村トータ",
    "channel": "傘村トータ",
-   "views": 887033,
+   "views": 887108,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "AsMGJaKyX-E",
    "title": "大切な人たちへ",
    "producer": "傘村トータ",
    "channel": "傘村トータ",
-   "views": 8810156,
+   "views": 8811223,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "7jdtSik5qUQ",
    "title": "泣かないあなたの守り方",
    "producer": "傘村トータ",
    "channel": "傘村トータ",
-   "views": 1456541,
+   "views": 1456793,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "gZJUOfU_22g",
    "title": "モノノケミステリヰ",
    "producer": "てにをは",
    "channel": "てにをは",
-   "views": 357650,
+   "views": 357688,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "VIjqWffacio",
    "title": "Major",
    "producer": "ど〜ぱみん",
    "channel": "どーぱみん",
-   "views": 114880,
+   "views": 114944,
    "vocals": [
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "重音テト"
+   "vocalHint": "重音テト",
+   "vocalCheck": false
   },
   {
    "id": "1FL7rXqpsec",
    "title": "しゃにむに",
    "producer": "ど〜ぱみん",
    "channel": "どーぱみん",
-   "views": 79625,
+   "views": 79655,
    "vocals": [
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "重音テト"
+   "vocalHint": "重音テト",
+   "vocalCheck": false
   },
   {
    "id": "8Cm-7oCq9HA",
    "title": "PPPP",
    "producer": "TAK",
    "channel": "TAK / DORIDORI",
-   "views": 72656061,
+   "views": 72835466,
    "vocals": [
     "初音ミク",
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "0YHJoexs5TU",
    "title": "ミラーミラー",
    "producer": "TAK",
    "channel": "TAK / DORIDORI",
-   "views": 1663218,
+   "views": 1678639,
    "vocals": [
     "初音ミク",
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "5l8VZEyNRH8",
    "title": "LEMON MELON COOKIE",
    "producer": "TAK",
    "channel": "TAK / DORIDORI",
-   "views": 15515405,
+   "views": 15528215,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "N2-HzUpMY7c",
    "title": "JUVENILE",
    "producer": "じん",
    "channel": "じん OFFICIAL YOUTUBE CHANNEL",
-   "views": 3709218,
+   "views": 3710382,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "zRar5r3TieE",
    "title": "ミルククラウン・オン・ソーネチカ",
    "producer": "ユジー",
    "channel": "ユジー Yuzy OFFICIAL",
-   "views": 7727896,
+   "views": 7729513,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "sTZEvg55C34",
    "title": "え？あぁ、そう。",
    "producer": "蝶々P",
    "channel": "蝶々P / 一之瀬ユウ",
-   "views": 3523856,
+   "views": 3525143,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "FTEoVXw6RdM",
    "title": "End of the World",
    "producer": "蝶々P",
    "channel": "蝶々P / 一之瀬ユウ",
-   "views": 160416,
+   "views": 160443,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "XjcfzyAtzug",
    "title": "Black Board",
    "producer": "蝶々P",
    "channel": "蝶々P / 一之瀬ユウ",
-   "views": 1709142,
+   "views": 1709432,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "KcaXPHFy4lg",
    "title": "神様の言うとおり",
    "producer": "蝶々P",
    "channel": "蝶々P / 一之瀬ユウ",
-   "views": 16919,
+   "views": 16925,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "uj93VQCpQYE",
    "title": "夏の透明",
    "producer": "buzzG",
    "channel": "buzzG",
-   "views": 41251,
+   "views": 41254,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "lhJlObsXsug",
    "title": "Mercurian",
    "producer": "buzzG",
    "channel": "buzzG",
-   "views": 38175,
+   "views": 38189,
    "vocals": [
     "GUMI"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "GUMI"
+   "vocalHint": "GUMI",
+   "vocalCheck": false
   },
   {
    "id": "iwmCnWjoIpU",
    "title": "エンドロールには載らない君へ",
    "producer": "buzzG",
    "channel": "buzzG",
-   "views": 77826,
+   "views": 77844,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "9yLkCqAcu_k",
    "title": "フェレス",
    "producer": "栗山夕璃",
    "channel": "栗山夕璃",
-   "views": 2899140,
+   "views": 2899842,
    "vocals": [
     "初音ミク",
     "MEIKO"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "8D_7-jNaErg",
    "title": "ひゅ〜どろどろ",
    "producer": "栗山夕璃",
    "channel": "栗山夕璃",
-   "views": 3429589,
+   "views": 3430821,
    "vocals": [
     "初音ミク",
     "MEIKO"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "LVZX8Sj5eD0",
    "title": "解毒不能だった",
    "producer": "栗山夕璃",
    "channel": "栗山夕璃",
-   "views": 204056,
+   "views": 204211,
    "vocals": [
     "初音ミク",
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "UoptEaMrnok",
    "title": "Worlders",
    "producer": "じん",
    "channel": "じん OFFICIAL YOUTUBE CHANNEL",
-   "views": 858244,
+   "views": 858598,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "UbOlbKI-bF0",
    "title": "ヘンシン",
    "producer": "じん",
    "channel": "じん OFFICIAL YOUTUBE CHANNEL",
-   "views": 564350,
+   "views": 564457,
    "vocals": [],
    "vocalSource": "none",
-   "vocalHint": ""
+   "vocalHint": "",
+   "vocalCheck": true
   },
   {
    "id": "1UAkQP8tytM",
    "title": "桜ノ雨",
    "producer": "halyosy",
    "channel": "halyosy",
-   "views": 1576836,
+   "views": 1577381,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "W77q-kK8iA8",
    "title": "悪ノ娘",
    "producer": "mothy",
    "channel": "mothy akuno",
-   "views": 1726308,
+   "views": 1727476,
    "vocals": [
     "鏡音リン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "鏡音リン"
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
   },
   {
    "id": "vB8sxY_PJ_w",
    "title": "酔いどれ知らず",
    "producer": "Kanaria",
    "channel": "Kanaria",
-   "views": 62549986,
+   "views": 62562056,
    "vocals": [
     "GUMI"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "GUMI"
+   "vocalHint": "GUMI",
+   "vocalCheck": false
   },
   {
    "id": "V2586UuR-4w",
    "title": "ミュージック",
    "producer": "Guiano",
    "channel": "Guiano",
-   "views": 814546,
+   "views": 814624,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "T1K831KdL1o",
    "title": "光線歌",
    "producer": "Guiano",
    "channel": "Guiano",
-   "views": 1818102,
+   "views": 1819526,
    "vocals": [
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "重音テト"
+   "vocalHint": "重音テト",
+   "vocalCheck": false
   },
   {
    "id": "I9VfWCyCagQ",
    "title": "私は、私達は",
    "producer": "Guiano",
    "channel": "Guiano",
-   "views": 7807850,
+   "views": 7810538,
    "vocals": [
     "可不"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "可不"
+   "vocalHint": "可不",
+   "vocalCheck": false
   },
   {
    "id": "USFfzg2fXyE",
    "title": "ロウカラット",
    "producer": "雄之助",
    "channel": "雄之助/Yunosuke",
-   "views": 323783,
+   "views": 323947,
    "vocals": [
     "初音ミク",
     "可不",
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "ZF_d6LymgIQ",
    "title": "ネハン",
    "producer": "雄之助",
    "channel": "雄之助/Yunosuke",
-   "views": 313635,
+   "views": 313902,
    "vocals": [
     "重音テト"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "重音テト"
+   "vocalHint": "重音テト",
+   "vocalCheck": false
   },
   {
    "id": "O0IKk2C4kzg",
    "title": "君の脈で踊りたかった",
    "producer": "ピコン",
    "channel": "Picon / ピコン OFFICIAL CHANNEL",
-   "views": 4088101,
+   "views": 4088662,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "TzqBFURAZDA",
    "title": "タタラ",
    "producer": "ピコン",
    "channel": "Picon / ピコン OFFICIAL CHANNEL",
-   "views": 636079,
+   "views": 636188,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "ajTbRe7mXHQ",
    "title": "ヴェルティゴダンス",
    "producer": "ピコン",
    "channel": "Picon / ピコン OFFICIAL CHANNEL",
-   "views": 41189,
+   "views": 41190,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "zkLJoFp2UAE",
    "title": "愛Dee",
    "producer": "Mitchie M",
    "channel": "Mitchie M",
-   "views": 8946240,
+   "views": 8947371,
    "vocals": [
     "初音ミク",
     "巡音ルカ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "bmkY2yc1K7Q",
    "title": "テオ",
    "producer": "Omoi",
    "channel": "Omoi",
-   "views": 21375113,
+   "views": 21379005,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "1st0XSY0VKQ",
    "title": "リモコン",
    "producer": "じーざすP",
    "channel": "WONDERFUL★OPPORTUNITY!",
-   "views": 11396049,
+   "views": 11398335,
    "vocals": [
     "鏡音リン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "鏡音リン"
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
   },
   {
    "id": "AhIPLdltlbY",
    "title": "KSGR地獄の刑",
    "producer": "じーざすP",
    "channel": "WONDERFUL★OPPORTUNITY!",
-   "views": 5933460,
+   "views": 5933858,
    "vocals": [
     "鏡音リン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "鏡音リン"
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
   },
   {
    "id": "4bXrHtUbxJc",
    "title": "インフルエンサー・イズ・デッド",
    "producer": "じーざすP",
    "channel": "WONDERFUL★OPPORTUNITY!",
-   "views": 3253656,
+   "views": 3253849,
    "vocals": [
     "鏡音リン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "鏡音リン"
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
   },
   {
    "id": "SaJGucHdAuw",
    "title": "SI・RI・TO・RI",
    "producer": "じーざすP",
    "channel": "WONDERFUL★OPPORTUNITY!",
-   "views": 167431,
+   "views": 167433,
    "vocals": [
     "鏡音リン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "鏡音リン"
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
   },
   {
    "id": "d5Lo6fkCYZM",
    "title": "ラピッドチューン",
    "producer": "DIVELA",
    "channel": "DIVELA / Official",
-   "views": 176360,
+   "views": 176438,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "3_pFniucTiQ",
    "title": "メルティレコード",
    "producer": "DIVELA",
    "channel": "DIVELA / Official",
-   "views": 249172,
+   "views": 249253,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "Fb1_fpuYX1I",
    "title": "そこに命はありますか。",
    "producer": "DIVELA",
    "channel": "DIVELA / Official",
-   "views": 10865501,
+   "views": 10866608,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "E9p_1GK6xyU",
    "title": "デイドリームファンタジア",
    "producer": "DIVELA",
    "channel": "DIVELA / Official",
-   "views": 501101,
+   "views": 501197,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "flHZVieWtc8",
    "title": "ブルーユニオン",
    "producer": "DIVELA",
    "channel": "DIVELA / Official",
-   "views": 530368,
+   "views": 530516,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "243vPl8HdVk",
    "title": "Redial",
    "producer": "livetune",
    "channel": "kz-livetune",
-   "views": 15343486,
+   "views": 15344508,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "D5s8U3IDfwI",
    "title": "ババロア",
    "producer": "TAK",
    "channel": "TAK / DORIDORI",
-   "views": 1825543,
+   "views": 1827091,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "AWVvuh9L2cc",
    "title": "キレキャリオン",
    "producer": "ポリスピカデリー",
    "channel": "ポリスピカデリー / Police Piccadilly",
-   "views": 6997803,
+   "views": 6998714,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "csfPVDnVqiE",
    "title": "ダイアグラム",
    "producer": "あばらや",
    "channel": "あばらや",
-   "views": 373914,
+   "views": 374260,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "bC3W-V3HvWY",
    "title": "ポップにヘブン",
    "producer": "あばらや",
    "channel": "あばらや",
-   "views": 37717,
+   "views": 37749,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "VKB8IziZO0E",
    "title": "aimai",
    "producer": "瀬名航",
    "channel": "瀬名航/Wataru Sena",
-   "views": 188275,
+   "views": 188451,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "mSneyX182po",
    "title": "知らん。",
    "producer": "アオワイファイ",
    "channel": "アオワイファイ / ao_WiFi",
-   "views": 580466,
+   "views": 580563,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "_ds13m0ORJY",
    "title": "ミュータント",
    "producer": "アオワイファイ",
    "channel": "アオワイファイ / ao_WiFi",
-   "views": 112534,
+   "views": 112568,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "r1Pt7hpw0oY",
    "title": "JokerBoy",
    "producer": "アオワイファイ",
    "channel": "アオワイファイ / ao_WiFi",
-   "views": 221938,
+   "views": 221960,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "hm5QZIfGQ74",
    "title": "明晰夢",
    "producer": "アオワイファイ",
    "channel": "アオワイファイ / ao_WiFi",
-   "views": 152271,
+   "views": 152283,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "DbsjV8TxN-g",
    "title": "フラワーベッド・フェノメノン",
    "producer": "アオワイファイ",
    "channel": "アオワイファイ / ao_WiFi",
-   "views": 20107,
+   "views": 20111,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "6nlIkGRLymA",
    "title": "ハイロー人生論",
    "producer": "アオワイファイ",
    "channel": "アオワイファイ / ao_WiFi",
-   "views": 125650,
+   "views": 125663,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "MFEaIgMkR_0",
    "title": "初音ミクの激唱",
    "producer": "cosMo@暴走P",
    "channel": "cosMo@暴走P",
-   "views": 25270982,
+   "views": 25278093,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "HswIHVN5D4o",
    "title": "アウターサイエンス",
    "producer": "じん",
    "channel": "IA PROJECT",
-   "views": 8181570,
+   "views": 8182991,
    "vocals": [
     "IA"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "(IA)"
+   "vocalHint": "(IA)",
+   "vocalCheck": false
   },
   {
    "id": "yJTQuDCnMjg",
    "title": "ロスタイムメモリー",
    "producer": "じん",
    "channel": "IA PROJECT",
-   "views": 27185378,
+   "views": 27185870,
    "vocals": [
     "IA"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "(IA)"
+   "vocalHint": "(IA)",
+   "vocalCheck": false
   },
   {
    "id": "-y3BSoHOT9A",
    "title": "如月アテンション",
    "producer": "じん",
    "channel": "IA PROJECT",
-   "views": 15764803,
+   "views": 15766192,
    "vocals": [
     "IA"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "(IA)"
+   "vocalHint": "(IA)",
+   "vocalCheck": false
   },
   {
    "id": "8rqCABzT9Q8",
    "title": "コノハの世界事情",
    "producer": "じん",
    "channel": "IA PROJECT",
-   "views": 8640065,
+   "views": 8640664,
    "vocals": [
     "IA"
    ],
    "vocalSource": "manual",
-   "vocalHint": ""
+   "vocalHint": "",
+   "vocalCheck": false
   },
   {
    "id": "vXSpdipuiFs",
    "title": "インビジブル",
    "producer": "kemu",
    "channel": "ke-san β",
-   "views": 12034710,
+   "views": 12036548,
    "vocals": [
     "鏡音リン",
     "GUMI"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "鏡音リン"
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
   },
   {
    "id": "s8KBk8ZRH54",
    "title": "地球最後の告白を",
    "producer": "kemu",
    "channel": "ke-san β",
-   "views": 12007163,
+   "views": 12009430,
    "vocals": [
     "GUMI"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "GUMI"
+   "vocalHint": "GUMI",
+   "vocalCheck": false
   },
   {
    "id": "5Pbx04sT-sU",
    "title": "イカサマライフゲイム",
    "producer": "kemu",
    "channel": "ke-san β",
-   "views": 7440779,
+   "views": 7441701,
    "vocals": [
     "GUMI"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "GUMI"
+   "vocalHint": "GUMI",
+   "vocalCheck": false
   },
   {
    "id": "1EXGjYk_xXk",
    "title": "リンカーネイション",
    "producer": "kemu",
    "channel": "ke-san β",
-   "views": 7343390,
+   "views": 7344464,
    "vocals": [
     "鏡音リン",
     "GUMI"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "鏡音リン"
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
   },
   {
    "id": "w2ySuxC2SNI",
    "title": "敗北の少年",
    "producer": "kemu",
    "channel": "ke-san β",
-   "views": 6468742,
+   "views": 6469461,
    "vocals": [
     "GUMI"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "GUMI"
+   "vocalHint": "GUMI",
+   "vocalCheck": false
   },
   {
    "id": "Om3MTou2kPg",
    "title": "六兆年と一夜物語",
    "producer": "kemu",
    "channel": "ke-san β",
-   "views": 63240050,
+   "views": 63250204,
    "vocals": [
     "IA"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "【IAオ"
+   "vocalHint": "【IAオ",
+   "vocalCheck": false
   },
   {
    "id": "XgeICLjIf8Y",
    "title": "Tell Your World",
    "producer": "livetune",
    "channel": "TOYSFACTORYJP",
-   "views": 785143,
+   "views": 785199,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "jhl5afLEKdo",
    "title": "ワールドイズマイン",
    "producer": "ryo",
    "channel": "Hatsune Miku",
-   "views": 24922241,
+   "views": 24931926,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "ZuT3xYLW7vA",
    "title": "スターナイトスノウ",
    "producer": "n-buna",
    "channel": "Hatsune Miku",
-   "views": 9968433,
+   "views": 9970557,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "D7-lYDOpA50",
    "title": "SHIAWASE FOR YOU!",
    "producer": "いよわ",
    "channel": "Hatsune Miku",
-   "views": 1869435,
+   "views": 1872181,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "ttJ8JjxMFbE",
    "title": "レスト",
    "producer": "ねじ式",
    "channel": "Hatsune Miku",
-   "views": 100277,
+   "views": 100279,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "OuLZlZ18APQ",
    "title": "39みゅーじっく！",
    "producer": "みきとP",
    "channel": "Hatsune Miku",
-   "views": 21870685,
+   "views": 21873367,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "DmACzPgHYjQ",
    "title": "NEPPUU〜熱風〜",
    "producer": "みきとP",
    "channel": "Hatsune Miku",
-   "views": 618820,
+   "views": 619045,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "KAoY-tK1l0o",
    "title": "カルチャ",
    "producer": "ツミキ",
    "channel": "Hatsune Miku",
-   "views": 4047286,
+   "views": 4048881,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "aj5AOm5B0o8",
    "title": "アフターエポックス",
    "producer": "sasakure.UK",
    "channel": "Hatsune Miku",
-   "views": 72443,
+   "views": 72448,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "bMkQnpo_Ifg",
    "title": "魔法みたいなミュージック！",
    "producer": "OSTER project",
    "channel": "Hatsune Miku",
-   "views": 1248186,
+   "views": 1248679,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "bY4JAa_vPVA",
    "title": "Cocho Cocho",
    "producer": "鬱P",
    "channel": "Hatsune Miku",
-   "views": 1245453,
+   "views": 1246759,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "-KGYcemo15A",
    "title": "ずっとアタシ",
    "producer": "jon-YAKITORY",
    "channel": "Hatsune Miku",
-   "views": 852284,
+   "views": 853527,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "QcHZdiVD0Ww",
    "title": "クリスタルスノウ",
    "producer": "Aqu3ra",
    "channel": "Hatsune Miku",
-   "views": 1190878,
+   "views": 1191660,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "H7PR6K7xff0",
    "title": "シアンブルー",
    "producer": "ポリスピカデリー",
    "channel": "Hatsune Miku",
-   "views": 1699470,
+   "views": 1701883,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "N1vcMBMIha8",
    "title": "Props",
    "producer": "ポリスピカデリー",
    "channel": "Hatsune Miku",
-   "views": 194261,
+   "views": 194354,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "DXX0HY7lCZw",
    "title": "ひろがる世界へはこぶ風",
    "producer": "一二三",
    "channel": "Hatsune Miku",
-   "views": 55021,
+   "views": 55023,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "97FDGjYGU20",
    "title": "きみとそらをとぶ",
    "producer": "傘村トータ",
    "channel": "Hatsune Miku",
-   "views": 34041,
+   "views": 34048,
    "vocals": [
     "初音ミク",
     "巡音ルカ"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "7ss1eoETcOY",
    "title": "キュリオ・シティ",
    "producer": "てにをは",
    "channel": "Hatsune Miku",
-   "views": 638306,
+   "views": 638454,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "SmoTeJx0BOA",
    "title": "ジャズコーラスの夏闌",
    "producer": "buzzG",
    "channel": "Hatsune Miku",
-   "views": 192994,
+   "views": 193092,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "qzC-8hyleUU",
    "title": "マインドブランド",
    "producer": "MARETU",
    "channel": "Hatsune Miku",
-   "views": 1731268,
+   "views": 1731440,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
   },
   {
    "id": "mi3INrLXJ1Q",
    "title": "すげぇアプリ開発中",
    "producer": "じーざすP",
    "channel": "Hatsune Miku",
-   "views": 539395,
+   "views": 539488,
    "vocals": [
     "鏡音リン",
     "鏡音レン"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "鏡音リン"
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
   },
   {
    "id": "gdmLEu5fVz4",
    "title": "ラストラス",
    "producer": "*Luna",
    "channel": "Hatsune Miku",
-   "views": 4326408,
+   "views": 4329718,
    "vocals": [
     "初音ミク"
    ],
    "vocalSource": "youtube-title",
-   "vocalHint": "初音ミク"
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "JZaFgVQwXmA",
+   "title": "ディスクローズ・フリック",
+   "producer": "柊マグネタイト",
+   "channel": "柊マグネタイト",
+   "views": 1600475,
+   "vocals": [
+    "重音テト"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "重音テト",
+   "vocalCheck": false
+  },
+  {
+   "id": "2sHKKjeKfVM",
+   "title": "夜撫でるメノウ",
+   "producer": "Ayase",
+   "channel": "YOASOBI",
+   "views": 3965123,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "xxFkW3PCT5M",
+   "title": "からくりピエロ",
+   "producer": "40mP",
+   "channel": "40meterP",
+   "views": 49806202,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "Ey_NHZNYTeE",
+   "title": "脳漿炸裂ガール",
+   "producer": "れるりり",
+   "channel": "れるりり, rerulili",
+   "views": 92364171,
+   "vocals": [
+    "初音ミク",
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "9HrOqmiEsN8",
+   "title": "ロミオとシンデレラ",
+   "producer": "doriko",
+   "channel": "doriko",
+   "views": 9847495,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "oEkGC2HV7rc",
+   "title": "劣等上等",
+   "producer": "Giga",
+   "channel": "Giga",
+   "views": 71356100,
+   "vocals": [
+    "鏡音リン",
+    "鏡音レン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
+  },
+  {
+   "id": "xGNQOqtGU_E",
+   "title": "威風堂々",
+   "producer": "梅とら",
+   "channel": "official梅とら",
+   "views": 5839986,
+   "vocals": [
+    "鏡音リン",
+    "IA"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "リン",
+   "vocalCheck": false
+  },
+  {
+   "id": "IqgHeGsFavw",
+   "title": "花の便り",
+   "producer": "doriko",
+   "channel": "Hatsune Miku",
+   "views": 140595,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "bGqFtiyqB_E",
+   "title": "クエスト",
+   "producer": "れるりり",
+   "channel": "れるりり, rerulili",
+   "views": 156028,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "b2GJcYBoVyg",
+   "title": "神のまにまに",
+   "producer": "れるりり",
+   "channel": "れるりり, rerulili",
+   "views": 68872213,
+   "vocals": [
+    "初音ミク",
+    "鏡音リン",
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "vDhDx3Y4udQ",
+   "title": "月光潤色ガール",
+   "producer": "れるりり",
+   "channel": "れるりり, rerulili",
+   "views": 1976678,
+   "vocals": [
+    "初音ミク",
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "PPFH4h2YcKE",
+   "title": "乱躁滅裂ガール",
+   "producer": "れるりり",
+   "channel": "れるりり, rerulili",
+   "views": 18818714,
+   "vocals": [
+    "初音ミク",
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "pRZwLHrMsvM",
+   "title": "リアライズ",
+   "producer": "柊マグネタイト",
+   "channel": "柊マグネタイト",
+   "views": 5837964,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "7yJRsFFRoQY",
+   "title": "アンテナ39",
+   "producer": "柊マグネタイト",
+   "channel": "Hatsune Miku",
+   "views": 5113601,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "UgXJBoqbC78",
+   "title": "或世界消失",
+   "producer": "柊マグネタイト",
+   "channel": "柊マグネタイト",
+   "views": 1442904,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "nNhDezUbvSc",
+   "title": "旧約汎化街",
+   "producer": "柊マグネタイト",
+   "channel": "柊マグネタイト",
+   "views": 1058737,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "j64dKj2C_bU",
+   "title": "SURVIVE",
+   "producer": "梅とら",
+   "channel": "Hatsune Miku",
+   "views": 583849,
+   "vocals": [
+    "初音ミク",
+    "鏡音リン",
+    "鏡音レン",
+    "巡音ルカ",
+    "KAITO",
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "UCMK4oYwUwY",
+   "title": "Black Out",
+   "producer": "梅とら",
+   "channel": "official梅とら",
+   "views": 692709,
+   "vocals": [
+    "鏡音リン",
+    "IA"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "リン",
+   "vocalCheck": false
+  },
+  {
+   "id": "LbO4pg_LHUI",
+   "title": "CH4NGE",
+   "producer": "Giga",
+   "channel": "Giga",
+   "views": 21809842,
+   "vocals": [
+    "可不"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "可不",
+   "vocalCheck": false
+  },
+  {
+   "id": "7Y9sJvLI3Po",
+   "title": "ジェヘナ",
+   "producer": "wotaku",
+   "channel": "wotaku",
+   "views": 32581212,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "dB8QCac8FSM",
+   "title": "将棋一番！",
+   "producer": "ゆこぴ",
+   "channel": "Yukopi",
+   "views": 10295073,
+   "vocals": [
+    "歌愛ユキ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
+  },
+  {
+   "id": "j8zb5q2UkxE",
+   "title": "ブタサンダー",
+   "producer": "ゆこぴ",
+   "channel": "Yukopi",
+   "views": 14068295,
+   "vocals": [
+    "歌愛ユキ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
+  },
+  {
+   "id": "FSXsAt7z_RU",
+   "title": "寝起きヤシの木",
+   "producer": "ゆこぴ",
+   "channel": "Yukopi",
+   "views": 28754848,
+   "vocals": [
+    "歌愛ユキ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
+  },
+  {
+   "id": "ZfaLuXdJlOo",
+   "title": "扇風機ビブラート",
+   "producer": "ゆこぴ",
+   "channel": "Yukopi",
+   "views": 1451488,
+   "vocals": [
+    "歌愛ユキ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
+  },
+  {
+   "id": "rQwimqfxjR8",
+   "title": "Find your voice",
+   "producer": "サツキ",
+   "channel": "Hatsune Miku",
+   "views": 265063,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "IaENkT9cDcc",
+   "title": "ソンギラー",
+   "producer": "吉田夜世",
+   "channel": "吉田夜世",
+   "views": 241533,
+   "vocals": [
+    "重音テト",
+    "足立レイ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "重音テト",
+   "vocalCheck": false
+  },
+  {
+   "id": "Soy4jGPHr3g",
+   "title": "テトリス",
+   "producer": "柊マグネタイト",
+   "channel": "柊マグネタイト",
+   "views": 141336503,
+   "vocals": [
+    "重音テト"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "重音テト",
+   "vocalCheck": false
+  },
+  {
+   "id": "Z-lPPxKb4Ho",
+   "title": "貼絵",
+   "producer": "鬱P",
+   "channel": "鬱P / Utsu-P",
+   "views": 322059,
+   "vocals": [
+    "裏命"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "裏命",
+   "vocalCheck": false
+  },
+  {
+   "id": "gQ-Ewya5ROg",
+   "title": "コールドケース",
+   "producer": "wotaku",
+   "channel": "wotaku",
+   "views": 433462,
+   "vocals": [
+    "可不"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "可不",
+   "vocalCheck": false
+  },
+  {
+   "id": "XTJVJxWCT0s",
+   "title": "If",
+   "producer": "無力P",
+   "channel": "Powerless Sounds Official",
+   "views": 101947,
+   "vocals": [
+    "巡音ルカ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "巡音ルカ",
+   "vocalCheck": false
+  },
+  {
+   "id": "iyr1lha9X90",
+   "title": "キラキラハッピーハニーデイズ",
+   "producer": "キッドP",
+   "channel": "キッドP Official Channel",
+   "views": 8088,
+   "vocals": [
+    "KAITO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "KAITO",
+   "vocalCheck": false
+  },
+  {
+   "id": "b5CPGrKNzJU",
+   "title": "黒い渦",
+   "producer": "キッドP",
+   "channel": "キッドP Official Channel",
+   "views": 6965,
+   "vocals": [
+    "KAITO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "KAITO",
+   "vocalCheck": false
+  },
+  {
+   "id": "mNqm63fPTlQ",
+   "title": "ひとりぼっち産業革命",
+   "producer": "Shannon",
+   "channel": "シャノン / Shannon Official",
+   "views": 669870,
+   "vocals": [
+    "裏命"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "裏命",
+   "vocalCheck": false
+  },
+  {
+   "id": "38CEVdlTgBI",
+   "title": "ゴーストサモン",
+   "producer": "香椎モイミ",
+   "channel": "香椎モイミ",
+   "views": 167838,
+   "vocals": [
+    "KAITO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "KAITO",
+   "vocalCheck": false
+  },
+  {
+   "id": "fOKe8zhTBDM",
+   "title": "化孵化",
+   "producer": "sasakure.UK",
+   "channel": "sasakure. UK",
+   "views": 3304284,
+   "vocals": [
+    "可不"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "可不",
+   "vocalCheck": false
+  },
+  {
+   "id": "M9moY0hEJRE",
+   "title": "アイデンティティ",
+   "producer": "Kanaria",
+   "channel": "Kanaria",
+   "views": 31451722,
+   "vocals": [
+    "初音ミク",
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "dDK8fk17MqQ",
+   "title": "君色に染まる",
+   "producer": "TOKOTOKO",
+   "channel": "TOKOTOKO / 西沢さんP / zawaso Official",
+   "views": 4186155,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "HIfrfZIf6iE",
+   "title": "SUPER YELLOW",
+   "producer": "TOKOTOKO",
+   "channel": "TOKOTOKO / 西沢さんP / zawaso Official",
+   "views": 302270,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "f6b6Muc4k84",
+   "title": "チーズケーキクライシス",
+   "producer": "TOKOTOKO",
+   "channel": "TOKOTOKO / 西沢さんP / zawaso Official",
+   "views": 1025662,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "xKREOxN4GWo",
+   "title": "夜もすがら君想ふ",
+   "producer": "TOKOTOKO",
+   "channel": "TOKOTOKO / 西沢さんP / zawaso Official",
+   "views": 5238072,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "tQWMArNo9F0",
+   "title": "紗痲",
+   "producer": "煮ル果実",
+   "channel": "煮ル果実 / NILFRUITS",
+   "views": 22360712,
+   "vocals": [
+    "v flower"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "Flower",
+   "vocalCheck": false
+  },
+  {
+   "id": "oUevY6uH4Qg",
+   "title": "トラフィック・ジャム",
+   "producer": "煮ル果実",
+   "channel": "煮ル果実 / NILFRUITS",
+   "views": 17574566,
+   "vocals": [
+    "v flower"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "Flower",
+   "vocalCheck": false
+  },
+  {
+   "id": "9zlh7h76tK8",
+   "title": "告白ライバル宣言",
+   "producer": "HoneyWorks",
+   "channel": "HoneyWorks OFFICIAL",
+   "views": 36588470,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "yzAw3E4UIJ4",
+   "title": "告白予行練習-another story-",
+   "producer": "HoneyWorks",
+   "channel": "HoneyWorks OFFICIAL",
+   "views": 4627210,
+   "vocals": [
+    "鏡音レン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "鏡音レン",
+   "vocalCheck": false
+  },
+  {
+   "id": "hZFBTnzKa54",
+   "title": "だれかの心臓になれたなら",
+   "producer": "ユリイ・カノン",
+   "channel": "ユリイ・カノン / 月詠み Official",
+   "views": 75673479,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "3SkNrZnoK5w",
+   "title": "心做し",
+   "producer": "蝶々P",
+   "channel": "蝶々P / 一之瀬ユウ",
+   "views": 5775188,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "5XehRIb81k8",
+   "title": "ド屑",
+   "producer": "なきそ",
+   "channel": "なきそ",
+   "views": 28941123,
+   "vocals": [
+    "歌愛ユキ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
+  },
+  {
+   "id": "5LvJ3DTGEkY",
+   "title": "フィアンセ",
+   "producer": "HoneyWorks",
+   "channel": "HoneyWorks OFFICIAL",
+   "views": 1278557,
+   "vocals": [
+    "初音ミク",
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "fGiQgqcY3Nk",
+   "title": "別れ",
+   "producer": "HoneyWorks",
+   "channel": "HoneyWorks OFFICIAL",
+   "views": 534883,
+   "vocals": [
+    "初音ミク",
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "SmlKCN6jIhI",
+   "title": "リペイント",
+   "producer": "HoneyWorks",
+   "channel": "HoneyWorks OFFICIAL",
+   "views": 1190526,
+   "vocals": [
+    "初音ミク",
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "Qlkezcz3tt4",
+   "title": "ヤキモチの答え-another story-",
+   "producer": "HoneyWorks",
+   "channel": "HoneyWorks OFFICIAL",
+   "views": 5745978,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "cNvsug-S38Y",
+   "title": "ケセラリズム",
+   "producer": "ユリイ・カノン",
+   "channel": "ユリイ・カノン / 月詠み Official",
+   "views": 2816477,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "-f8PVieLV1I",
+   "title": "ユエニ",
+   "producer": "ユリイ・カノン",
+   "channel": "ユリイ・カノン / 月詠み Official",
+   "views": 712575,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "mZcvvII3SZc",
+   "title": "触れたら最後",
+   "producer": "なきそ",
+   "channel": "なきそ",
+   "views": 5230318,
+   "vocals": [
+    "歌愛ユキ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
+  },
+  {
+   "id": "4v3x9zFRy-A",
+   "title": "甘ったる",
+   "producer": "なきそ",
+   "channel": "なきそ",
+   "views": 3295056,
+   "vocals": [
+    "歌愛ユキ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
+  },
+  {
+   "id": "xauTD6nRMio",
+   "title": "再教育",
+   "producer": "Neru",
+   "channel": "Neru OFFICIAL",
+   "views": 5862569,
+   "vocals": [
+    "鏡音リン",
+    "鏡音レン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "Kagamine Rin",
+   "vocalCheck": false
+  },
+  {
+   "id": "7xht3kQO_TM",
+   "title": "ハナタバ",
+   "producer": "MIMI",
+   "channel": "MIMI",
+   "views": 31150012,
+   "vocals": [
+    "可不"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "可不",
+   "vocalCheck": false
+  },
+  {
+   "id": "GL-FTHmpXqo",
+   "title": "映えない",
+   "producer": "鬱P",
+   "channel": "鬱P / Utsu-P",
+   "views": 1462953,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "Ai0kj67IkWU",
+   "title": "ウラボス",
+   "producer": "鬱P",
+   "channel": "鬱P / Utsu-P",
+   "views": 738268,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "-tXpwt29GFM",
+   "title": "デスロウ",
+   "producer": "鬱P",
+   "channel": "鬱P / Utsu-P",
+   "views": 1335222,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "0KghO_YPUV8",
+   "title": "Ordinary",
+   "producer": "ポリスピカデリー",
+   "channel": "ポリスピカデリー / Police Piccadilly",
+   "views": 482894,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "Rcc_BreWEMI",
+   "title": "Beat Eater",
+   "producer": "ポリスピカデリー",
+   "channel": "ポリスピカデリー / Police Piccadilly",
+   "views": 6256409,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "PgmQlKIoqL4",
+   "title": "Let's ミクササイズ！！",
+   "producer": "cosMo@暴走P",
+   "channel": "cosMo@暴走P",
+   "views": 572269,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "XwCv6Gm3Q3Q",
+   "title": "キノコがはえてる!!",
+   "producer": "cosMo@暴走P",
+   "channel": "cosMo@暴走P",
+   "views": 2396298,
+   "vocals": [
+    "初音ミク",
+    "音街ウナ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "gX_EUiEdur8",
+   "title": "デロデロデロデ",
+   "producer": "cosMo@暴走P",
+   "channel": "cosMo@暴走P",
+   "views": 1562957,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "Pn8xZq-CJjQ",
+   "title": "カラフルボイス",
+   "producer": "cosMo@暴走P",
+   "channel": "cosMo@暴走P",
+   "views": 1309123,
+   "vocals": [
+    "初音ミク",
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "qtuX4cHk-vE",
+   "title": "マシュマリー",
+   "producer": "MIMI",
+   "channel": "MIMI",
+   "views": 14569782,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "JQTl7IvOX0E",
+   "title": "ピアノ×フォルテ×スキャンダル",
+   "producer": "OSTER project",
+   "channel": "OSTER projectテスロ&ロゼット",
+   "views": 629916,
+   "vocals": [
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "MEIKO",
+   "vocalCheck": false
+  },
+  {
+   "id": "dAaPiGLX53o",
+   "title": "Scandal×Makers",
+   "producer": "OSTER project",
+   "channel": "OSTER projectテスロ&ロゼット",
+   "views": 192406,
+   "vocals": [
+    "KAITO",
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "KAITO",
+   "vocalCheck": false
+  },
+  {
+   "id": "n4N3h4iuovs",
+   "title": "きみとぼくのレゾナンス",
+   "producer": "斜め上P",
+   "channel": "Hatsune Miku",
+   "views": 432246,
+   "vocals": [
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "MEIKO",
+   "vocalCheck": false
+  },
+  {
+   "id": "heTaHWABCOo",
+   "title": "私の恋はヘルファイア",
+   "producer": "SLAVE.V-V-R",
+   "channel": "Hatsune Miku",
+   "views": 3371464,
+   "vocals": [
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "MEIKO",
+   "vocalCheck": false
+  },
+  {
+   "id": "ti0kNA_vwEw",
+   "title": "心中なら倉敷で",
+   "producer": "SLAVE.V-V-R",
+   "channel": "SLAVE.V-V-R",
+   "views": 580601,
+   "vocals": [
+    "裏命"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "裏命",
+   "vocalCheck": false
+  },
+  {
+   "id": "b3U7WFwQ1Co",
+   "title": "理由",
+   "producer": "mito",
+   "channel": "mito",
+   "views": 190,
+   "vocals": [
+    "小春六花"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "小春六花",
+   "vocalCheck": false
+  },
+  {
+   "id": "uaGq_H22Ok4",
+   "title": "LEADER",
+   "producer": "香椎モイミ",
+   "channel": "香椎モイミ",
+   "views": 608336,
+   "vocals": [
+    "KAITO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "KAITO",
+   "vocalCheck": false
+  },
+  {
+   "id": "V1i0M9rntqk",
+   "title": "ドリームコア",
+   "producer": "john",
+   "channel": "Hatsune Miku",
+   "views": 1031698,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "Hatsune Miku",
+   "vocalCheck": false
+  },
+  {
+   "id": "pHakQLbGjaU",
+   "title": "ちゅきちゅきポコポコポン",
+   "producer": "TAK",
+   "channel": "Hatsune Miku",
+   "views": 2582271,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "XSLhsjepelI",
+   "title": "グリーンライツ・セレナーデ",
+   "producer": "Omoi",
+   "channel": "Hatsune Miku",
+   "views": 11570304,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "QlfXsuPEJ8s",
+   "title": "Jump for Joy",
+   "producer": "EasyPop",
+   "channel": "Hatsune Miku",
+   "views": 1721976,
+   "vocals": [
+    "初音ミク",
+    "巡音ルカ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "aJBbfxlic64",
+   "title": "Leisure",
+   "producer": "wotaku",
+   "channel": "Hatsune Miku",
+   "views": 367512,
+   "vocals": [
+    "初音ミク",
+    "鏡音リン",
+    "鏡音レン",
+    "巡音ルカ",
+    "KAITO",
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "mXfnndMDFPs",
+   "title": "サンドリヨン",
+   "producer": "シグナルP",
+   "channel": "twinkledisc [Dios/シグナルP] 公式チャンネル",
+   "views": 11211861,
+   "vocals": [
+    "初音ミク",
+    "KAITO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "MEw1O5Yo13o",
+   "title": "オーバーロストラブ",
+   "producer": "吐息.",
+   "channel": "Hatsune Miku",
+   "views": 117995,
+   "vocals": [
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "MEIKO",
+   "vocalCheck": false
+  },
+  {
+   "id": "HfZjsX3dHYY",
+   "title": "Entanglement",
+   "producer": "市瀬るぽ",
+   "channel": "Hatsune Miku",
+   "views": 212223,
+   "vocals": [
+    "鏡音リン",
+    "鏡音レン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
+  },
+  {
+   "id": "rmYU2ikxjpA",
+   "title": "Birthday Song for ミク",
+   "producer": "Mitchie M",
+   "channel": "Mitchie M",
+   "views": 3896967,
+   "vocals": [
+    "初音ミク",
+    "鏡音リン",
+    "鏡音レン",
+    "巡音ルカ",
+    "KAITO",
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "xADz415OHB8",
+   "title": "げんてん",
+   "producer": "大漠波新",
+   "channel": "Hatsune Miku",
+   "views": 1019889,
+   "vocals": [
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "MEIKO",
+   "vocalCheck": false
+  },
+  {
+   "id": "JluhftfNZYM",
+   "title": "青炎",
+   "producer": "せきこみごはん",
+   "channel": "Hatsune Miku",
+   "views": 408081,
+   "vocals": [
+    "KAITO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "KAITO",
+   "vocalCheck": false
+  },
+  {
+   "id": "ArLX44mytRU",
+   "title": "ノワールアビス",
+   "producer": "せきこみごはん",
+   "channel": "せきこみごはん / Uka",
+   "views": 31444,
+   "vocals": [
+    "KAITO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "KAITO",
+   "vocalCheck": false
+  },
+  {
+   "id": "H03D7Rr1gbI",
+   "title": "征け",
+   "producer": "せきこみごはん",
+   "channel": "せきこみごはん / Uka",
+   "views": 214841,
+   "vocals": [
+    "初音ミク",
+    "鏡音リン",
+    "鏡音レン",
+    "巡音ルカ",
+    "KAITO",
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "mjIgDoxfLg0",
+   "title": "巡る",
+   "producer": "せきこみごはん",
+   "channel": "せきこみごはん / Uka",
+   "views": 48467,
+   "vocals": [
+    "巡音ルカ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "巡音ルカ",
+   "vocalCheck": false
+  },
+  {
+   "id": "jMEw5D74WQg",
+   "title": "アイ・メイカー！",
+   "producer": "マキシウキョウ",
+   "channel": "Hatsune Miku",
+   "views": 261630,
+   "vocals": [
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "MEIKO",
+   "vocalCheck": false
+  },
+  {
+   "id": "8GCBP61V344",
+   "title": "二重らせん",
+   "producer": "光収容",
+   "channel": "Hatsune Miku",
+   "views": 122185,
+   "vocals": [
+    "鏡音リン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
+  },
+  {
+   "id": "OZyXoM_azhw",
+   "title": "プリズム",
+   "producer": "ろじ",
+   "channel": "Hatsune Miku",
+   "views": 237074,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "vnzuVECDD_E",
+   "title": "生徒夢日報",
+   "producer": "kinoue64",
+   "channel": "Hatsune Miku",
+   "views": 339635,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "Hatsune Miku",
+   "vocalCheck": false
+  },
+  {
+   "id": "LZWrDrqK9XA",
+   "title": "ラッキー・シアター",
+   "producer": "DYES IWASAKI",
+   "channel": "DYES IWASAKI (from FAKE TYPE.)",
+   "views": 145724,
+   "vocals": [
+    "重音テト"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "重音テト",
+   "vocalCheck": false
+  },
+  {
+   "id": "JW3N-HvU0MA",
+   "title": "少女レイ",
+   "producer": "みきとP",
+   "channel": "みきとP mikitoP OFFICIAL",
+   "views": 54606661,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-description",
+   "vocalHint": "初音ミク",
+   "vocalCheck": true
+  },
+  {
+   "id": "wp9Z2wZ-2bs",
+   "title": "ボッカデラベリタ",
+   "producer": "柊キライ",
+   "channel": "柊キライ",
+   "views": 28165737,
+   "vocals": [
+    "v flower"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "flower",
+   "vocalCheck": false
+  },
+  {
+   "id": "srH34Tjjo9U",
+   "title": "フィクサー",
+   "producer": "ぬゆり",
+   "channel": "Lanndo / ぬゆり Official",
+   "views": 26749344,
+   "vocals": [
+    "v flower"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "flower",
+   "vocalCheck": false
+  },
+  {
+   "id": "6EuR6FuOXXw",
+   "title": "ブリキノダンス",
+   "producer": "日向電工",
+   "channel": "NBCUniversal Anime/Music",
+   "views": 2919819,
+   "vocals": [],
+   "vocalSource": "none",
+   "vocalHint": "",
+   "vocalCheck": true
+  },
+  {
+   "id": "cQKGUgOfD8U",
+   "title": "ECHO",
+   "producer": "Crusher-P",
+   "channel": "Crusher",
+   "views": 132901203,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "Gumi",
+   "vocalCheck": false
+  },
+  {
+   "id": "86_kvUqhY-A",
+   "title": "メランコリック",
+   "producer": "Junky",
+   "channel": "Junky // Clover lab.",
+   "views": 17685495,
+   "vocals": [
+    "鏡音リン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
+  },
+  {
+   "id": "HHhFX9zUV2s",
+   "title": "カトラリー",
+   "producer": "有機酸",
+   "channel": "神山羊 / Yoh Kamiyama",
+   "views": 8445574,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "uNfE0-mIlR4",
+   "title": "krank",
+   "producer": "有機酸",
+   "channel": "神山羊 / Yoh Kamiyama",
+   "views": 2128337,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "_KbXmrVmpHU",
+   "title": "スマイル",
+   "producer": "大漠波新",
+   "channel": "大漠波新",
+   "views": 517731,
+   "vocals": [
+    "初音ミク",
+    "重音テト"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "hePcBOvxUVo",
+   "title": "どこかで会いましょう",
+   "producer": "大漠波新",
+   "channel": "大漠波新",
+   "views": 115894,
+   "vocals": [
+    "初音ミク",
+    "重音テト"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "SGcBpfHJYsI",
+   "title": "でんしのうみ",
+   "producer": "大漠波新",
+   "channel": "大漠波新",
+   "views": 695068,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "ba7YbGO2aq4",
+   "title": "numb numb",
+   "producer": "TAK",
+   "channel": "TAK / DORIDORI",
+   "views": 5624200,
+   "vocals": [
+    "初音ミク",
+    "重音テト"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "6DpudRojTB4",
+   "title": "キミペディア",
+   "producer": "Junky",
+   "channel": "Junky // Clover lab.",
+   "views": 1314911,
+   "vocals": [
+    "鏡音リン",
+    "鏡音レン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
+  },
+  {
+   "id": "Q4HY_liWfGk",
+   "title": "ラブチーノ",
+   "producer": "Junky",
+   "channel": "Junky // Clover lab.",
+   "views": 1224219,
+   "vocals": [
+    "鏡音リン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
+  },
+  {
+   "id": "YBnOf-v5oZU",
+   "title": "Ms.Dummy",
+   "producer": "Junky",
+   "channel": "Junky // Clover lab.",
+   "views": 112411,
+   "vocals": [
+    "鏡音リン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
+  },
+  {
+   "id": "Dr5vN1GgKlo",
+   "title": "DREAM PLACE",
+   "producer": "EasyPop",
+   "channel": "EasyPop",
+   "views": 831855,
+   "vocals": [
+    "初音ミク",
+    "鏡音リン",
+    "巡音ルカ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "efXqozK4A40",
+   "title": "プシ",
+   "producer": "r-906",
+   "channel": "Hatsune Miku",
+   "views": 8130149,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "32UgKQzo7n8",
+   "title": "shiningray",
+   "producer": "164",
+   "channel": "164",
+   "views": 172104,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "-d2KqenB5AE",
+   "title": "僕はまだ死ねない",
+   "producer": "164",
+   "channel": "164",
+   "views": 65296,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "jsQPB3Q5m44",
+   "title": "狂者の行進",
+   "producer": "164",
+   "channel": "164",
+   "views": 4144416,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "QLXbggM1GXk",
+   "title": "シル・ヴ・プレジデント",
+   "producer": "ナナホシ管弦楽団",
+   "channel": "ナナホシ管弦楽団/岩見陸official",
+   "views": 3496820,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "K4TGmA71xgY",
+   "title": "ヘレディティ",
+   "producer": "サツキ",
+   "channel": "サツキ",
+   "views": 472006,
+   "vocals": [
+    "初音ミク",
+    "GUMI",
+    "IA",
+    "可不",
+    "重音テト",
+    "v flower"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "9iaggAt68v0",
+   "title": "Burning!!",
+   "producer": "DIVELA",
+   "channel": "Hatsune Miku",
+   "views": 426587,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "2kZVEUGLgy4",
+   "title": "METEOR",
+   "producer": "DIVELA",
+   "channel": "DIVELA / Official",
+   "views": 13146323,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "hc8rQr-R-bA",
+   "title": "ディザーチューン",
+   "producer": "DIVELA",
+   "channel": "DIVELA / Official",
+   "views": 2253401,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "MfCP7QNcKaY",
+   "title": "いいねってYEAH!",
+   "producer": "じーざすP",
+   "channel": "WONDERFUL★OPPORTUNITY!",
+   "views": 1214530,
+   "vocals": [
+    "鏡音リン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
+  },
+  {
+   "id": "3mW0pzRyn94",
+   "title": "BUNKA開放区",
+   "producer": "じーざすP",
+   "channel": "WONDERFUL★OPPORTUNITY!",
+   "views": 418712,
+   "vocals": [
+    "鏡音リン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
+  },
+  {
+   "id": "cUoD6aFBfLM",
+   "title": "ミクテトフォン",
+   "producer": "せなすけ",
+   "channel": "せなすけ",
+   "views": 489066,
+   "vocals": [
+    "初音ミク",
+    "重音テト"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "u3OD5nP5xYQ",
+   "title": "テットテトやぞ！",
+   "producer": "せなすけ",
+   "channel": "せなすけ",
+   "views": 100190,
+   "vocals": [
+    "初音ミク",
+    "重音テト"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "ayuXl1s6nc4",
+   "title": "スキスキダイスキ",
+   "producer": "せなすけ",
+   "channel": "せなすけ",
+   "views": 158172,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "s9FbVs96CBw",
+   "title": "バランサー",
+   "producer": "獅子志司",
+   "channel": "獅子志司",
+   "views": 65630,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "nb3iQVE30Uk",
+   "title": "虚ろを扇ぐ",
+   "producer": "獅子志司",
+   "channel": "獅子志司",
+   "views": 1686870,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "T6DZI0XreT8",
+   "title": "天照ダウン",
+   "producer": "獅子志司",
+   "channel": "獅子志司",
+   "views": 68719,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "i-FD7IfSJ40",
+   "title": "歌流間",
+   "producer": "獅子志司",
+   "channel": "獅子志司",
+   "views": 21113,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "purlnb5K_jM",
+   "title": "再生",
+   "producer": "ピコン",
+   "channel": "Picon / ピコン OFFICIAL CHANNEL",
+   "views": 3218753,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "4n5PNy04oIs",
+   "title": "人間だった",
+   "producer": "ピコン",
+   "channel": "Picon / ピコン OFFICIAL CHANNEL",
+   "views": 1232031,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "SXC2wO1XdMI",
+   "title": "ガランド",
+   "producer": "ピコン",
+   "channel": "Picon / ピコン OFFICIAL CHANNEL",
+   "views": 8656649,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "6XisgRKW9ww",
+   "title": "死ぬにはいい日だった",
+   "producer": "ピコン",
+   "channel": "Picon / ピコン OFFICIAL CHANNEL",
+   "views": 3160547,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "3rAblF_p704",
+   "title": "ジターバグ",
+   "producer": "栗山夕璃",
+   "channel": "栗山夕璃",
+   "views": 3507420,
+   "vocals": [
+    "初音ミク",
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "cCjPspdse94",
+   "title": "フィラメントフィーバー",
+   "producer": "栗山夕璃",
+   "channel": "栗山夕璃",
+   "views": 1407405,
+   "vocals": [
+    "初音ミク",
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "tM6S7sUn1qw",
+   "title": "ディメンション",
+   "producer": "雄之助",
+   "channel": "雄之助/Yunosuke",
+   "views": 1977355,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "XqKbuEDvaf8",
+   "title": "花となれ",
+   "producer": "雄之助",
+   "channel": "雄之助/Yunosuke",
+   "views": 3498753,
+   "vocals": [
+    "可不"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "可不",
+   "vocalCheck": false
+  },
+  {
+   "id": "FeESNbKHxeg",
+   "title": "不可逆の魔物",
+   "producer": "雄之助",
+   "channel": "雄之助/Yunosuke",
+   "views": 294413,
+   "vocals": [
+    "可不"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "可不",
+   "vocalCheck": false
+  },
+  {
+   "id": "a6OYgIRoF2w",
+   "title": "胡蝶が如く",
+   "producer": "雄之助",
+   "channel": "雄之助/Yunosuke",
+   "views": 102317,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "2nhB7Mf46xI",
+   "title": "解けない夏",
+   "producer": "Aqu3ra",
+   "channel": "Aqu3ra",
+   "views": 2005685,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "bCrOOJDek84",
+   "title": "Sleeping Awake",
+   "producer": "Aqu3ra",
+   "channel": "Aqu3ra",
+   "views": 1377254,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "35iPH7jJLH0",
+   "title": "花が落ちたので、",
+   "producer": "一二三",
+   "channel": "一二三",
+   "views": 11416035,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "_VYgE-74SC8",
+   "title": "ミディスピアーチェ",
+   "producer": "アオワイファイ",
+   "channel": "アオワイファイ / ao_WiFi",
+   "views": 116433,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "xFsl716GtHM",
+   "title": "デカダンサー",
+   "producer": "アオワイファイ",
+   "channel": "アオワイファイ / ao_WiFi",
+   "views": 432973,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "NyOQvYBH42E",
+   "title": "メカクシンデレラ",
+   "producer": "ねじ式",
+   "channel": "Ｐねじ式",
+   "views": 221536,
+   "vocals": [
+    "初音ミク",
+    "鏡音リン",
+    "巡音ルカ",
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "S4MpeGRnzh4",
+   "title": "白のはじまり",
+   "producer": "ねじ式",
+   "channel": "Ｐねじ式",
+   "views": 44923,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "JS3RKfWeK9o",
+   "title": "NEVERTHELESS",
+   "producer": "ねじ式",
+   "channel": "Ｐねじ式",
+   "views": 37825,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "RhW9KWpllGk",
+   "title": "ウキヨバナレディー",
+   "producer": "buzzG",
+   "channel": "buzzG",
+   "views": 260473,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "YDU0tkteN0k",
+   "title": "星の唄",
+   "producer": "buzzG",
+   "channel": "buzzG",
+   "views": 138777,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "LYueGa5sXOY",
+   "title": "Highway escape",
+   "producer": "buzzG",
+   "channel": "buzzG",
+   "views": 27298,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "HdC2cB_DZok",
+   "title": "ハウトゥー世界征服",
+   "producer": "Neru",
+   "channel": "Neru OFFICIAL",
+   "views": 11759329,
+   "vocals": [
+    "鏡音リン",
+    "鏡音レン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "Kagamine Rin",
+   "vocalCheck": false
+  },
+  {
+   "id": "rePFEUu7YZs",
+   "title": "テロル",
+   "producer": "Neru",
+   "channel": "Neru OFFICIAL",
+   "views": 2468957,
+   "vocals": [
+    "鏡音リン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "Kagamine Rin",
+   "vocalCheck": false
+  },
+  {
+   "id": "uwwU55zBYlQ",
+   "title": "アゲアゲアゲイン",
+   "producer": "Mitchie M",
+   "channel": "Mitchie M",
+   "views": 8264351,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "fqBpGiVn2k0",
+   "title": "snooze",
+   "producer": "wotaku",
+   "channel": "wotaku",
+   "views": 5039179,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "5BaunNXQ3Yc",
+   "title": "キリエ",
+   "producer": "wotaku",
+   "channel": "wotaku",
+   "views": 217337,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "oUphadutexM",
+   "title": "麒麟",
+   "producer": "wotaku",
+   "channel": "wotaku",
+   "views": 172073,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "A0W3FVz0i2Q",
+   "title": "シンユウ",
+   "producer": "wotaku",
+   "channel": "wotaku",
+   "views": 221881,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "b2NTglk9tvI",
+   "title": "熱異常",
+   "producer": "いよわ",
+   "channel": "いよわ/ iyowa",
+   "views": 35061415,
+   "vocals": [
+    "足立レイ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "足立レイ",
+   "vocalCheck": false
+  },
+  {
+   "id": "KFCaSz_yYCM",
+   "title": "QUEEN",
+   "producer": "Kanaria",
+   "channel": "Kanaria",
+   "views": 32890131,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "BY7CnLX5Mk0",
+   "title": "カートゥーンガール",
+   "producer": "Kanaria",
+   "channel": "Kanaria",
+   "views": 7184657,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "k2uywrdsmXQ",
+   "title": "キャットフード",
+   "producer": "doriko",
+   "channel": "doriko",
+   "views": 373859,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "a_rrj1Xh5LI",
+   "title": "フラジール",
+   "producer": "ぬゆり",
+   "channel": "Lanndo / ぬゆり Official",
+   "views": 35827202,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "3Ch15fF-GeI",
+   "title": "朝を呑む",
+   "producer": "バルーン",
+   "channel": "須田景凪 バルーン",
+   "views": 509680,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "qY8dRDuM0AU",
+   "title": "LEGENDS",
+   "producer": "ryo",
+   "channel": "ryo (supercell)",
+   "views": 2937680,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "It-5v1kgaak",
+   "title": "1996",
+   "producer": "ryo",
+   "channel": "ryo (supercell)",
+   "views": 891134,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "gGGgoW_vgWo",
+   "title": "アノニマスファンフアレ",
+   "producer": "ツミキ",
+   "channel": "ツミキ / NOMELON NOLEMON",
+   "views": 1804238,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "gumi",
+   "vocalCheck": false
+  },
+  {
+   "id": "06d8SwcSm_Q",
+   "title": "Weekender Girl",
+   "producer": "livetune",
+   "channel": "TOYSFACTORYJP",
+   "views": 6400867,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "zweVJrnE1uY",
+   "title": "DECORATOR",
+   "producer": "livetune",
+   "channel": "kz-livetune",
+   "views": 7024219,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "Hatsune Miku",
+   "vocalCheck": false
+  },
+  {
+   "id": "lPCiuR2_IR4",
+   "title": "glare",
+   "producer": "livetune",
+   "channel": "kz-livetune",
+   "views": 1041042,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "Kw-DnPnUK5c",
+   "title": "僕らの街に愛が降る夜だ",
+   "producer": "TOKOTOKO",
+   "channel": "TOKOTOKO / 西沢さんP / zawaso Official",
+   "views": 807127,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "7awIdGqyr40",
+   "title": "スーサイドパレヱド",
+   "producer": "ユリイ・カノン",
+   "channel": "ユリイ・カノン / 月詠み Official",
+   "views": 11290059,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "XayANTAYcTI",
+   "title": "ひみつ気分",
+   "producer": "なきそ",
+   "channel": "なきそ",
+   "views": 1341948,
+   "vocals": [
+    "歌愛ユキ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "歌愛ユキ",
+   "vocalCheck": false
+  },
+  {
+   "id": "pAgnrvo-hb4",
+   "title": "エゴロック",
+   "producer": "すりぃ",
+   "channel": "すりぃ",
+   "views": 3309321,
+   "vocals": [
+    "鏡音レン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "鏡音レン",
+   "vocalCheck": false
+  },
+  {
+   "id": "ERo-sPa1a5g",
+   "title": "Gimme×Gimme",
+   "producer": "Giga",
+   "channel": "八王子P",
+   "views": 41684288,
+   "vocals": [
+    "初音ミク",
+    "鏡音リン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "ImFO_oAtD8Y",
+   "title": "夢のまにまに",
+   "producer": "椎名もた",
+   "channel": "U/M/A/A Inc.",
+   "views": 344438,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "OjSXEV-Q5VY",
+   "title": "ピッコーン！！",
+   "producer": "椎名もた",
+   "channel": "U/M/A/A Inc.",
+   "views": 622793,
+   "vocals": [],
+   "vocalSource": "none",
+   "vocalHint": "",
+   "vocalCheck": true
+  },
+  {
+   "id": "DDf_7YOecFg",
+   "title": "リブラ・フロイライン",
+   "producer": "ど〜ぱみん",
+   "channel": "DYES IWASAKI (from FAKE TYPE.)",
+   "views": 44481,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "XCGrg3F4qaU",
+   "title": "エスペランサ",
+   "producer": "ど〜ぱみん",
+   "channel": "どーぱみん",
+   "views": 241939,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "ylI7GrwYT7g",
+   "title": "デッド・パロディ・ダンス",
+   "producer": "ど〜ぱみん",
+   "channel": "どーぱみん",
+   "views": 202021,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "0vAXfv-Q90w",
+   "title": "ちゃうだー！",
+   "producer": "ど〜ぱみん",
+   "channel": "どーぱみん",
+   "views": 48411,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "EN7JDalqZ8I",
+   "title": "おしゃま",
+   "producer": "ど〜ぱみん",
+   "channel": "どーぱみん",
+   "views": 59756,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "ixLrlhthgHs",
+   "title": "花に風",
+   "producer": "バルーン",
+   "channel": "須田景凪 バルーン",
+   "views": 22220362,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "zPTzINazZI4",
+   "title": "プレシャスシンドローム（VOCALOID ver.）",
+   "producer": "和田たけあき",
+   "channel": "和田たけあき",
+   "views": 179727,
+   "vocals": [],
+   "vocalSource": "none",
+   "vocalHint": "",
+   "vocalCheck": true
+  },
+  {
+   "id": "bQFsW15CZMU",
+   "title": "柘榴",
+   "producer": "あばらや",
+   "channel": "あばらや",
+   "views": 77598,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "mDJXLHPuXQA",
+   "title": "流行アンジェリーナ",
+   "producer": "jon-YAKITORY",
+   "channel": "jon -YAKITORY",
+   "views": 3022741,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "OdoYRMkuvLM",
+   "title": "ONI",
+   "producer": "jon-YAKITORY",
+   "channel": "jon -YAKITORY",
+   "views": 562878,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "1Swg-aBO9eY",
+   "title": "混沌ブギ",
+   "producer": "jon-YAKITORY",
+   "channel": "jon -YAKITORY",
+   "views": 114224551,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "zGMftuCqLhk",
+   "title": "山田PERFECT",
+   "producer": "jon-YAKITORY",
+   "channel": "jon -YAKITORY",
+   "views": 19339298,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "iZ6lpTC16_Q",
+   "title": "イヱスマン",
+   "producer": "煮ル果実",
+   "channel": "煮ル果実 / NILFRUITS",
+   "views": 6517796,
+   "vocals": [
+    "初音ミク",
+    "v flower"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "dmA_M1xxo9E",
+   "title": "ムーンガイズ",
+   "producer": "煮ル果実",
+   "channel": "煮ル果実 / NILFRUITS",
+   "views": 1259244,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "fxdhoLARaM4",
+   "title": "SUP3RN0V4",
+   "producer": "Noir",
+   "channel": "Noir / ノワール",
+   "views": 158737,
+   "vocals": [
+    "重音テト"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "重音テト",
+   "vocalCheck": false
+  },
+  {
+   "id": "klIxS5o65C4",
+   "title": "ダイダイダイダイダイキライ",
+   "producer": "雨良",
+   "channel": "雨良 Amala",
+   "views": 66963030,
+   "vocals": [
+    "初音ミク",
+    "重音テト"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "q0T7Ex7MkLM",
+   "title": "東京サマーセッション",
+   "producer": "HoneyWorks",
+   "channel": "HoneyWorks OFFICIAL",
+   "views": 12960039,
+   "vocals": [
+    "GUMI",
+    "v flower"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "TIbZDRXM-Tg",
+   "title": "イージーデンス",
+   "producer": "Mitchie M",
+   "channel": "Mitchie M",
+   "views": 2619902,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "vY8iwpN3GXQ",
+   "title": "のだ",
+   "producer": "大漠波新",
+   "channel": "大漠波新",
+   "views": 36337547,
+   "vocals": [
+    "初音ミク",
+    "重音テト",
+    "ずんだもん"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "lBR6ZZ-o-uo",
+   "title": "カラフルタッグチーム",
+   "producer": "halyosy",
+   "channel": "halyosy",
+   "views": 535999,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "esE39EN37A8",
+   "title": "私vs世界",
+   "producer": "Omoi",
+   "channel": "Omoi",
+   "views": 187739,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "-tbbBwB9n40",
+   "title": "ファイヴ",
+   "producer": "Omoi",
+   "channel": "Omoi",
+   "views": 512752,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "cyfdhoqIhpQ",
+   "title": "奇跡さえも",
+   "producer": "Omoi",
+   "channel": "Omoi",
+   "views": 812855,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "wfMFR8PoRjE",
+   "title": "キミの全てを見せてよ",
+   "producer": "Omoi",
+   "channel": "Omoi",
+   "views": 244441,
+   "vocals": [
+    "初音ミク",
+    "鏡音リン",
+    "GUMI",
+    "IA"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "IN3kbST908c",
+   "title": "人生リセットボタン",
+   "producer": "kemu",
+   "channel": "ke-san β",
+   "views": 13091849,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "E4tIHBx7bqc",
+   "title": "Blessing",
+   "producer": "halyosy",
+   "channel": "halyosy",
+   "views": 19206091,
+   "vocals": [
+    "初音ミク",
+    "鏡音リン",
+    "鏡音レン",
+    "巡音ルカ",
+    "KAITO",
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-description",
+   "vocalHint": "初音ミク",
+   "vocalCheck": true
+  },
+  {
+   "id": "lgb939gPbak",
+   "title": "アルス",
+   "producer": "せきこみごはん",
+   "channel": "せきこみごはん / Uka",
+   "views": 196808,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "__uTNuWtxZo",
+   "title": "ティアラ",
+   "producer": "せきこみごはん",
+   "channel": "せきこみごはん / Uka",
+   "views": 773709,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "uxGHNrH-3BQ",
+   "title": "三十億の傷",
+   "producer": "せきこみごはん",
+   "channel": "せきこみごはん / Uka",
+   "views": 107926,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "A_LkUwFweTo",
+   "title": "みっくりマーク！！",
+   "producer": "せきこみごはん",
+   "channel": "せきこみごはん / Uka",
+   "views": 39799,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-description",
+   "vocalHint": "初音ミク",
+   "vocalCheck": true
+  },
+  {
+   "id": "6S0NjfL5-c8",
+   "title": "DARKHERO",
+   "producer": "Sumia",
+   "channel": "Sumia",
+   "views": 278822,
+   "vocals": [
+    "星界"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "星界",
+   "vocalCheck": false
+  },
+  {
+   "id": "niqj-HV0e-E",
+   "title": "回想",
+   "producer": "水野あつ",
+   "channel": "水野あつ",
+   "views": 310548,
+   "vocals": [
+    "星界"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "星界",
+   "vocalCheck": false
+  },
+  {
+   "id": "DvvlsgVf0JI",
+   "title": "ガクチカ",
+   "producer": "背面8回宙返り",
+   "channel": "背面8回宙返り",
+   "views": 7687,
+   "vocals": [
+    "星界"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "星界",
+   "vocalCheck": false
+  },
+  {
+   "id": "_thKu8PS8cc",
+   "title": "惡手",
+   "producer": "ユリイ・カノン",
+   "channel": "ユリイ・カノン / 月詠み Official",
+   "views": 971016,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "1lDs5iSV32Q",
+   "title": "愛及屋烏",
+   "producer": "バルーン",
+   "channel": "須田景凪 バルーン",
+   "views": 9231544,
+   "vocals": [
+    "初音ミク",
+    "v flower"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "1DcgczDzQPk",
+   "title": "Happy Halloween",
+   "producer": "Junky",
+   "channel": "Junky // Clover lab.",
+   "views": 28685442,
+   "vocals": [
+    "鏡音リン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "鏡音リン",
+   "vocalCheck": false
+  },
+  {
+   "id": "dJc0vpT5UT0",
+   "title": "quiet room",
+   "producer": "有機酸",
+   "channel": "神山羊 / Yoh Kamiyama",
+   "views": 4933842,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "pxbDd8GA7GA",
+   "title": "退紅トレイン",
+   "producer": "有機酸",
+   "channel": "神山羊 / Yoh Kamiyama",
+   "views": 734369,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "NJgmwoy-yIg",
+   "title": "鉛の冠",
+   "producer": "有機酸",
+   "channel": "神山羊 / Yoh Kamiyama",
+   "views": 991059,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "A3SIq0LhGrc",
+   "title": "悩めるAの事情",
+   "producer": "有機酸",
+   "channel": "神山羊 / Yoh Kamiyama",
+   "views": 146719,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "Scpu6fB4waA",
+   "title": "ヤミタイガール",
+   "producer": "れるりり",
+   "channel": "れるりり, rerulili",
+   "views": 11889353,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "8oBV3jPTW4s",
+   "title": "ロストワンの号哭",
+   "producer": "Neru",
+   "channel": "Neru OFFICIAL",
+   "views": 84417816,
+   "vocals": [
+    "鏡音リン"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "Kagamine Rin",
+   "vocalCheck": false
+  },
+  {
+   "id": "Fk4FLklyPWk",
+   "title": "百鬼祭",
+   "producer": "Kanaria",
+   "channel": "Kanaria",
+   "views": 6664665,
+   "vocals": [
+    "初音ミク"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "0ciRrkoK5PA",
+   "title": "初恋の絵本",
+   "producer": "HoneyWorks",
+   "channel": "HoneyWorks OFFICIAL",
+   "views": 4628471,
+   "vocals": [
+    "GUMI"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "GUMI",
+   "vocalCheck": false
+  },
+  {
+   "id": "Xgxc70xWKTI",
+   "title": "Birth",
+   "producer": "EasyPop",
+   "channel": "EasyPop",
+   "views": 63320,
+   "vocals": [
+    "初音ミク",
+    "巡音ルカ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "6kgA9UyVQco",
+   "title": "恋をしたような",
+   "producer": "EasyPop",
+   "channel": "EasyPop",
+   "views": 384523,
+   "vocals": [
+    "初音ミク",
+    "巡音ルカ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "u36wBCENI4U",
+   "title": "グレイ",
+   "producer": "EasyPop",
+   "channel": "EasyPop",
+   "views": 58077,
+   "vocals": [
+    "初音ミク",
+    "巡音ルカ"
+   ],
+   "vocalSource": "youtube-title",
+   "vocalHint": "初音ミク",
+   "vocalCheck": false
+  },
+  {
+   "id": "v9sR1Tm1diQ",
+   "title": "Connecting",
+   "producer": "halyosy",
+   "channel": "halyosy",
+   "views": 4547111,
+   "vocals": [
+    "初音ミク",
+    "鏡音リン",
+    "鏡音レン",
+    "巡音ルカ",
+    "KAITO",
+    "MEIKO"
+   ],
+   "vocalSource": "youtube-description",
+   "vocalHint": "初音ミク",
+   "vocalCheck": true
   }
  ]
 }

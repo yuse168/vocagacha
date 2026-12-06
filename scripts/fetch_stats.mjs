@@ -19,7 +19,7 @@ const read = (f) => {
     return [];
   }
 };
-const list = [...read('sample_songs.json'), ...read('candidates.json')];
+const list = [...read('sample_songs.json'), ...read('candidates.json'), ...read('candidates2.json'), ...read('candidates3.json')];
 const manual = (() => {
   try {
     return JSON.parse(readFileSync(new URL('../data/vocals_manual.json', import.meta.url), 'utf8'));
@@ -65,6 +65,8 @@ for (let i = 0; i < ids.length; i += 50) {
       // 取得元：youtube-title／youtube-description（API の snippet）、manual（data/vocals_manual.json）、none
       vocalSource: !voc.source ? 'none' : voc.source === 'manual' ? 'manual' : `youtube-${voc.source}`,
       vocalHint: voc.hint.slice(0, 40),
+      // タイトルのクレジットで決まらなかった曲は「不確か」。画面の「ボーカルが違う？」で提案を集める対象
+      vocalCheck: voc.source !== 'title' && voc.source !== 'manual',
     });
   }
   for (const id of chunk) if (!got.has(id)) dropped.push(`${id} 非公開・削除`);
