@@ -978,6 +978,7 @@ async function showTen(stage, results, kind) {
     if (!sl) return;
     if (!sl.classList.contains('flipped')) skip = true;
     else if ($('.ten-list:not([hidden])', wrap)) openDetail(order[+sl.dataset.i].song);
+    else skip = true; // めくっている途中なら、まず全部めくる（もう一度押すと詳しく）
   });
 
   for (let i = 0; i < slots.length; i++) {
@@ -1038,6 +1039,24 @@ async function showTen(stage, results, kind) {
     )
     .join('');
   list.hidden = false;
+  // 10 連の合計再生回数（競えるように）。自己ベストは端末に記録
+  const sum = order.reduce((a, r) => a + r.song.views, 0);
+  const prevBest = S.tenBest || 0;
+  const isBest = sum > prevBest;
+  if (isBest) {
+    S.tenBest = sum;
+    save();
+  }
+  lastTenSum = sum;
+  $('.result-label', wrap).insertAdjacentHTML(
+    'afterend',
+    `<div class="ten-total ${isBest ? 'best' : ''}">
+      <p class="tt-k">10連の合計再生回数</p>
+      <p class="tt-n num" data-sum="${sum}">${formatTotal(0)}</p>
+      <p class="tt-best">${isBest ? (prevBest ? '自己ベスト更新' : 'これが自己ベスト') : `自己ベスト ${formatTotal(prevBest)}`}</p>
+    </div>`
+  );
+  countTotal($('.tt-n', wrap), sum, isBest);
   list.insertAdjacentHTML('beforebegin', shardLine(order));
   // 10 連は、最後に出た最高レアの曲を流す
   const top = order[order.length - 1].song;
@@ -1441,7 +1460,33 @@ $('#v-me').addEventListener('click', (e) => {
 
 /* ---------- 共有 ---------- */
 function shareOpts() {
-  return { asOf, siteName: SITE_NAME, sample: isSample, owned: ownedCount(songs), total: songs.length, title: titleText() };
+  return { asOf, siteName: SITE_NAME, sample: isSample, owned: ownedCount(songs), total: songs.length, title: titleText(), tenBest: S.tenBest || 0 };
+}
+
+/* 10 連の合計：「12億3,456万回」 */
+let lastTenSum = 0;
+function formatTotal(v) {
+  if (v >= 1e8) {
+    const oku = Math.floor(v / 1e8);
+    const man = Math.floor((v % 1e8) / 1e4);
+    return `${oku.toLocaleString('ja-JP')}億${man ? man.toLocaleString('ja-JP') + '万' : ''}回`;
+  }
+  if (v >= 1e4) return `${Math.floor(v / 1e4).toLocaleString('ja-JP')}万回`;
+  return `${Math.floor(v).toLocaleString('ja-JP')}回`;
+}
+function countTotal(el, sum, isBest) {
+  const t0 = performance.now();
+  const dur = reduceMotionNow() ? 0 : 1200;
+  (function f(now) {
+    const p = dur ? Math.min(1, (now - t0) / dur) : 1;
+    el.textContent = formatTotal(sum * (1 - (1 - p) ** 3));
+    if (p < 1) requestAnimationFrame(f);
+    else if (isBest) {
+      el.parentElement.classList.add('pop');
+      sfx.tier(6);
+      buzz(BUZZ.SR);
+    }
+  })(t0);
 }
 function profileData() {
   return { fav: S.fav && owns(S.fav) ? byId.get(S.fav) : null, pulls: S.pulls, streak: S.login.streak };
@@ -1462,7 +1507,8 @@ function shareToX(list) {
       .filter(([, n]) => n)
       .map(([k, n]) => `${k}×${n}`)
       .join(' ');
-    text = `10連の結果：${counts}\nいちばん上は【${b.rarity}】${b.title} / ${b.producer}`;
+    const sum = list.reduce((a, s) => a + s.views, 0);
+    text = `10連の合計再生回数 ${formatTotal(sum)}${sum >= (S.tenBest || 0) ? '（自己ベスト）' : ''}\n${counts}\nいちばん上は【${b.rarity}】${b.title} / ${b.producer}`;
   }
   text += `\n図鑑 ${ownedCount(songs)}/${songs.length}（${pct()}%）\n#${HASHTAG}`;
   openX(text);

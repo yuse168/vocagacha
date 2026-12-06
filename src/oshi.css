@@ -145,3 +145,20 @@
   .ml-acts { justify-self: stretch; display: grid; grid-template-columns: 1fr 1.3fr auto; }
   .pips i { width: 12px; }
 }
+
+/* 10 連の合計再生回数 */
+.ten-total { margin: 0 0 14px; padding: 10px 14px; text-align: center; border: 1px solid var(--line); border-radius: 12px; background: rgb(11 16 32 / 0.92); }
+.tt-k { margin: 0; font-family: var(--f-body); font-size: 12px; font-weight: 800; letter-spacing: 0.1em; color: var(--cyan); }
+.tt-n { margin: 2px 0 0; font-size: 34px; font-weight: 900; line-height: 1.15; color: #fff; text-shadow: -2px 0 var(--magenta), 2px 0 var(--cyan), 0 0 18px rgb(57 243 255 / 0.5); }
+.tt-best { margin: 2px 0 0; font-size: 12px; font-weight: 700; color: var(--ink-3); }
+.ten-total.best { border-color: var(--magenta); }
+.ten-total.best .tt-best { display: inline-block; margin-top: 6px; padding: 0 12px; border-radius: 999px; background: linear-gradient(90deg, #ff2fa8, #ffe14d); color: #05060d; font-size: 13px; line-height: 24px; }
+.ten-total.pop { animation: tt-pop 0.5s cubic-bezier(.2,.8,.3,1.5); box-shadow: 0 0 24px rgb(255 47 168 / 0.5); }
+@keyframes tt-pop { from { transform: scale(1.12); } }
+.slot { cursor: pointer; }
+@media (min-width: 1024px) {
+  .result-ten > .ten-total { grid-column: 1 / -1; }
+  .tt-n { font-size: 52px; }
+  /* 10 連から開いた詳しくは、開封の画面より手前に */
+  .sheet { z-index: 45; }
+}

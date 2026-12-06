@@ -130,11 +130,24 @@ export async function drawResult(list, opts) {
     ctx.fillStyle = INK;
     ctx.font = `400 60px ${HEAD}`;
     ctx.fillText('10連の結果', 64, 226);
+    // 合計再生回数（競えるように大きく）
+    const sum = list.reduce((a, s) => a + s.views, 0);
+    const oku = Math.floor(sum / 1e8);
+    const man = Math.floor((sum % 1e8) / 1e4);
+    const total = oku ? `${oku}億${man ? man.toLocaleString('ja-JP') + '万' : ''}回` : `${man.toLocaleString('ja-JP')}万回`;
+    ctx.textAlign = 'right';
+    ctx.fillStyle = RED;
+    ctx.font = `700 26px ${BODY}`;
+    ctx.fillText(sum >= (opts.tenBest || 0) ? '合計再生回数（自己ベスト）' : '合計再生回数', W - 64, 196);
+    ctx.fillStyle = INK;
+    ctx.font = `800 54px ${NUM}`;
+    ctx.fillText(total, W - 64, 244);
+    ctx.textAlign = 'left';
     list
       .slice()
       .sort((a, b) => rank(b.rarity) - rank(a.rarity) || b.views - a.views)
       .forEach((s, n) => {
-        const y = 280 + n * 78;
+        const y = 292 + n * 78;
         ctx.fillStyle = tierFill(ctx, s.rarity, 64, 0, 150);
         rr(ctx, 64, y, 150, 60, 12);
         ctx.fill();
